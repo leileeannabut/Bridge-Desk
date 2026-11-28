@@ -1,10 +1,186 @@
 {
-  "generated_at": "2026-11-27T17:07:28.948Z",
+  "generated_at": "2026-11-28T15:55:21.124Z",
   "count": 100,
-  "total_open": 134,
-  "sources_ok": 52,
-  "sources_failed": 30,
+  "total_open": 140,
+  "sources_ok": 54,
+  "sources_failed": 28,
   "jobs": [
+    {
+      "id": "agg:jobicy:164639",
+      "hub": "business",
+      "title": "Senior Order Processing Tech Support Specialist",
+      "company": "LevelUp",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Other",
+      "segment": "Jobicy",
+      "level": "Senior",
+      "location": "Philippines",
+      "employment_type": "full-time",
+      "comp_min": 55000,
+      "comp_max": 60000,
+      "summary": "Company Overview LevelUp is a specialist agency providing outsourcing solutions to agencies, software vendors, and website owners.",
+      "description": "Company Overview\n\nLevelUp is a specialist agency providing outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with diverse companies, delivering valuable technical, operational, and back-office support. Our large team of skilled and passionate professionals is committed to providing high-quality work to our clients.\n\nPosition Overview\n\nWe are seeking a Senior Order Processing Tech Support Specialist to join our Order Processing Tech Support team. You will work closely with Level 1 Helpdesk representatives, handling tickets and chats, troubleshooting order issues in Salesforce, and supporting the sales team on a daily basis.\n\nAs the team's subject matter expert, you will be the primary resource when a Level 1 representative needs assistance. When an order issue exceeds the standard playbook, you will take charge, resolving what you can and escalating to the Team Lead only when necessary. You are an ideal fit if you possess a keen eye for detail, can accurately identify errors and misconfigurations, enjoy problem-solving, and remain composed under pressure. You take pride in ensuring the sales team and your colleagues feel heard and supported.\n\nReference: 2648-386030\n\nResponsibilities\n\n- Act as the first escalation point for Level 1 Helpdesk agents, answering their questions, providing direction, and stepping in on complex cases.\n\n- Serve as the primary point of contact for the sales team when troubleshooting order issues in Salesforce, via Slack, and Zendesk.\n\n- Identify blockers for orders or opportunities, such as validation errors, incorrect field values, or wrong selections, and advise users on how to resolve them.\n\n- Investigate orders that fail during processing, reproducing the issue where possible and isolating the root cause before escalating.\n\n- De-escalate frustrated or dissatisfied users while maintaining a calm, solutions-focused demeanor.\n\n- Document resolutions, accurately tag tickets, and contribute to the internal knowledge base to ensure recurring issues are resolved more quickly in the future.\n\nRequirements\n\n- 2 to 3+ years of experience in technical customer support, order processing, or escalations.\n\n- Hands-on experience with Salesforce Sales Cloud, including opportunities, accounts, quotes, orders, and pipeline stages.\n\n- Demonstrated experience managing escalations and acting as a point of contact for high-priority or sensitive issues.\n\n- Proven track record of supporting users in real-time via live chat and ticket-based support systems.\n\n- Strong problem-solving skills with demonstrated experience troubleshooting order processing issues, such as validation and user errors.\n\n- Exceptional written and verbal English communication skills, with the ability to translate complex technical concepts for non-technical teams.\n\n- Comfortable working independently and making judgment calls within established guidelines.\n\nNice-to-haves\n\n- Experience mentoring or coaching team members.\n\n- Background in order management, order processing, sales operations support, or equivalent hands-on experience with sales orders.\n\n- Experience using a helpdesk platform (Zendesk is preferred).\n\n- Experience troubleshooting third-party integrations.\n\n- Familiarity working with NetSuite as an ERP system.\n\n- Hands-on experience with SQL, BigQuery, or similar data reporting tools.\n\n- Familiarity with Jira for issue tracking, escalation, and ticket management.\n\n- Previous experience working for a hosting or B2B SaaS company.\n\nMore Information\n\n- Work Arrangement: Fully remote position with a standard 40-hour fixed-schedule work week.\n\n- Schedule: Rotating shifting schedule (often an afternoon or night schedule; flexibility is essential depending on the assigned client).\n\n- Culture: A company culture focused on team well-being, a healthy work-life balance, and a respectful environment.\n\n- Equipment: Provided by the company.\n\n- Benefits: HMO coverage and 13th-month pay included.\n\nCompensation\n\nAdditional Information",
+      "apply_url": "https://jobicy.com/jobs/164639-senior-order-processing-tech-support-specialist",
+      "source": "Jobicy",
+      "posted_at": "2026-11-28T12:45:51.000Z",
+      "scraped_at": "2026-11-28T15:55:20.545Z",
+      "status": "open"
+    },
+    {
+      "id": "greenhouse:ifood:8929427002",
+      "hub": "business",
+      "title": "PRODUCT MAMANGER SPECIALIST | ADVOLVE",
+      "company": "iFood",
+      "company_id": "ifood",
+      "priority": false,
+      "category": "Other",
+      "segment": "Food Delivery Platform",
+      "level": "Mid",
+      "location": "Brasil",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Nosso Modo de Fazer no Time: Transforme sua carreira com o iFood! Somos uma empresa brasileira de tecnologia referência na América Latina.",
+      "description": "Nosso Modo de Fazer no Time:\n\nTransforme sua carreira com o iFood! Somos uma empresa brasileira de tecnologia referência na América Latina. Por meio de soluções inovadoras, conectamos milhares de restaurantes a milhões de consumidores diariamente com uma média de 100 milhões de pedidos mensais. Além do delivery de comida, também somos Mercado, Farmácia e Pet. Temos também o iFood Pago, nossa Fintech, que engloba o iFood Benefícios, o vale alimentação e refeição do iFood e o próprio iFood Pago, o banco do restaurante. Junte-se a nós e faça parte de uma equipe que está sempre à frente com tecnologia de ponta e inovação constante.\n\nSeu Cardápio Diário:\n\n- Organizar a operação diária e estratégica dos produtos, garantindo alinhamento com os objetivos de negócio;\n\n- Atuar de forma híbrida entre product manager e project manager, conduzindo o desenvolvimento e execução das iniciativas;\n\n- Detalhar funcionalidades e apresentar o produto para equipes internas e stakeholders, promovendo entendimento e engajamento;\n\n- Coletar e analisar feedbacks de restaurantes parceiros para ajustar precificação, tráfego e experiência do usuário;\n\n- Desenvolver e escalar rapidamente soluções utilizando plataformas como Creative Studio e agentes orquestradores;\n\n- Fazer interface com áreas de captação e marketing para otimizar campanhas de aquisição;\n\n- Atuar como product owner com visão holística, priorizando funcionalidades com base em KPIs de negócio;\n\n- Comunicar melhorias e direcionamentos do produto para diversas áreas, assegurando transparência e alinhamento;\n\n- Participar de reuniões estratégicas com lideranças para acompanhar progresso e definir próximos passos;\n\n- Priorizar o produto e comunicar melhorias aos stakeholders.\n\n- Identificar features necessárias e direcionar o produto com base em KPIs de negócio.\n\nIngredientes Que Buscamos:\n\n- Habilidade avançada em análise e modelagem de dados para suportar decisões estratégicas;\n\n- Domínio de ferramentas de task management, especialmente Monday,(jira, clickup, etc), para organização e acompanhamento de entregas;\n\n- Conhecimento intermediário em marketing digital e gestão de tráfego, com foco em resultados mensuráveis;\n\n- Familiaridade com inteligência artificial aplicada ao desenvolvimento de produtos;\n\n- Compreensão técnica de produtos de IA e limites operacionais;\n\n- Competência em Cloud Code ou Codex para suporte técnico ao produto;\n\n- Definição e acompanhamento de métricas de ativação retenção e receita;\n\n- Design e análise de experimentos A/B e metodologias de experimentação\n\n- Excel avançado para manipulação e interpretação de dados;\n\n- Experiência com o mercado de restaurantes, especialmente em marketing e tráfego, será um diferencial importante;\n\nPara Realçar o Sabor:\n\n- Capacidade de comunicação clara e eficaz, facilitando o diálogo entre times multidisciplinares e parceiros externos;\n\n- Autonomia para tomada de decisões estratégicas com foco em resultados e escalabilidade;\n\n- Forte habilidade em relacionamento interpessoal e gestão de conflitos, promovendo um ambiente colaborativo;\n\n- Experiência em ambientes digitais dinâmicos e orientados ao atendimento ao cliente;\n\n- Visão estratégica para pivotar produtos e explorar novos segmentos, como farmácia e shopping;\n\n- Plataformas de dados e machine learning (Databricks ML platforms Feature Store)\n\n- SaaS;\n\n- Marketing digital;\n\n- Pequenos negócios;\n\n- SQL.\n\nBuscamos uma pessoa apaixonada por inovação, que valorize a colaboração e esteja pronta para transformar desafios em oportunidades de crescimento. Se você se identifica com este perfil, adoraríamos conhecer você!",
+      "apply_url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8929427002",
+      "source": "greenhouse",
+      "posted_at": "2026-11-28T08:25:06-05:00",
+      "scraped_at": "2026-11-28T15:55:08.582Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:talkspace-senior-training-specialist",
+      "hub": "business",
+      "title": "Senior Training Specialist",
+      "company": "Talkspace",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Other",
+      "segment": "We Work Remotely",
+      "level": "Senior",
+      "location": "Anywhere in the World",
+      "employment_type": "full-time",
+      "comp_min": 70000,
+      "comp_max": 80000,
+      "summary": "Headquarters: New York, NY (Remote) At Talkspace, we are committed to fostering a diverse, equitable, inclusive, and belonging-centered workplace where everyone can thrive while ma…",
+      "description": "Headquarters: New York, NY (Remote)\n\nAt Talkspace, we are committed to fostering a diverse, equitable, inclusive, and belonging-centered workplace where everyone can thrive while making a difference in mental health. Want to help over two million people receive quality mental healthcare? Come join our mission of getting therapy in the hands of everyone!\n\nWe are looking for an experienced Senior Training Specialist to join our Operations, Client Support team. This role would be responsible for developing and delivering impactful training programs that drive employee performance, operational excellence, and continuous improvement across Client and Provider Support. We are looking for someone who is collaborative, adaptable, and passionate about learning and development, and is passionate about making a meaningful impact and bringing their talents into a “for purpose” space. To work at Talkspace, you need to be as passionate as we are about our work, and excited to partner with us on delivering quality mental healthcare.\n\nThis is a remote position based on Eastern time. Talkspace Headquarters is located in NYC.\n\nWhat You’ll Do\n\n- Instructional Design and Training\n\n- Design, develop, and maintain training programs for Client Support and Provider Support, including new-hire onboarding, role-specific training, certifications, process and system training, and ongoing upskilling.\n\n- Create engaging learning experiences across a variety of formats, including self-paced eLearning, instructor-led materials, job aids, tutorials, demonstrations, assessments, and interactive activities.\n\n- Apply adult learning principles and instructional design best practices to ensure training is engaging, accessible, and aligned with defined learning and business outcomes.\n\n- Continuously review and refresh curriculum based on learner feedback, performance data, process changes, and evolving business needs.\n\n- Facilitate live and virtual training sessions, new-hire nesting, demonstrations, guided practice, and other learning experiences for Client Support and Provider Support.\n\n- Training Administration and Learning Systems\n\n- Manage training assignments, enrollments, completion tracking, attendance, and learner progress through the LMS and other internal systems.\n\n- Coordinate training schedules and communicate training requirements and expectations to learners, Supervisors, and other stakeholders.\n\n- Maintain accurate training documentation and provide completion and learner performance information to relevant stakeholders.\n\n- Data Analysis & Performance Optimization\n\n- Evaluate training effectiveness through assessments, learner feedback, operational data, and other performance indicators.\n\n- Use data to identify knowledge and skill gaps, recommend learning interventions, and continuously improve training programs.\n\n- Maintain department skill assessments and skill matrices to support curriculum development, employee growth, and future training needs.\n\n- Track and communicate training initiatives, outcomes, and opportunities for improvement to leadership and relevant stakeholders.\n\n- Collaboration & Strategic Partnership\n\n- Partner with Client Support and Provider Support leadership to identify learning opportunities and develop strategies that address knowledge and performance needs.\n\n- Collaborate with SMEs and cross-functional partners to translate complex processes, workflows, systems, and business requirements into clear and effective learning experiences.\n\n- Serve as a trusted training resource during organizational, process, and system changes, helping teams successfully adopt new expectations and workflows.\n\n- Contribute to training standards, best practices, and broader learning initiatives across the organization.\n\n- Perform other related duties as assigned.\n\nAbout You\n\n- Bachelor's degree in Instructional Design, Education, Communications, Learning & Development, or a related field; equivalent experience may be considered.\n\n- 3–5+ years of experience in instructional design, training, learning and development, or a related field.\n\n- Experience designing and delivering training for adult learners, including self-paced eLearning and instructor-led training.\n\n- Experience with eLearning authoring tools such as Articulate Rise, Storyline, Captivate, or similar platforms, as well as Learning Management Systems.\n\n- Strong facilitation, communication, project management, and organizational skills.\n\n- Ability to translate complex processes and information into clear, engaging learning experiences.\n\n- Data-driven approach to evaluating training effectiveness and identifying opportunities for improvement.\n\nBonus Points\n\n- Experience in healthcare, behavioral health, customer support, contact center, or operations environments preferred.\n\nBenefits\n\n- Comprehensive Medical, Dental and Vision plans\n\n- Pre-tax benefits: HSA/ FSA\n\n- 401k Retirement Savings Program with matching up to 3%\n\n- Voluntary benefits including disability, basic life or pet insurance, etc.\n\n- PTO and Remote First Environment\n\n- Regular team events, including Wellness Workshops and Team Building Events\n\n- Free access to Talkspace products for you and one household member, as well as access to a friends and family discount!\n\nCompensation\n\nAt Talkspace, we believe that pay transparency during the interview process is a critical part of diversity, equity, and inclusion. Our salary bands are based on internal and external compensation benchmarks, which we regularly evaluate to ensure we pay competitively.\n\nThe base salary range for this role is between $70,000 - $80,000/yr. Within the range, leveling corresponds to each candidate’s relevant experience, skills as assessed during the interview process, education, and applicable certifications.\n\nWhy Talkspace?\n\nTalkspace, a UHS company, is the world’s leading online therapy company, serving over 2 million users looking to begin their wellness journey through tele-health. According to the World Health Organization, close to 1 billion people worldwide live with a mental disorder, and on average more than 75% with mental, neurological, and substance use disorders receive no treatment for their condition at all. Additionally, one-third of the world’s population – 2 billion people – live in countries that spend less than 1% of their health budgets on mental health. Therapy is an universal need and it's our mission here to change the world by cultivating an intentional space for people to feel supported through quality care that is simple and accessible.\n\nCombining our passion for innovation along with our desire to help others overcome the stigma behind “getting help,” we are transforming the way patients find the right care provider, making an otherwise impossible feat easily conquerable. Our network of licensed, accredited, and board-certified clinicians are increasing access to mental health for our members through a myriad of high quality therapy services: anytime and for a fraction of the price. Dedicated to our mission, we are looking for candidates that want to bring their talents into a diverse “for purpose” space. If you’re equally as passionate about making quality mental healthcare accessible to all then Talkspace is the right place for you!\n\nEQUAL OPPORTUNITY EMPLOYER\n\nTalkspace welcomes and celebrates talent from all backgrounds, perspectives, and walks of life to foster an innovative and diverse workforce. We encourage you to apply, even if you don’t meet every qualification or if your path has been nontraditional — such as not completing a formal degree program, taking a career break, or having a prior criminal record — if you believe you could make a great addition to this team. Come as you are and learn about the exciting opportunities on our team.\n\nIndividuals seeking employment at Talkspace are considered without regard to race, color, religious creed, sex, national origin, citizenship status, age, physical or mental disability, sexual orientation, marital, parental, veteran or military status, unfavorable military discharge, or any other status protected by applicable federal, state or local law.\n\nHow do we define Diversity, Equity, Inclusion, and Belonging at Talkspace?\n\nDiversity\n\nDiversity encompasses the unique attributes of our employees as individuals. We value and embrace the richness arising from their varied backgrounds, perspectives, and experiences, which include, but are not limited to, age, ability, ethnicity, gender, race, and cultural background.\n\nEquity\n\nEquity refers to a fair and impartial workplace, aiming to ensure equal growth and advancement opportunities for all employees. This involves amplifying underrepresented voices, addressing unconscious biases, and providing inclusive, culturally competent mental health care.\n\nInclusion\n\nInclusion signifies the practice of granting equal access to opportunities and resources for all employees, particularly those who might otherwise be excluded or marginalized. It ensures that everyone feels a sense of belonging, value, support, and respect as an individual.\n\nBelonging\n\nBelonging reflects the affinity and positive relationships that develop among employees from diverse backgrounds when businesses actively promote diversity, equity, and inclusion in the workplace.\n\nTo apply: https://weworkremotely.com/remote-jobs/talkspace-senior-training-specialist",
+      "apply_url": "https://weworkremotely.com/remote-jobs/talkspace-senior-training-specialist",
+      "source": "We Work Remotely",
+      "posted_at": "2026-11-28T06:01:15.000Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:jobicy:157548",
+      "hub": "business",
+      "title": "Field Specialist (Oamaru)",
+      "company": "Halter",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Other",
+      "segment": "Jobicy",
+      "level": "Mid",
+      "location": "New Zealand",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations.",
+      "description": "About Halter\n\nAt Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no fences. Just a group of cattle walking at their own pace. People say it looks like magic. Our customers are revolutionizing grazing with Halter. It's changing lives and transforming an industry. People join Halter to do meaningful work. By joining us you’ll be solving challenging problems within a talented team and a culture built for high performance. Our team out-think, out-work and out-care. We’re committed to delivering real change in the world - this isn’t easy, and in truth, we love that it’s hard.\n\nWe’re backed to deliver on a mission that matters by Tier 1 investors including Founders Fund, Bessemer Venture Partners, BOND, DCVC, Blackbird, Promus Ventures, Rocket Lab’s Peter Beck and Icehouse ventures.\n\nTo find out more, visit our LinkedIn & Instagram.\n\nAbout the Role\n\nWe are seeking a motivated and high-performing Field Specialist to join our team in New Zealand, supporting the maintenance and performance of Halter’s on-farm hardware infrastructure. In this role, you will be responsible for ensuring our systems are operating efficiently, resolving technical issues quickly, and helping to refine and improve the reliability of our hardware across our customer network.\n\nNote this role is Oamaru based with regular NZ travel.\n\nThis is a hands-on position that requires strong technical ability, problem-solving skills, and a proactive approach to field operations. You may find yourself maintaining and upgrading infrastructure one day and deploying new equipment on-farm the next. You’ll be the go-to person for ensuring everything runs smoothly, delivering exceptional service and support to our customers. As a Field Specialist, you’ll work closely with our hardware, product, and customer success teams, ensuring effective collaboration and a strong feedback loop between the field and our Auckland HQ.This role offers the opportunity to make a real impact in transforming New Zealand’s dairy and livestock industry through world-class agri-tech innovation.\n\nWhat your day could look like\n\n-\nInfrastructure Maintenance: Oversee the upkeep and repair of Halter’s infrastructure to ensure seamless operations.\n\n-\nHardware Diagnosis: Diagnose any issues with our hardware and feed this information back to the relevant team.\n\n-\nVersatility: Ability to transition smoothly between tasks, from repairing and upgrading infrastructure to delivering towers and collars as needed.\n\n-\nDeployment Support: Provide critical on-site support during farm deployments if needed, troubleshooting issues, and ensuring successful installations.\n\n-\nOn-call: Be part of the global on-call roster to support tower-related incidents and proactively find solutions in a timely manner.\n\n-\nCollaboration: Work closely across all of the Halter teams to ensure alignment and successful customer outcomes.\n\n-\nProblem-Solving: Address and resolve technical challenges promptly and effectively, ensuring minimal disruption to farm operations.\n\n-\nAdaptability: Be prepared to manage a variety of tasks, often simultaneously, to meet the dynamic needs of the role.\n\n-\nData Analysis: Ability to collect, interpret, and analyse data from our hardware, optimise processes, and inform decision-making. You'll ensure that actionable insights are extracted to improve operational efficiency and resolve issues proactively. Development and management of a maintenance system for our NZ market.\n\n-\nTravel: travel within the South Island region + some NZ wide travel will be required.\n\nWho are we looking for\n\n-\nPractical, hands-on experience with tools, electrical work, construction, networking, or equipment fitting is a must!\n\n-\nGo-Getter Attitude: A proactive approach, with a willingness to tackle challenges head-on and figure things out on the go.\n\n-\nHandiness: Practical skills and resourcefulness, with the ability to handle a wide range of tasks even without specific technical training.\n\n-\nTime management skills: Ability to manage your own time so that tasks are completed on schedule.\n\n-\nTeam-Oriented Approach: Strong collaboration skills, with the ability to work effectively with colleagues across different locations.\n\n-\nCommitment to Excellence: A dedication to providing the highest quality service, ensuring that Halter’s infrastructure is always operating at its best.\n\n-\nWillingness to travel: Spontaneous & planned travel will be included in this role. You might be 3 or 4 days on the road per week. You may also be 3 nights away from home per week.\n\nBonus Qualifications (These are not mandatory for you to apply)\n\n-\nAgriculture Experience (Preferred): While not mandatory, experience in the agriculture sector would be highly beneficial.\n\nJoin our team\n\nHalter is committed to promoting a diverse and inclusive workplace — a place where we can each be ourselves and do the best work of our lives. Research shows that while men apply to jobs when they meet an average of 60% of the requirements, women and under-represented groups of candidates tend to only apply when they meet every requirement. If you think you have what it takes but don’t necessarily tick every requirement on this job description, please still get in touch and apply to Halter. We’d love to chat to see if you’ll be an epic fit!\n\nIf this opportunity sounds like you, please apply below by sending through your cover letter explaining why you’re excited about this role and working at Halter, along with your CV, and we’ll be in touch!\n\nPlease also feel free to check out the careers page for more information on working at Halter and don't forget to follow us on LinkedIn & Instagram.\n\nWhy our team loves working at Halter:\n\n-\nWork that genuinely matters. Every now and again a company comes along that transforms an entire industry and leaves the world in a better place. Our team gets to be part of something truly meaningful, helping farmers improve their livelihoods, spend more time with their families, and build more sustainable operations.\n\n-\nSpectacular people solving hard problems. Our culture is designed for talented people to do work that changes lives. The team is filled with diverse, kind, and driven people who push each other to do their best work. You'll be thrown into the deep end, tackling complex challenges and building something tangible that solves real problems.\n\n-\nYou'll grow here. Autonomy, mastery, and learning define how we work. You'll have the freedom to work on interesting problems, master new skills, and continuously develop yourself, both through your role and our personal growth fund.\n\n-\nThis isn't easy, and we love that it's hard. Working at Halter will be the most rewarding and the most challenging work of your life. We move fast, take bold bets, and work hard to reshape an entire industry. As one team member put it: \"Joining Halter is a bit like strapping yourself to a rocket ship, but it's an epic journey to be a part of!\"",
+      "apply_url": "https://jobicy.com/jobs/157548-field-specialist-oamaru",
+      "source": "Jobicy",
+      "posted_at": "2026-11-28T03:31:02.000Z",
+      "scraped_at": "2026-11-28T15:55:20.545Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:jobicy:157545",
+      "hub": "business",
+      "title": "Field Operations Specialist (Queensland)",
+      "company": "Halter",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Other",
+      "segment": "Jobicy",
+      "level": "Mid",
+      "location": "Australia",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations.",
+      "description": "About Halter\n\nAt Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no fences. Just a group of cattle walking at their own pace. People say it looks like magic. Our customers are revolutionizing grazing with Halter. It's changing lives and transforming an industry. People join Halter to do meaningful work. By joining us you’ll be solving challenging problems within a talented team and a culture built for high performance. Our team out-think, out-work and out-care. We’re committed to delivering real change in the world - this isn’t easy, and in truth, we love that it’s hard.\n\nWe’re backed to deliver on a mission that matters by Tier 1 investors including Founders Fund, Bessemer Venture Partners, BOND, DCVC, Blackbird, Promus Ventures, Rocket Lab’s Peter Beck and Icehouse ventures.\n\nTo find out more, visit our LinkedIn & Instagram.\n\nAbout the role\n\nWe’re looking for a motivated, hands-on Field Ops Specialist to join our team as one of our first hardware technicians on the ground in Australia. When is the hardware? The collars and towers that are what makes us Halter. This is a rare opportunity to be part of something genuinely new.\n\nYou’ll be responsible for building an efficient operational system from the ground up, getting out onto farms, and making sure our hardware infrastructure runs without a hitch. One moment you’re diagnosing a technical issue in the field, the next you’re delivering collars to a new producer. You’ll be the go-to person on the ground, the kind of person who takes ownership and gets things done.\n\nYou’ll work closely with dedicated teams in Australia, and at Halter’s Auckland HQ. You’ll play a key role in making sure our pioneering producers in the region get an unmatched experience from day one.\n\nWhat your day could look like\n\n-\nInfrastructure maintenance: Oversee the upkeep and repair of Halter’s on-farm infrastructure to keep operations running smoothly.\n\n-\nHardware diagnosis: Diagnose issues with our hardware and feed that information back to the right team quickly.\n\n-\nDeployment support: Get out onto farms to help deploy Halter. Troubleshoot issues, support installations, and make sure things go well.\n\n-\nField insights: Feed your learnings back clearly to our product and engineering teams, so we’re always building what matters most for Australian cattle producers.\n\n-\nOn-call: Be part of our global on-call roster to support tower-related incidents and proactively find solutions in a timely manner.\n\n-\nData analysis: Collect, interpret, and analyse data from our hardware to optimise processes and improve operational efficiency. Spot issues before they become problems.\n\n-\nMaintenance system: Help build and manage a maintenance system tailored to the Australian market.\n\n-\nCollaboration: Work closely across Halter’s teams to stay aligned and drive strong customer outcomes.\n\n-\nTravel: With producers spread across Australia, you’ll be on the road regularly. Expect 3 to 4 days a week and some nights away from home.\n\n-\nWhatever else it takes: You’ll do what needs doing to make Halter continue to succeed in Australia.\n\nWho are we looking for\n\n-\nHands-on experience: Practical experience with tools, electrical work, construction, networking, or equipment fitting is a must.\n\n-\nGo-getter attitude: You’re proactive, you take ownership, and you’re not afraid to figure things out on the go.\n\n-\nStrong communicator: You can translate what you’re seeing in the field into clear, actionable feedback for a remote product and engineering team.\n\n-\nTime management: You manage your own time well and get tasks done on schedule without someone looking over your shoulder.\n\n-\nTeam player: You work well with people across different locations and time zones.\n\n-\nComfortable with ambiguity: This is early-stage market entry. Things will be imperfect. You’ll thrive on that rather than be frustrated by it.\n\n-\nCommitment to excellence: You take pride in delivering the best possible service and making sure Halter’s infrastructure is always at its best.\n\n-\nWillingness to travel: You’re up for regular and sometimes spontaneous travel across the region.\n\nJoin our team\n\nHalter is committed to promoting a diverse and inclusive workplace — a place where we can each be ourselves and do the best work of our lives. Research shows that while men apply to jobs when they meet an average of 60% of the requirements, women and under-represented groups of candidates tend to only apply when they meet every requirement. If you think you have what it takes but don’t necessarily tick every requirement on this job description, please still get in touch and apply to Halter. We’d love to chat to see if you’ll be an epic fit!\n\nIf this opportunity sounds like you, please apply below by sending through your cover letter explaining why you’re excited about this role and working at Halter, along with your CV, and we’ll be in touch!\n\nPlease also feel free to check out the careers page for more information on working at Halter and don't forget to follow us on LinkedIn & Instagram.\n\nWhy our team loves working at Halter:\n\n-\nWork that genuinely matters. Every now and again a company comes along that transforms an entire industry and leaves the world in a better place. Our team gets to be part of something truly meaningful, helping farmers improve their livelihoods, spend more time with their families, and build more sustainable operations.\n\n-\nSpectacular people solving hard problems. Our culture is designed for talented people to do work that changes lives. The team is filled with diverse, kind, and driven people who push each other to do their best work. You'll be thrown into the deep end, tackling complex challenges and building something tangible that solves real problems.\n\n-\nYou'll grow here. Autonomy, mastery, and learning define how we work. You'll have the freedom to work on interesting problems, master new skills, and continuously develop yourself, both through your role and our personal growth fund.\n\n-\nThis isn't easy, and we love that it's hard. Working at Halter will be the most rewarding and the most challenging work of your life. We move fast, take bold bets, and work hard to reshape an entire industry. As one team member put it: \"Joining Halter is a bit like strapping yourself to a rocket ship, but it's an epic journey to be a part of!\"",
+      "apply_url": "https://jobicy.com/jobs/157545-field-operations-specialist-queensland",
+      "source": "Jobicy",
+      "posted_at": "2026-11-28T03:31:00.000Z",
+      "scraped_at": "2026-11-28T15:55:20.546Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:jobicy:157542",
+      "hub": "business",
+      "title": "Field Operations Specialist (Victoria)",
+      "company": "Halter",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Other",
+      "segment": "Jobicy",
+      "level": "Mid",
+      "location": "Australia",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "About Halter At Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations.",
+      "description": "About Halter\n\nAt Halter, we’re on a mission to enable farmers and graziers to run the most productive and sustainable operations. Our customers are using Halter to break free from the time-intensive constraints of conventional practices. Imagine watching 500 cattle stand up and walk calmly towards their next break? No quad bikes, no dogs, no fences. Just a group of cattle walking at their own pace. People say it looks like magic. Our customers are revolutionizing grazing with Halter. It's changing lives and transforming an industry. People join Halter to do meaningful work. By joining us you’ll be solving challenging problems within a talented team and a culture built for high performance. Our team out-think, out-work and out-care. We’re committed to delivering real change in the world - this isn’t easy, and in truth, we love that it’s hard.\n\nWe’re backed to deliver on a mission that matters by Tier 1 investors including Founders Fund, Bessemer Venture Partners, BOND, DCVC, Blackbird, Promus Ventures, Rocket Lab’s Peter Beck and Icehouse ventures.\n\nTo find out more, visit our LinkedIn & Instagram.\n\nAbout the role\n\nWe’re looking for a motivated, hands-on Field Ops Specialist to join our team as one of our first hardware technicians on the ground in Australia. What is the hardware? The collars and towers that are what makes us Halter. This is a rare opportunity to be part of something genuinely new.\n\nYou’ll be responsible for building an efficient operational system from the ground up, getting out onto farms, and making sure our hardware infrastructure runs without a hitch. One moment you’re diagnosing a technical issue in the field, the next you’re delivering collars to a new producer. You’ll be the go-to person on the ground, the kind of person who takes ownership and gets things done.\n\nYou’ll work closely with dedicated teams in Australia, and at Halter’s Auckland HQ. You’ll play a key role in making sure our pioneering producers in the region get an unmatched experience from day one.\n\nWhat your day could look like\n\n-\nInfrastructure maintenance: Oversee the upkeep and repair of Halter’s on-farm infrastructure to keep operations running smoothly.\n\n-\nHardware diagnosis: Diagnose issues with our hardware and feed that information back to the right team quickly.\n\n-\nDeployment support: Get out onto farms to help deploy Halter. Troubleshoot issues, support installations, and make sure things go well.\n\n-\nField insights: Feed your learnings back clearly to our product and engineering teams, so we’re always building what matters most for Australian cattle producers.\n\n-\nOn-call: Be part of our global on-call roster to support tower-related incidents and proactively find solutions in a timely manner.\n\n-\nData analysis: Collect, interpret, and analyse data from our hardware to optimise processes and improve operational efficiency. Spot issues before they become problems.\n\n-\nMaintenance system: Help build and manage a maintenance system tailored to the Australian market.\n\n-\nCollaboration: Work closely across Halter’s teams to stay aligned and drive strong customer outcomes.\n\n-\nTravel: With producers spread across Australia, you’ll be on the road regularly. Expect 3 to 4 days a week and some nights away from home.\n\n-\nWhatever else it takes: You’ll do what needs doing to make Halter continue to succeed in Australia.\n\nWho are we looking for\n\n-\nHands-on experience: Practical experience with tools, electrical work, construction, networking, or equipment fitting is a must.\n\n-\nGo-getter attitude: You’re proactive, you take ownership, and you’re not afraid to figure things out on the go.\n\n-\nStrong communicator: You can translate what you’re seeing in the field into clear, actionable feedback for a remote product and engineering team.\n\n-\nTime management: You manage your own time well and get tasks done on schedule without someone looking over your shoulder.\n\n-\nTeam player: You work well with people across different locations and time zones.\n\n-\nComfortable with ambiguity: This is early-stage market entry. Things will be imperfect. You’ll thrive on that rather than be frustrated by it.\n\n-\nCommitment to excellence: You take pride in delivering the best possible service and making sure Halter’s infrastructure is always at its best.\n\n-\nWillingness to travel: You’re up for regular and sometimes spontaneous travel across the region.\n\nJoin our team\n\nHalter is committed to promoting a diverse and inclusive workplace — a place where we can each be ourselves and do the best work of our lives. Research shows that while men apply to jobs when they meet an average of 60% of the requirements, women and under-represented groups of candidates tend to only apply when they meet every requirement. If you think you have what it takes but don’t necessarily tick every requirement on this job description, please still get in touch and apply to Halter. We’d love to chat to see if you’ll be an epic fit!\n\nIf this opportunity sounds like you, please apply below by sending through your cover letter explaining why you’re excited about this role and working at Halter, along with your CV, and we’ll be in touch!\n\nPlease also feel free to check out the careers page for more information on working at Halter and don't forget to follow us on LinkedIn & Instagram.\n\nWhy our team loves working at Halter:\n\n-\nWork that genuinely matters. Every now and again a company comes along that transforms an entire industry and leaves the world in a better place. Our team gets to be part of something truly meaningful, helping farmers improve their livelihoods, spend more time with their families, and build more sustainable operations.\n\n-\nSpectacular people solving hard problems. Our culture is designed for talented people to do work that changes lives. The team is filled with diverse, kind, and driven people who push each other to do their best work. You'll be thrown into the deep end, tackling complex challenges and building something tangible that solves real problems.\n\n-\nYou'll grow here. Autonomy, mastery, and learning define how we work. You'll have the freedom to work on interesting problems, master new skills, and continuously develop yourself, both through your role and our personal growth fund.\n\n-\nThis isn't easy, and we love that it's hard. Working at Halter will be the most rewarding and the most challenging work of your life. We move fast, take bold bets, and work hard to reshape an entire industry. As one team member put it: \"Joining Halter is a bit like strapping yourself to a rocket ship, but it's an epic journey to be a part of!\"",
+      "apply_url": "https://jobicy.com/jobs/157542-field-operations-specialist-victoria",
+      "source": "Jobicy",
+      "posted_at": "2026-11-28T03:30:59.000Z",
+      "scraped_at": "2026-11-28T15:55:20.546Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:elevenlabs-technical-customer-support-specialist",
+      "hub": "business",
+      "title": "Technical Customer Support Specialist",
+      "company": "ElevenLabs",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Customer Support",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "Asia Only",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: Japan Technical Customer Support Specialist (Contract, Remote) Who we are A global team united by curiosity and a shared mission: to be the first choice for AI audio.…",
+      "description": "Headquarters: Japan\n\nTechnical Customer Support Specialist (Contract, Remote)\nWho we are A global team united by curiosity and a shared mission: to be the first choice for AI audio. We're building a new category of technology from the ground up — moving fast, holding ourselves to a high bar, and giving everyone the autonomy to do their best work. The best idea wins, regardless of where it comes from.\nAbout the role As a Technical Customer Support Specialist, you'll be on the front lines with our enterprise and B2B customers — helping them get the most out of ElevenLabs, including our API and the ElevenAgents platform, which orchestrates LLMs, telephony, and other AI integrations. You're not just resolving tickets; you're the person who understands what's actually going wrong, communicates it clearly, and helps make the product better because of it. This role requires someone who's proactive, technically sharp, and genuinely excited about where AI is going.\nWhat you'll do\n- Own enterprise support end-to-end — diagnose complex issues quickly, communicate clearly, and follow through until resolved\n\n- Provide high-quality technical support in English\n\n- Become a deep expert in ElevenAgents and how our customers use it to orchestrate LLMs, telephony, and other AI integrations\n\n- Identify patterns across support tickets and surface product gaps to engineering and product teams\n\n- Build and maintain documentation that actually helps — clear, accurate, and kept up to date\n\n- Act as a trusted technical partner for enterprise customers throughout their journey with ElevenLabs\n\nWhat you bring\n- 2–3 years in technical customer support at a SaaS or high-growth tech company, with B2B or enterprise experience\n\n- Familiarity with LLMs, AI agents, and/or telephony systems (e.g. Twilio, SIP, WebSockets) — either through support work or building things yourself\n\n- Solid understanding of APIs and how developers integrate them; comfortable reading and troubleshooting code, especially Python or JavaScript\n\n- A genuine interest in implementing and experimenting with AI solutions — not just supporting them from the outside\n\n- Experience working autonomously in a fast-moving, international, remote team\n\nWho you are\n- Passionate about AI and the problems it can solve — you follow the space closely and have opinions about it\n\n- Analytically sharp with a first-principles approach to debugging and problem-solving\n\n- A strong communicator who can translate technical complexity into clear, actionable responses\n\n- Self-directed: you don't wait to be told what to do, and you hold yourself to a high standard\n\n- Energised by a startup environment where things move fast and you can have real impact\n\n#LI-remote\n\nWe are an equal opportunity employer and do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, veteran status, disability or other legally protected statuses.\n\nTo apply: https://weworkremotely.com/remote-jobs/elevenlabs-technical-customer-support-specialist",
+      "apply_url": "https://weworkremotely.com/remote-jobs/elevenlabs-technical-customer-support-specialist",
+      "source": "We Work Remotely",
+      "posted_at": "2026-11-27T19:20:41.000Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:jobicy:164574",
+      "hub": "business",
+      "title": "Tech Support Specialist I (Spanish Bilingual)",
+      "company": "Palmetto Clean Technology",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Other",
+      "segment": "Jobicy",
+      "level": "Mid",
+      "location": "Philippines",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Company Description Palmetto is a consumer energy platform that provides homeowners with a single destination to discover, purchase, finance, install, monitor and manage home energ…",
+      "description": "Company Description\n\nPalmetto is a consumer energy platform that provides homeowners with a single destination to discover, purchase, finance, install, monitor and manage home energy products and services. By offering one integrated platform across solar, battery storage, HVAC, heat pumps and more, Palmetto helps homeowners make home energy more affordable, reliable and accessible. Today Palmetto serves hundreds of thousands of homeowners, across 30+ states, building the operating infrastructure for the consumer energy transition, one home at a time.\n\nOur employees are our most valuable resource. We foster a promote-from-within culture that prioritizes talent development, career growth, and purpose-driven work. Palmetto offers a comprehensive benefits package—including unlimited PTO, medical, dental, and vision coverage, paid parental leave, retirement plans, and more—so you can have it all both personally and professionally. Palmetto prioritizes people, planet, and profit—backed by a culture that values collaboration, impact, and balance. Join us in building a brighter, cleaner world.\n\nDepartment Description\n\nService Operations is a core function within Palmetto’s Service and Asset Management organization, responsible for post-PTO service and maintenance across the residential solar asset lifecycle. The team ensures system performance, reliability, and customer satisfaction by managing service requests from intake through resolution. This includes remote troubleshooting, site visit coordination, and field execution through both in-house technicians and a national network of service partners.\n\nService Operations plays a critical role in protecting asset performance and optimizing the cost of service at scale. Our focus is to resolve issues quickly, efficiently, and with high quality—balancing speed, cost, and customer satisfaction while supporting the long-term performance of the assets we manage.\n\nLocation\n\nThis position will be based remotely in the Philippines.\n\nSummary of Role\n\nThe Tech Support Specialist I is responsible for monitoring system performance and resolving service issues through remote troubleshooting across Palmetto’s residential solar portfolio.\n\nThis role is the first line of defense in identifying and addressing system underperformance, using monitoring tools, diagnostics, and customer interaction to resolve issues without requiring a site visit whenever possible.\n\nTech Support Specialists are accountable for quickly identifying root causes, executing effective troubleshooting steps, and determining when escalation to a site visit is necessary. They play a critical role in optimizing service timelines, reducing cost of service, and ensuring a seamless customer experience.\n\nStrategic & Tactical\n\n- Monitor system performance across the residential solar portfolio, proactively identifying underperforming or non-producing systems through alerting and diagnostic tools.\n\n- Triage and investigate service cases, validating issues and determining appropriate troubleshooting paths based on system data and known failure modes.\n\n- Execute remote troubleshooting steps to resolve system issues, including inverter resets, communication troubleshooting, and guiding homeowners through required actions.\n\n- Maximize remote resolution by identifying and applying effective solutions, minimizing unnecessary site visits.\n\n- Communicate clearly and empathetically with homeowners to explain issues, guide troubleshooting steps, and set expectations for resolution.\n\n- Accurately document all troubleshooting steps, findings, and outcomes within Salesforce to ensure clear case history and enable downstream coordination if needed.\n\n- Escalate unresolved or complex issues to Service Project Coordinators with clear, complete context, including validated scope and recommended next steps.\n\n- Manage and prioritize service queues to ensure all cases are addressed within defined SLA timelines.\n\n- Identify trends, recurring issues, and failure patterns across the portfolio, contributing insights to improve monitoring, processes, and product performance.\n\n- Collaborate cross-functionally with Service Operations, Product, and Engineering teams to improve alert quality, reduce false positives, and enhance troubleshooting workflows.\n\n- Participate in root cause analysis and continuous improvement initiatives to increase remote resolution rates and reduce overall service cost.\n\nQualifications\n\n- BS/BA is preferred.\n\n- 2+ years of experience in technical support, customer support, or operations in a high-volume environment.\n\n- Spanish proficiency is required.\n\n- Strong troubleshooting and problem-solving skills, with the ability to diagnose issues using data and structured thinking.\n\n- Ability to quickly learn and navigate monitoring platforms, CRM systems, and technical tools (Salesforce experience preferred).\n\n- Strong communication skills, with the ability to explain technical concepts clearly to non-technical customers.\n\n- Attention to detail in documenting cases, troubleshooting steps, and outcomes.\n\n- Ability to manage multiple cases simultaneously while maintaining SLA performance.\n\n- Proactive, resourceful, and comfortable operating in a fast-paced, evolving environment.\n\n- Experience in residential solar, electrical systems, or field service environments is preferred.\n\n- Familiarity with OEM monitoring platforms (e.g., Enphase, SolarEdge) is preferred.\n\nSuccess Defined\n\nSuccess in this role is measured by the ability to resolve issues quickly and accurately through remote troubleshooting, while ensuring high-quality case handling and seamless escalation when required.\n\n- Remote Resolution Rate & Timeline\nAchieve target remote resolution rate while maintaining a fast median time to resolution, minimizing the need for site visits and reducing overall service timelines.\n\n- Troubleshooting Quality & Escalation Accuracy\nConsistently identify root causes and execute effective troubleshooting steps, with clear, complete escalations that enable efficient downstream coordination and minimize rework.\n\n- Queue Management & SLA Adherence\nMaintain strong performance against SLA targets by effectively prioritizing and managing case queues, ensuring timely response and resolution across all service requests.\n\nEmployment is contingent upon the successful completion of a background check.\n\nEmployment is contingent upon the successful completion of a background check.\n\nEqual Employment Opportunity\n\nPalmetto embraces diversity and is an Equal Employment Opportunity employer. Employment is decided on the basis of qualifications, merit, and business need. We do not discriminate based upon race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or any other status protected under federal, state, or local law.\n\nTo ensure a fair evaluation, we may use AI to assist in sorting applications, but all final decisions are made by our hiring team and no candidate dispositions are automated. We will keep your information on file for four years from the date of your application. For detailed information about how we handle your data and our use of AI, please review our full privacy policy.\n\nFor more about our Privacy Policy, visit: https://palmetto.com/privacy-policy",
+      "apply_url": "https://jobicy.com/jobs/164574-tech-support-specialist-i-spanish-bilingual",
+      "source": "Jobicy",
+      "posted_at": "2026-11-27T16:26:13.000Z",
+      "scraped_at": "2026-11-28T15:55:20.546Z",
+      "status": "open"
+    },
     {
       "id": "agg:jobicy:164557",
       "hub": "business",
@@ -24,7 +200,7 @@
       "apply_url": "https://jobicy.com/jobs/164557-technical-support-specialist-2",
       "source": "Jobicy",
       "posted_at": "2026-11-27T12:52:15.000Z",
-      "scraped_at": "2026-11-27T17:07:28.472Z",
+      "scraped_at": "2026-11-28T15:55:20.546Z",
       "status": "open"
     },
     {
@@ -46,7 +222,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/qr-8-ltd-eu-economic-and-financial-policy-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T12:35:30.000Z",
-      "scraped_at": "2026-11-27T17:07:27.316Z",
+      "scraped_at": "2026-11-28T15:55:19.596Z",
       "status": "open"
     },
     {
@@ -68,51 +244,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-contract-management-specialist-ii",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T06:02:42.000Z",
-      "scraped_at": "2026-11-27T17:07:27.316Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:jobicy:164384",
-      "hub": "business",
-      "title": "Dutch speaking Support Specialist",
-      "company": "Lightspeed Commerce",
-      "company_id": "agg:jobicy",
-      "priority": false,
-      "category": "Other",
-      "segment": "Jobicy",
-      "level": "Mid",
-      "location": "Belgium,  Germany,  Netherlands,  UK",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Hi there! Thanks for stopping by 👋 Are you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place!",
-      "description": "Hi there! Thanks for stopping by 👋\n\nAre you actively looking for a new opportunity? Or just checking the market? Well… you might just be in the right place!\n\nAs part of Lightspeed’s Support team, you will be the first point of contact for our customers who need assistance, helping with a wide variety of requests all the way from general education to hardware/software investigation and everything in between.\n\nWorking closely with various global teams at Lightspeed, you will investigate, troubleshoot, test and resolve issues that our hospitality customers may be facing during service.\n\nWhat you’ll be doing:\n\n-\nWorking with a truly global, multi-language 24x7 team across APAC, EMEA and NOAM\n\n-\nFlexibility on working days and shifts (weekends included)\n\n-\nHave enthusiastic, positive and knowledgeable interactions with our Hospitality customers, partners and Lightspeed team members, maintaining Lightspeed's Gold Class standard for support via phone, chat and email.\n\n-\nUse consistent troubleshooting techniques to quickly and efficiently identify the source of customer issues and provide a prompt and appropriate solution\n\n-\nWork within our customer support platforms to document, track and resolve interactions\n\n-\nAssist with the identification, reproduction and escalation of product issues and bugs to the Quality Assurance team, tracking through to resolution with each customer, partner and Lightspeed team member\n\n-\nAdvocate and promote improvements to our products and services\n\n-\nOperating within a roster/schedule to ensure high availability of our assistance for our customers (In collaboration with your manager)\n\nWhat you’ll be bringing to the team:\n\n-\nPrevious customer service experience and/or technical support Strong attention to detail with an emphasis on providing an exceptional customer experience\n\n-\nExcellent verbal and written communication skills in Dutch & English\n\n-\nBasic experience using common online, mobile and desktop platforms; iOS, Android, OSX, Windows\n\nEven better if you have, but not necessary:\n\n-\nExperience interacting with customers through Phone, Email, Ticketing and Live Chat platforms\n\n-\nExperience or knowledge of the Hospitality industry\n\n-\nExperience supporting a SaaS product\n\n-\nExperience supporting an iOS application\n\n-\nComputer networking experience or interest\n\nEven better if you have, but not necessary\n\n-\nPassion in technology;\n\n-\nWorking knowledge of Mac OS and basic knowledge of HTML/CSS;\n\n-\nHospitality experience;\n\n-\nFrench written and verbal communication skills;\n\nWe know that people are more than what’s on their CV. If you’re unsure that you have the right profile for the role... hit the ‘Apply’ button and give it a try!\n\nPlease make sure to apply with a CV in English.\n\nWhat’s in it for you:\n\n-\nPTO scheme\n\n-\n400€ annually towards Health and Wellbeing\n\n-\nDental cover\n\n-\nPrivate healthcare\n\n-\nOptical cover\n\n-\nOpportunity to join a growing team, in a fast-paced, high-growth company\n\n-\nWork with a team of incredibly talented and forward-thinking people!\n\n-\nWork for a team that values hard work, and knows how to celebrate the wins\n\n-\nAmazing benefits & perks, including equity for all Lightspeeders\n\nIn short, an opportunity to learn, expand your skill set, forge wonderful relationships and make your mark within the diverse and inclusive Lightspeed family, a true Canadian tech success story.\n\nTo all recruitment agencies: Lightspeed does not accept unsolicited agency resumes. If we have not directly engaged your company in writing to supply candidates for a specific vacancy, Lightspeed will not be responsible for any fees related to unsolicited resumes.\n\nLightspeed is a proud equal opportunity employer and we are committed to creating an inclusive and barrier-free workplace. Lightspeed welcomes and encourages applications from people with disabilities. Accommodations are available on request for candidates taking part in all aspects of the selection process.\n\nWhere to from here?\n\nObviously, this has to be mutually beneficial: we want you to step into a role you love, and we want to offer you a place you’re proud to come to every day. For a glimpse into our world check out our career page here.\n\nLightspeed is building communities through commerce, and we need people from all backgrounds and lived experiences to do that. We were founded in 2005, in Montreal’s gay village and our original members were all part of the LGBTQ+ community. The ethos of our business has been about inclusion from the very beginning, and we strive to provide a workplace where everyone belongs.\n\nWho we are:\n\nPowering the businesses that are the backbone of the global economy, Lightspeed's one-stop commerce platform helps merchants innovate to simplify, scale, and provide exceptional customer experiences. Our cloud commerce solution transforms and unifies online and physical operations, multichannel sales, expansion to new locations, global payments, financial solutions, and connection to supplier networks.\n\nFounded in Montréal, Canada in 2005, Lightspeed is dual-listed on the New York Stock Exchange (NYSE: LSPD) and Toronto Stock Exchange (TSX: LSPD). With teams across North America, Europe, and Asia Pacific, the company serves retail, hospitality, and golf businesses in over 100 countries.\n\nLightspeed handles your information in accordance with our Applicant Privacy Statement.",
-      "apply_url": "https://jobicy.com/jobs/164384-dutch-speaking-support-specialist",
-      "source": "Jobicy",
-      "posted_at": "2026-11-26T12:56:50.000Z",
-      "scraped_at": "2026-11-27T17:07:28.472Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:jobicy:164349",
-      "hub": "business",
-      "title": "Assistant VIP Relationship Manager",
-      "company": "OKX",
-      "company_id": "agg:jobicy",
-      "priority": false,
-      "category": "Other",
-      "segment": "Jobicy",
-      "level": "Mid",
-      "location": "Poland",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.",
-      "description": "Who We Are\n\nAt OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom.\n\nOKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions seeking access to crypto markets. We are safe and reliable, backed by our Proof of Reserves.\n\nAcross our multiple offices globally, we are united by our core principles: We Before Me, Do the Right Thing, and Get Things Done. These shared values drive our culture, shape our processes, and foster a friendly, rewarding, and diverse environment for every OK-er. OKX is part of OKG, a group that brings the value of Blockchain to users around the world, through our leading products OKX, OKX Wallet, OKLink and more.\n\nAbout the Opportunity\n\nWe are looking for a proactive and client-focused Assistant VIP Relationship Manager to join our Poland team.\n\nIn this role, you will support the VIP Relationship Management team in delivering an exceptional experience to high-value clients, including active traders, high-net-worth individuals, family offices, prop trading desks, and smaller corporate clients. You will assist with client onboarding, relationship management, retention initiatives, and day-to-day client requests, while developing your knowledge of OKX products and the wider crypto market.\n\nWhat You’ll Be Doing\n\n-\nSupport VIP Relationship Managers in managing and retaining a portfolio of VIP clients.\n\n-\nAssist with onboarding, KYC documentation, account set-up, and ongoing client servicing.\n\n-\nRespond promptly to client queries and coordinate with internal teams to resolve account, product, or operational issues.\n\n-\nMaintain accurate client records, interaction notes, and follow-up actions in relevant systems.\n\n-\nHelp identify opportunities to improve client engagement, retention, trading activity, and Assets Under Management (AUM).\n\nClient Engagement and Growth\n\n-\nSupport the execution of client engagement and retention initiatives for the Poland market.\n\n-\nAssist with preparing client communications, account reviews, and market or product updates.\n\n-\nIdentify potential VIP prospects and referral opportunities, escalating qualified leads to the VIP RM team.\n\n-\nSupport local events, client meetings, and partnership activities where required.\n\nProduct and Market Support\n\n-\nDevelop a strong understanding of OKX products, including spot and derivatives trading, Earn, staking, and fiat products.\n\n-\nGather client feedback and share insights with the VIP RM, product, and operations teams.\n\n-\nMonitor market developments and competitor activity relevant to VIP clients in Poland and the wider CEE region.\n\nCompliance and Operations\n\n-\nSupport adherence to internal policies and regulatory requirements, including KYC, AML, and client due diligence processes.\n\n-\nEscalate potential compliance, operational, or client-risk matters promptly to the relevant teams.\n\n-\nWork closely with operations, compliance, legal, and product teams to ensure a smooth client experience.\n\nWhat We Look For In You\n\n-\nBachelor’s degree in Business, Marketing, Finance, or a related field, or equivalent relevant experience.\n\n-\nFluency in English and Polish; additional CEE languages, such as Russian or Ukrainian, are an advantage.\n\n-\nStrong interest in cryptocurrency, financial markets, fintech, or wealth management.\n\nNice to Haves\n\n-\n\n-\n1–3 years’ experience in client services, account management, business development, sales support, or operations within crypto, fintech, trading, banking, or wealth management.\n\n-\nExperience supporting high-value or professional clients is preferred.\n\n-\nGood understanding of cryptocurrency products and trading platforms, or the ability to develop this knowledge quickly.\n\n-\nStrong organisational skills, with the ability to manage multiple client requests and priorities.\n\n-\nComfortable working with data, CRM systems, and performance dashboards.\n\nPerks & Benefits\n\n-\nCompetitive total compensation package\n\n-\nVarious team building programs and company events\n\n-\nMore that we love to tell you along the process!\n\n#CL-GB1\n\nNotice:\n\nAll official OKX vacancies are published on this website. While roles may appear on selected third-party platforms from time to time, information on other sites may be inaccurate or outdated. If in doubt, please apply directly through our official careers website.\n\nInformation collected and processed as part of the recruitment process of any job application you choose to submit is subject to OKX's Candidate Privacy Notice.",
-      "apply_url": "https://jobicy.com/jobs/164349-assistant-vip-relationship-manager",
-      "source": "Jobicy",
-      "posted_at": "2026-11-26T10:09:40.000Z",
-      "scraped_at": "2026-11-27T17:07:28.472Z",
+      "scraped_at": "2026-11-28T15:55:19.596Z",
       "status": "open"
     },
     {
@@ -134,7 +266,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T09:00:11.000Z",
-      "scraped_at": "2026-11-27T17:07:27.318Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -156,7 +288,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-bilingual-spanish",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T06:01:37.000Z",
-      "scraped_at": "2026-11-27T17:07:27.316Z",
+      "scraped_at": "2026-11-28T15:55:19.596Z",
       "status": "open"
     },
     {
@@ -178,7 +310,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/partners-behavioral-health-management-access-member-services-specialist-remote-nc",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T02:40:09.000Z",
-      "scraped_at": "2026-11-27T17:07:27.320Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -200,7 +332,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:33:00.000Z",
-      "scraped_at": "2026-11-27T17:07:27.318Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -222,7 +354,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-inpatient-coding-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:32:22.000Z",
-      "scraped_at": "2026-11-27T17:07:27.316Z",
+      "scraped_at": "2026-11-28T15:55:19.596Z",
       "status": "open"
     },
     {
@@ -244,7 +376,7 @@
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6264795004",
       "source": "greenhouse",
       "posted_at": "2026-11-25T06:45:27-05:00",
-      "scraped_at": "2026-11-27T17:07:14.129Z",
+      "scraped_at": "2026-11-28T15:55:13.787Z",
       "status": "open"
     },
     {
@@ -266,7 +398,7 @@
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126669004",
       "source": "greenhouse",
       "posted_at": "2026-11-25T06:45:27-05:00",
-      "scraped_at": "2026-11-27T17:07:14.129Z",
+      "scraped_at": "2026-11-28T15:55:13.787Z",
       "status": "open"
     },
     {
@@ -288,7 +420,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T06:02:45.000Z",
-      "scraped_at": "2026-11-27T17:07:27.320Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -310,7 +442,7 @@
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8213860003",
       "source": "greenhouse",
       "posted_at": "2026-11-25T03:05:04-05:00",
-      "scraped_at": "2026-11-27T17:06:56.370Z",
+      "scraped_at": "2026-11-28T15:55:05.595Z",
       "status": "open"
     },
     {
@@ -332,7 +464,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T18:31:23.000Z",
-      "scraped_at": "2026-11-27T17:07:27.318Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -354,7 +486,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-senior-ta-operations-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T17:01:17.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -376,7 +508,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/custom-data-processing-retail-support-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T17:00:36.000Z",
-      "scraped_at": "2026-11-27T17:07:27.320Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -398,7 +530,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-new-college-graduate",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T06:02:28.000Z",
-      "scraped_at": "2026-11-27T17:07:27.316Z",
+      "scraped_at": "2026-11-28T15:55:19.596Z",
       "status": "open"
     },
     {
@@ -420,7 +552,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-chief-of-staff-director-product",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T06:01:48.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -442,7 +574,7 @@
       "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8383172",
       "source": "greenhouse",
       "posted_at": "2026-11-24T03:14:31-05:00",
-      "scraped_at": "2026-11-27T17:06:43.598Z",
+      "scraped_at": "2026-11-28T15:54:56.852Z",
       "status": "open"
     },
     {
@@ -464,7 +596,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:56.000Z",
-      "scraped_at": "2026-11-27T17:07:27.316Z",
+      "scraped_at": "2026-11-28T15:55:19.596Z",
       "status": "open"
     },
     {
@@ -486,7 +618,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elation-health-technical-support-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:03.000Z",
-      "scraped_at": "2026-11-27T17:07:27.320Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -508,7 +640,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/umaez-llc-customer-support-resolution-outbound-retention-specialist-voice",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T17:00:23.000Z",
-      "scraped_at": "2026-11-27T17:07:27.320Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -530,7 +662,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/jobgether-email-crm-marketing-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T15:46:33.000Z",
-      "scraped_at": "2026-11-27T17:07:27.320Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -552,7 +684,7 @@
       "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8258146",
       "source": "greenhouse",
       "posted_at": "2026-11-23T02:36:38-05:00",
-      "scraped_at": "2026-11-27T17:06:43.598Z",
+      "scraped_at": "2026-11-28T15:54:56.852Z",
       "status": "open"
     },
     {
@@ -574,7 +706,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T18:31:25.000Z",
-      "scraped_at": "2026-11-27T17:07:27.317Z",
+      "scraped_at": "2026-11-28T15:55:19.596Z",
       "status": "open"
     },
     {
@@ -596,7 +728,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/furry-fellas-pet-service-llc-part-time-remote-administrative-operations-bookkeeping-specialist-furry-fellas",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T17:01:01.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -618,7 +750,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/aveanna-healthcare-patient-support-representative-remote",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T17:00:16.000Z",
-      "scraped_at": "2026-11-27T17:07:27.320Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -640,7 +772,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tines-paralegal",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T06:02:33.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -662,7 +794,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:32:33.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -684,7 +816,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:31:39.000Z",
-      "scraped_at": "2026-11-27T17:07:27.317Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -706,7 +838,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/oscar-health-bilingual-spanish-physician-assistant-virtual-health-assessment-ga-license-required",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:02:17.000Z",
-      "scraped_at": "2026-11-27T17:07:27.317Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -728,7 +860,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/medamerica-claims-specialist-west-coast-preferred",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:44.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -750,7 +882,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vessel-advisors-accounts-payable-ap-specialist-staff-accountant",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:40.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -772,7 +904,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/remotepass-eor-partnerships-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:19.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -794,7 +926,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vivant-talent-acquisition-specialist-remote-latam",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:05.000Z",
-      "scraped_at": "2026-11-27T17:07:27.317Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -816,7 +948,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vital-care-infusion-services-rcm-intake-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:00.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -838,7 +970,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vital-care-infusion-services-collections-specialist-rcm",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:00:54.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -860,7 +992,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/natera-patient-success-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:00:12.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -882,7 +1014,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/resolv-global-remote-customer-support-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:00:09.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -904,7 +1036,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/sezzle-customer-service-agent",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T18:32:06.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -926,7 +1058,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/talkspace-care-coordinator-manager",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T18:31:58.000Z",
-      "scraped_at": "2026-11-27T17:07:27.317Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -948,7 +1080,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/resolv-global-bilingual-customer-support-specialist-english-french-canadian",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T17:00:30.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -970,7 +1102,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/global-dimensions-llc-part-time-hubzone-business-operations-support-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T17:00:26.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -992,7 +1124,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6261770004",
       "source": "greenhouse",
       "posted_at": "2026-11-20T14:31:36-05:00",
-      "scraped_at": "2026-11-27T17:06:37.969Z",
+      "scraped_at": "2026-11-28T15:54:47.816Z",
       "status": "open"
     },
     {
@@ -1014,7 +1146,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/mercury-customer-support-specialist-risk",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:14.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -1036,7 +1168,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-bilingual-spanish-speaking-medical-assistant",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:10.000Z",
-      "scraped_at": "2026-11-27T17:07:27.317Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -1058,7 +1190,7 @@
       "apply_url": "https://jobs.lever.co/ro/2d8805ac-9fa3-4e57-9e1f-da0f54ca95e2",
       "source": "lever",
       "posted_at": "2026-11-19T21:43:07.718Z",
-      "scraped_at": "2026-11-27T17:07:24.660Z",
+      "scraped_at": "2026-11-28T15:55:17.839Z",
       "status": "open"
     },
     {
@@ -1080,7 +1212,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/finch-legal-intake-specialist-bilingual-english-spanish-saturday-wednesday-6-00a-4-00p-est",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T17:00:35.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -1102,7 +1234,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/providence-patient-services-specialist-remote",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T17:00:29.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.599Z",
       "status": "open"
     },
     {
@@ -1124,7 +1256,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/driversnote-customer-support-specialist-30-hrs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T08:26:44.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.600Z",
       "status": "open"
     },
     {
@@ -1146,7 +1278,7 @@
       "apply_url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8521852002",
       "source": "greenhouse",
       "posted_at": "2026-11-19T07:42:02-05:00",
-      "scraped_at": "2026-11-27T17:06:59.470Z",
+      "scraped_at": "2026-11-28T15:55:08.582Z",
       "status": "open"
     },
     {
@@ -1168,7 +1300,7 @@
       "apply_url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8521816002",
       "source": "greenhouse",
       "posted_at": "2026-11-19T07:42:02-05:00",
-      "scraped_at": "2026-11-27T17:06:59.470Z",
+      "scraped_at": "2026-11-28T15:55:08.582Z",
       "status": "open"
     },
     {
@@ -1190,7 +1322,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T06:01:57.000Z",
-      "scraped_at": "2026-11-27T17:07:27.317Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -1212,7 +1344,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/instacart-bilingual-customer-experience-t3-specialist-spanish",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T06:01:49.000Z",
-      "scraped_at": "2026-11-27T17:07:27.317Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -1234,7 +1366,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-purchasing-coordinator-remote",
       "source": "We Work Remotely",
       "posted_at": "2026-11-18T11:31:49.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -1256,7 +1388,7 @@
       "apply_url": "https://job-boards.greenhouse.io/cultureamp/jobs/8394839",
       "source": "greenhouse",
       "posted_at": "2026-11-16T23:53:41-05:00",
-      "scraped_at": "2026-11-27T17:06:40.975Z",
+      "scraped_at": "2026-11-28T15:54:50.329Z",
       "status": "open"
     },
     {
@@ -1278,7 +1410,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6261778004",
       "source": "greenhouse",
       "posted_at": "2026-11-16T17:00:58-05:00",
-      "scraped_at": "2026-11-27T17:06:37.969Z",
+      "scraped_at": "2026-11-28T15:54:47.816Z",
       "status": "open"
     },
     {
@@ -1300,7 +1432,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/prospex-crm-business-development-specialist-1",
       "source": "We Work Remotely",
       "posted_at": "2026-11-16T16:21:25.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.600Z",
       "status": "open"
     },
     {
@@ -1322,7 +1454,7 @@
       "apply_url": "https://jobs.lever.co/octoenergy/d70691dd-a9fc-4db9-9d8c-3778ec4137fa",
       "source": "lever",
       "posted_at": "2026-11-16T14:13:14.273Z",
-      "scraped_at": "2026-11-27T17:06:57.791Z",
+      "scraped_at": "2026-11-28T15:55:06.031Z",
       "status": "open"
     },
     {
@@ -1344,7 +1476,7 @@
       "apply_url": "https://jobs.lever.co/octoenergy/6177cea8-69ee-4c69-8a90-78e3a131ad2b",
       "source": "lever",
       "posted_at": "2026-11-16T14:12:20.007Z",
-      "scraped_at": "2026-11-27T17:06:57.791Z",
+      "scraped_at": "2026-11-28T15:55:06.031Z",
       "status": "open"
     },
     {
@@ -1366,7 +1498,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/collette-travel-service-inc-group-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-14T17:00:29.000Z",
-      "scraped_at": "2026-11-27T17:07:27.321Z",
+      "scraped_at": "2026-11-28T15:55:19.600Z",
       "status": "open"
     },
     {
@@ -1388,7 +1520,7 @@
       "apply_url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
       "source": "Remotive",
       "posted_at": "2026-11-13T17:29:57.000Z",
-      "scraped_at": "2026-11-27T17:07:27.804Z",
+      "scraped_at": "2026-11-28T15:55:20.012Z",
       "status": "open"
     },
     {
@@ -1410,7 +1542,7 @@
       "apply_url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8186832",
       "source": "greenhouse",
       "posted_at": "2026-11-13T17:08:08-05:00",
-      "scraped_at": "2026-11-27T17:07:14.110Z",
+      "scraped_at": "2026-11-28T15:55:13.803Z",
       "status": "open"
     },
     {
@@ -1432,7 +1564,7 @@
       "apply_url": "https://jobs.lever.co/includedhealth/ebbbe036-c260-477b-88bb-104650f9bd66",
       "source": "lever",
       "posted_at": "2026-11-13T15:27:00.886Z",
-      "scraped_at": "2026-11-27T17:07:19.472Z",
+      "scraped_at": "2026-11-28T15:55:17.828Z",
       "status": "open"
     },
     {
@@ -1454,7 +1586,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/metics-media-content-creator-youtube",
       "source": "We Work Remotely",
       "posted_at": "2026-11-13T13:59:29.000Z",
-      "scraped_at": "2026-11-27T17:07:27.318Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -1476,7 +1608,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6260859004",
       "source": "greenhouse",
       "posted_at": "2026-11-13T08:56:59-05:00",
-      "scraped_at": "2026-11-27T17:06:37.969Z",
+      "scraped_at": "2026-11-28T15:54:47.816Z",
       "status": "open"
     },
     {
@@ -1498,7 +1630,7 @@
       "apply_url": "https://jobs.lever.co/includedhealth/1f0f1564-6e23-4ade-aeca-f4a974d2b96e",
       "source": "lever",
       "posted_at": "2026-11-12T18:46:38.364Z",
-      "scraped_at": "2026-11-27T17:07:19.472Z",
+      "scraped_at": "2026-11-28T15:55:17.828Z",
       "status": "open"
     },
     {
@@ -1520,7 +1652,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator",
       "source": "We Work Remotely",
       "posted_at": "2026-11-12T17:02:20.000Z",
-      "scraped_at": "2026-11-27T17:07:27.319Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -1542,7 +1674,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6260698004",
       "source": "greenhouse",
       "posted_at": "2026-11-12T14:38:53-05:00",
-      "scraped_at": "2026-11-27T17:06:37.969Z",
+      "scraped_at": "2026-11-28T15:54:47.815Z",
       "status": "open"
     },
     {
@@ -1564,7 +1696,7 @@
       "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
       "source": "Remotive",
       "posted_at": "2026-11-11T20:17:48.000Z",
-      "scraped_at": "2026-11-27T17:07:27.804Z",
+      "scraped_at": "2026-11-28T15:55:20.012Z",
       "status": "open"
     },
     {
@@ -1586,7 +1718,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vector-outsourcing-solutions-phils-inc-senior-accounting-specialist-work-from-home",
       "source": "We Work Remotely",
       "posted_at": "2026-11-11T17:01:20.000Z",
-      "scraped_at": "2026-11-27T17:07:27.320Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -1608,7 +1740,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/magic-inc-client-account-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-11T17:00:36.000Z",
-      "scraped_at": "2026-11-27T17:07:27.322Z",
+      "scraped_at": "2026-11-28T15:55:19.600Z",
       "status": "open"
     },
     {
@@ -1630,7 +1762,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/weekday-interview-coordination-no-show-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-11T17:00:32.000Z",
-      "scraped_at": "2026-11-27T17:07:27.322Z",
+      "scraped_at": "2026-11-28T15:55:19.600Z",
       "status": "open"
     },
     {
@@ -1652,7 +1784,7 @@
       "apply_url": "https://jobs.lever.co/octoenergy/17e30055-b917-45f7-bfb5-e5ee6c1235e8",
       "source": "lever",
       "posted_at": "2026-11-11T14:06:39.648Z",
-      "scraped_at": "2026-11-27T17:06:57.792Z",
+      "scraped_at": "2026-11-28T15:55:06.031Z",
       "status": "open"
     },
     {
@@ -1674,7 +1806,7 @@
       "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
       "source": "Remotive",
       "posted_at": "2026-11-11T09:11:58.000Z",
-      "scraped_at": "2026-11-27T17:07:27.804Z",
+      "scraped_at": "2026-11-28T15:55:20.012Z",
       "status": "open"
     },
     {
@@ -1696,7 +1828,7 @@
       "apply_url": "https://job-boards.greenhouse.io/clara/jobs/5169731007",
       "source": "greenhouse",
       "posted_at": "2026-11-09T15:44:33-05:00",
-      "scraped_at": "2026-11-27T17:06:59.526Z",
+      "scraped_at": "2026-11-28T15:55:08.622Z",
       "status": "open"
     },
     {
@@ -1718,7 +1850,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/nm-mitchell-consultancy-ltd-remote-scheduling-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-09T03:24:16.000Z",
-      "scraped_at": "2026-11-27T17:07:27.318Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -1740,7 +1872,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/collective-residential-offshore-virtual-executive-assistant-to-the-ceo",
       "source": "We Work Remotely",
       "posted_at": "2026-11-06T07:13:00.000Z",
-      "scraped_at": "2026-11-27T17:07:27.320Z",
+      "scraped_at": "2026-11-28T15:55:19.598Z",
       "status": "open"
     },
     {
@@ -1762,7 +1894,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/paid-ads-academy-paid-ads-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-11-05T21:33:36.000Z",
-      "scraped_at": "2026-11-27T17:07:27.318Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -1784,7 +1916,7 @@
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6105549004",
       "source": "greenhouse",
       "posted_at": "2026-11-05T03:56:40-05:00",
-      "scraped_at": "2026-11-27T17:07:14.130Z",
+      "scraped_at": "2026-11-28T15:55:13.787Z",
       "status": "open"
     },
     {
@@ -1806,7 +1938,7 @@
       "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8352299",
       "source": "greenhouse",
       "posted_at": "2026-11-04T07:05:48-05:00",
-      "scraped_at": "2026-11-27T17:06:43.598Z",
+      "scraped_at": "2026-11-28T15:54:56.852Z",
       "status": "open"
     },
     {
@@ -1828,7 +1960,7 @@
       "apply_url": "https://job-boards.greenhouse.io/clara/jobs/5283621007",
       "source": "greenhouse",
       "posted_at": "2026-11-03T16:55:52-05:00",
-      "scraped_at": "2026-11-27T17:06:59.526Z",
+      "scraped_at": "2026-11-28T15:55:08.622Z",
       "status": "open"
     },
     {
@@ -1850,7 +1982,7 @@
       "apply_url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
       "source": "Remotive",
       "posted_at": "2026-11-02T20:01:00.000Z",
-      "scraped_at": "2026-11-27T17:07:27.804Z",
+      "scraped_at": "2026-11-28T15:55:20.012Z",
       "status": "open"
     },
     {
@@ -1872,7 +2004,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/salesloft-people-operations-coordinator-temp-to-fte-opportunity",
       "source": "We Work Remotely",
       "posted_at": "2026-11-02T07:31:04.000Z",
-      "scraped_at": "2026-11-27T17:07:27.318Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -1894,7 +2026,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/connexus-resource-group-inc-customer-service-representative-work-from-home",
       "source": "We Work Remotely",
       "posted_at": "2026-11-01T17:00:19.000Z",
-      "scraped_at": "2026-11-27T17:07:27.322Z",
+      "scraped_at": "2026-11-28T15:55:19.600Z",
       "status": "open"
     },
     {
@@ -1916,7 +2048,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/axon-sr-technical-support-representative",
       "source": "We Work Remotely",
       "posted_at": "2026-10-31T16:00:16.000Z",
-      "scraped_at": "2026-11-27T17:07:27.322Z",
+      "scraped_at": "2026-11-28T15:55:19.600Z",
       "status": "open"
     },
     {
@@ -1938,7 +2070,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/prospex-crm-business-development-specialist",
       "source": "We Work Remotely",
       "posted_at": "2026-10-30T19:50:39.000Z",
-      "scraped_at": "2026-11-27T17:07:27.322Z",
+      "scraped_at": "2026-11-28T15:55:19.600Z",
       "status": "open"
     },
     {
@@ -1960,7 +2092,7 @@
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/5808193004",
       "source": "greenhouse",
       "posted_at": "2026-10-30T08:37:44-04:00",
-      "scraped_at": "2026-11-27T17:07:14.130Z",
+      "scraped_at": "2026-11-28T15:55:13.787Z",
       "status": "open"
     },
     {
@@ -1982,29 +2114,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/wolt-english-english-speaking-support-associate-full-time-remote",
       "source": "We Work Remotely",
       "posted_at": "2026-10-30T07:31:12.000Z",
-      "scraped_at": "2026-11-27T17:07:27.318Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:imerit-technology-ai-data-quality-specialist-ai-trainer",
-      "hub": "business",
-      "title": "AI Data Quality Specialist - AI Trainer",
-      "company": "iMerit Technology",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World, California",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: California URL: https://imerit.ai/ About the opportunity We’re seeking detail-oriented professionals to review AI-generated content and annotated data for accuracy, c…",
-      "description": "Headquarters: California\n\nURL: https://imerit.ai/\n\nAbout the opportunity\n\nWe’re seeking detail-oriented professionals to review AI-generated content and annotated data for accuracy, clarity, and consistency. This role is well suited to candidates with backgrounds in editing, teaching, instructional design, quality assurance, research, or AI data annotation.\n\nYou will apply detailed written guidelines, identify subtle errors, and explain your decisions clearly. Assignments may include written content, image comparisons, and other evaluation tasks that require sustained focus and independent judgment.\n\nWhat you will do\n\n- Review AI-generated responses and annotated data against project guidelines and scoring rubrics.\n\n- Identify errors, inconsistencies, unsupported statements, and cases that require further review.\n\n- Write clear, specific feedback explaining what is incorrect and how it should be improved.\n\n- Compare images or video frames to identify subtle visual differences, where required.\n\n- Maintain consistent judgments across lengthy tasks and multiple documents.\n\n- Incorporate feedback and participate in calibration exercises to align with project standards.\n\n- Flag unclear guidelines and recommend improvements to rubrics, SOPs, or review instructions.\n\n- Manage assignments independently and meet agreed quality and delivery expectations.\n\nTo apply: https://weworkremotely.com/remote-jobs/imerit-technology-ai-data-quality-specialist-ai-trainer",
-      "apply_url": "https://weworkremotely.com/remote-jobs/imerit-technology-ai-data-quality-specialist-ai-trainer",
-      "source": "We Work Remotely",
-      "posted_at": "2026-10-28T22:44:12.000Z",
-      "scraped_at": "2026-11-27T17:07:27.318Z",
+      "scraped_at": "2026-11-28T15:55:19.597Z",
       "status": "open"
     },
     {
@@ -2026,7 +2136,7 @@
       "apply_url": "https://job-boards.greenhouse.io/clara/jobs/5272406007",
       "source": "greenhouse",
       "posted_at": "2026-10-28T19:14:27-04:00",
-      "scraped_at": "2026-11-27T17:06:59.526Z",
+      "scraped_at": "2026-11-28T15:55:08.622Z",
       "status": "open"
     },
     {
@@ -2048,7 +2158,7 @@
       "apply_url": "https://job-boards.greenhouse.io/clara/jobs/5272446007",
       "source": "greenhouse",
       "posted_at": "2026-10-28T19:13:55-04:00",
-      "scraped_at": "2026-11-27T17:06:59.526Z",
+      "scraped_at": "2026-11-28T15:55:08.622Z",
       "status": "open"
     },
     {
@@ -2070,7 +2180,7 @@
       "apply_url": "https://job-boards.greenhouse.io/clara/jobs/5230227007",
       "source": "greenhouse",
       "posted_at": "2026-10-28T19:04:14-04:00",
-      "scraped_at": "2026-11-27T17:06:59.526Z",
+      "scraped_at": "2026-11-28T15:55:08.622Z",
       "status": "open"
     },
     {
@@ -2092,117 +2202,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3",
       "source": "We Work Remotely",
       "posted_at": "2026-10-28T15:26:29.000Z",
-      "scraped_at": "2026-11-27T17:07:27.322Z",
-      "status": "open"
-    },
-    {
-      "id": "greenhouse:mercury:6232781004",
-      "hub": "business",
-      "title": "Workplace Experience Specialist - NYC",
-      "company": "Mercury",
-      "company_id": "mercury",
-      "priority": false,
-      "category": "Other",
-      "segment": "Startup Banking",
-      "level": "Mid",
-      "location": "New York, NY",
-      "employment_type": "full-time",
-      "comp_min": 85500,
-      "comp_max": 96200,
-      "summary": "This is an in-office position, where you are expected to be in the office 5 days a week, from 9:00am - 5:00pm, with 2 days a month remote.",
-      "description": "This is an in-office position, where you are expected to be in the office 5 days a week, from 9:00am - 5:00pm, with 2 days a month remote.\n\nMercury is looking for a Workplace Experience Specialist to bring our culture to life in our New York office through the operations of daily life in the space. This role owns the day-to-day office experience for our NYC team, ensuring that the environment people walk into each day reflects Mercury's thoughtful approach to design, quality, and connection. Our offices are where teams build relationships, solve difficult problems together, and experience the culture that makes working here meaningful.\n\nIn addition to running the daily experience, this role will support the cultural moments that punctuate the year: monthly office events, onsites hosted in NYC, and annual celebrations. You'll join a team that creates thoughtful, memorable moments for our employees with the same care we put into our products, and you'll partner closely with the broader People team, IT, and Finance on the larger operational pieces. Because our team is lean, your impact will be immediate — you'll set the tone for how Mercury's New York hub feels to the people in it.\n\nWhat You'll Do\n\n- Serve as the on-site presence and cultural ambassador for the NYC office every day, welcoming employees, guests, candidates, and visiting teammates.\n\n- Own the daily operations of the space — lunch, kitchen, supply stocking, incoming/outgoing mail and deliveries, and visitor management — acting as the first point of contact for office questions and requests, resolving what you can and escalating what needs a broader fix.\n\n- Keep the office beautiful, organized, and aligned with Mercury’s aesthetic.\n\n- Shape a distinct in-office culture by listening to employee feedback and thoughtfully balancing individual requests with team needs, resources, and the overall workplace experience.\n\n- Own monthly office events from concept through execution, building a program of gatherings that reflects Mercury’s culture and draws the local team in.\n\n- Manage relationships with onsite vendors (cleaning, catering, snacks, plants, building maintenance) and track facilities and building requests to resolution, operating within your office budget.\n\n- Set up desks, meeting rooms, and AV for new hires, guests, and visiting teams, and own the basics of office access and safety (badges, visitor sign-in, emergency procedures).\n\n- Support the planning and execution of onsites and company events hosted in the NYC space, as well as broader employee experience initiatives — from All Hands and virtual events to merch production and cultural programs.\n\n- Identify and lead improvements to office spaces, systems, and services to meet the evolving needs of a growing team.\n\n- Communicate office updates, event invitations, and reminders clearly to the local team.\n\nWhat Makes You a Great Fit\n\n- Excited to be in office M-F, 9:00am - 5:00pm\n\n- 2-3+ years of experience in office management.\n\n- Genuine warmth with people and an instinct for anticipating what someone needs before they ask.\n\n- Exceptional attention to detail and the organization to keep a dozen small threads moving without dropping any.\n\n- Sound judgment about what to solve yourself and what to escalate with a little guidance from your manager, and the initiative to act without waiting to be asked.\n\n- A refined eye for design and a deep appreciation for how a well-considered space makes people feel.\n\n- Clear, friendly written communication across Slack, email, and signage.\n\n- A collaborative team player who proactively asks for and acts on feedback, and pitches in on team activities beyond your core responsibilities when the opportunity comes up.\n\n- NYC-based, with the expectation that you’re in the office every day — this role is on-site and hands-on by design, including moving boxes, resetting furniture, and being on your feet. Ability to lift 25 pounds if needed.\n\n- Curiosity about people and what makes a space feel special.\n\nMercury values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\n\n#LI-JH1\nTotal Rewards\nThe total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.\n\nOur salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.\n\nOur target new hire base salary ranges for this role are the following:\n\nUS employees in New York City, Los Angeles, Seattle, or the San Francisco Bay Area:\n$85,500—$96,200 USD",
-      "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6232781004",
-      "source": "greenhouse",
-      "posted_at": "2026-10-28T14:13:34-04:00",
-      "scraped_at": "2026-11-27T17:06:37.970Z",
-      "status": "open"
-    },
-    {
-      "id": "lever:octopus-energy:21af1f6e-4454-48d8-9d1b-a5ceac4aff7c",
-      "hub": "business",
-      "title": "EV Sales Specialist (B2C)",
-      "company": "Octopus Energy",
-      "company_id": "octopus-energy",
-      "priority": false,
-      "category": "Other",
-      "segment": "Energy Retailer & Tech",
-      "level": "Mid",
-      "location": "Weybridge (GB)",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "What we do. Electric Car Leasing Why we do it. Greener. Fairer. Future. About the opportunity HEADING 3 - Speak to customers interested in leasing an electric vehicle and qualifyin…",
-      "description": "What we do. Electric Car Leasing\n \nWhy we do it. Greener. Fairer. Future.\n \n\nAbout the opportunity HEADING 3\n\n- Speak to customers interested in leasing an electric vehicle and qualifying the right one for them\n\n- Manage the end to end sales pipeline with customers - from lead through to delivery and deliver sales in line with targets\n\n- Manage customer orders in progress and supervise order processing\n\n- Continue planning and targeting of the acquisition of new customers\n\n- Recording customer satisfaction to ensure that customers are having the best experience\n\n- Provide excellent customer service both through the sales process and also in after-sales customer care\n\n- Strategically build your pipeline working with the team to create strong relationships both with internal stakeholders as well as with our customers both on a consumer and business level\n\n- Sales experience welcome, whether that's in a customer-facing role, recruitment, or anywhere you've had to persuade, pitch, or close\n\n- Experience in technology-driven sales processes (CRM, digital sales)\n\n- Proven track record of working in a target driven role and providing excellent customer experiences\n\n- Strong communication skills, a passionate drive, resilience, and a humble attitude\n\n- An inquisitive nature with the ability to gather information to align customer needs with tailored solutions\n\n- A genuine passion for going above and beyond for customers and a strong passion for Electric Vehicles, sustainability and/or the automotive industry\n\n- A start up / entrepreneurial mind-set being able to adjust to change and keep up with a fast moving business\n\n- A constant focus on improving and developing personally and within a business\n\n- Ideally if you have previous experience within fleet, leasing or selling a salary sacrifice product - this is a bonus!\n\n- 💰 Wondering what the salary for this role is? Just ask us! On a call with one of our recruiters it's something we always cover as we genuinely want to match your experience with the correct salary. The reason why we don't advertise is because we honestly have a degree of flexibility and would never want salary to be a reason why someone doesn't apply to Octopus - what's more important to us is finding the right octofit!\n\n- 🎉 Octopus Energy Group is a unique culture. An organisation where people learn, decide, and build quicker. Where people work with autonomy, alongside a wide range of amazing co-owners, on projects that break new ground. We want your hard work to be rewarded with perks you actually care about! 🎁 Visit our perks hub - Octopus Employee Benefits\n\n- 🏆 Octopus Electric Vehicles, part of the Octopus Energy Group, won the Sunday Times best company to work for in 2024. We were named 6th out of the top 100 start-ups to work for by Tempo in 2025 and on Glassdoor we were voted 50 best places to work in 2022. Our Group CEO, Greg has recorded a podcast about our culture and how we empower our people. We’ve also been placed in the top 10 companies for senior leadership\n\n- P.s. 🐶 just to let you know, we are dog friendly company so you may see our 4 legged friends in the offices - feel free to bring yours! Rest assured though, we've taken lots of precautions for those who have allergies\n\n-\n🤖 We use AI to help us assess applications fairly and objectively. We’re totally fine with you using AI as a tool to help prepare too. That said, when we get to the interview and assessment stage, we’re really interested in hearing your unique perspective and real-world stories. That’s the stuff we can’t get from a bot or a prompt!",
-      "apply_url": "https://jobs.lever.co/octoenergy/21af1f6e-4454-48d8-9d1b-a5ceac4aff7c",
-      "source": "lever",
-      "posted_at": "2026-10-27T10:56:29.554Z",
-      "scraped_at": "2026-11-27T17:06:57.791Z",
-      "status": "open"
-    },
-    {
-      "id": "lever:octopus-energy:caec47a9-304e-498d-858e-9f7a568fe81e",
-      "hub": "business",
-      "title": "Sales Specialist B2C (Electric Vehicles) (m/w/d)",
-      "company": "Octopus Energy",
-      "company_id": "octopus-energy",
-      "priority": false,
-      "category": "Other",
-      "segment": "Energy Retailer & Tech",
-      "level": "Mid",
-      "location": "Munich (DE)",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Was wir tun. Elektroauto via Entgeltumwandlung Warum wir es tun. Bewusster. Fairer. Zukunftsorientierter.",
-      "description": "Was wir tun. Elektroauto via Entgeltumwandlung\nWarum wir es tun. Bewusster. Fairer. Zukunftsorientierter.\n\nDeine Mission:\nBei Octopus Electric Vehicles (OEV) Germany gestalten wir die Mobilität der Zukunft direkt am Arbeitsplatz. Dafür suchen wir Menschen, die gerne beraten, Verantwortung übernehmen und Freude daran haben, gemeinsam etwas Neues aufzubauen.\nDu bist die Verbindung zwischen unseren Firmenkund*innen und ihren Mitarbeitenden. Du berätst Mitarbeitende unserer Partnerunternehmen persönlich und auf Augenhöhe von der ersten Frage zu Elektrofahrzeugen und Ladetechnologie bis hin zur Bestellung. Du zeigst ihnen, was das für ihr Nettoeinkommen bedeutet und findest mit ihnen das passende Auto.\nWir bauen Octopus EV in Deutschland gerade auf. Du gestaltest also von Anfang an mit, wie gute Beratung bei uns aussieht. Dabei entwickelst du unseren Beratungsprozess weiter, bringst deine Ideen ein und sorgst dafür, dass die Erfahrung für unsere Kund*innen einfach, persönlich und gut wird.\n\nIndividuelle Beratung von Mitarbeitenden: Du berätst Mitarbeitende persönlich zu Elektrofahrzeugen, Ladetechnologien und den steuerlichen Vorteilen ihres Arbeitgebermodells. Dabei begleitest du sie empathisch und kompetent von der ersten unverbindlichen Anfrage bis zur Bestellung ihres Wunschautos.\n\nVertrieb und Prozesse weiterentwickeln: Du bringst deine Erfahrungen aus den Beratungsgesprächen ein, um unsere Vertriebsprozesse und Beratungstools für den deutschen Markt kontinuierlich zu verbessern. Du erkennst, was Mitarbeitenden wichtig ist und hilfst uns dabei, unsere Abläufe entsprechend weiterzuentwickeln.\n\nWissen teilen und Verantwortung übernehmen: Mit dem Wachstum von OEV kannst du Verantwortung für neue Kolleg*innen übernehmen, dein Wissen über die Bedürfnisse von Firmenmitarbeitenden weitergeben und dabei helfen, unsere B2C-Teams für weiteres Wachstum aufzustellen.\n\nBegeistern und präsentieren: Du behältst deine Gespräche und Kontakte im CRM im Blick und führst überzeugende virtuelle Informationsveranstaltungen für Mitarbeitende durch.\n\nBeratung mit Fingerspitzengefühl: Du kannst komplexe Themen wie Versteuerung und Reichweite verständlich und anschaulich erklären. Du hörst aufmerksam zu, stellst die richtigen Fragen und findest gemeinsam mit Kund*innen die passende Lösung ohne ihnen etwas „aufschwatzen“ zu wollen.\n\nLust auf Neues: Du fühlst dich in einem dynamischen Umfeld wohl und packst gerne mit an. Wenn noch nicht alles perfekt organisiert ist, findest du pragmatische Lösungen und hilfst dabei, unsere Abläufe weiterzuentwickeln.\n\nHoher Anspruch an Service: Du weißt, dass du nicht einfach ein Auto vermittelst, sondern einen besonderen Mitarbeitenden-Benefit begleitest. Vertrauen, Verlässlichkeit und eine persönliche Beratung sind dir wichtig.\n\nBegeisterung für nachhaltige Mobilität: Du interessierst dich für E-Mobilität und kannst deine Begeisterung authentisch mit anderen teilen. Dabei musst du kein Technikprofi sein. Wichtiger ist uns deine Neugier und dein Interesse an nachhaltiger Mobilität.\n\nSprachen: Du verfügst über sehr gute Deutschkenntnisse (mindestens C1) in Wort und Schrift, da du direkt mit Mitarbeitenden unserer deutschen Partnerunternehmen kommunizierst. Sehr gute Englischkenntnisse für den Austausch mit unserem internationalen Team.\n\nFixum: 45.000 - 55.000 €/Jahr (Brutto)\n\nProvision: 7.500 €/Jahr (Brutto; OTE; uncapped)",
-      "apply_url": "https://jobs.lever.co/octoenergy/caec47a9-304e-498d-858e-9f7a568fe81e",
-      "source": "lever",
-      "posted_at": "2026-09-29T15:29:41.113Z",
-      "scraped_at": "2026-11-27T17:06:57.792Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:mmc-group-benefits-verification-specialist-call-center-agent-remote-must-have-yo",
-      "hub": "business",
-      "title": "Benefits Verification Specialist ( Call Center Agent- REMOTE)-Must have your own computer MUST LIVE IN US",
-      "company": "MMC Group",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World, Texas, 🇺🇸 United States of America",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: MMC Group URL: http://www.mmcgrp.com Please look over the states you can not live in order to be considered for this postion. You must also reside in the US.",
-      "description": "Headquarters: MMC Group\n\nURL: http://www.mmcgrp.com\n\nPlease look over the states you can not live in order to be considered for this postion. You must also reside in the US.\n\nBenefits Verification Specialist – Remote\n\nPay: $17.00/hour\nSchedule: Monday–Friday, 8:30 AM–5:30 PM EST\nBreaks: 1-hour unpaid lunch + two paid 15-minute breaks\nWork Setup: Remote | BYOD\n\nPosition Summary\n\nWe are seeking a Benefits Verification Specialist to verify patient insurance benefits and accurately document coverage information.\n\nResponsibilities\n\n- Verify patient insurance benefits and eligibility.\n\n- Review coverage, cost share, provider options, and restrictions.\n\n- Contact insurance companies and document benefit details.\n\n- Assist with prior authorizations and claims appeals when needed.\n\n- Complete accurate data entry and quality reviews.\n\n- Identify and escalate missing information or reimbursement issues.\n\nRequirements\n\n- High school diploma/GED required.\n\n- 2+ years of related experience or a 2-year degree.\n\n- Healthcare, insurance, medical billing, or customer service experience preferred.\n\n- Benefits verification experience strongly preferred.\n\n- Strong computer, communication, problem-solving, and attention-to-detail skills.\n\n- Proficiency with Outlook, Word, and Excel.\n\nRemote BYOD position | $17/hour\n\nCan't Live in these states:\n\nCalifornia\n\nColorado\n\nConnecticut\n\nHawaii\n\nWashington DC\n\nIllinois\n\nIowa\n\nMaine\n\nMaryland\n\nMassachusetts\n\nMichigan\n\nMinnesota\n\nMontana\n\nNew Hampsire\n\nNew Mexico\n\nNevada\n\nNorth Dakota\n\nNew Jersey\n\nNew York\n\nOregon\n\nPennsylvania\n\nRhode Island\n\nSouth Dakota\n\nVermont\n\nWashington\n\nWest Virginia\n\nTo apply: https://weworkremotely.com/remote-jobs/mmc-group-benefits-verification-specialist-call-center-agent-remote-must-have-your-own-computer-must",
-      "apply_url": "https://weworkremotely.com/remote-jobs/mmc-group-benefits-verification-specialist-call-center-agent-remote-must-have-your-own-computer-must",
-      "source": "We Work Remotely",
-      "posted_at": "2026-09-28T23:53:19.000Z",
-      "scraped_at": "2026-11-27T17:07:27.322Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:porkbun-live-technical-support-representative-full-time-45-000-55-000-year-benef",
-      "hub": "business",
-      "title": "Live Technical Support Representative — Full-Time — $45,000 - $55,000/year + Benefits (Sat-Sun required) (Location: Remote, U.S.-based)",
-      "company": "Porkbun",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World, Oregon, 🇺🇸 United States of America",
-      "employment_type": "full-time",
-      "comp_min": 45000,
-      "comp_max": 55000,
-      "summary": "Headquarters: Oregon USA URL: https://porkbun.com Live Technical Support Representative — Full-Time — $45,000 - $55,000/year + Benefits (Sat-Sun required) (Location: Remote, U.S.-b…",
-      "description": "Headquarters: Oregon USA\n\nURL: https://porkbun.com\n\nLive Technical Support Representative — Full-Time — $45,000 - $55,000/year + Benefits (Sat-Sun required) (Location: Remote, U.S.-based)\n\nIt's time to hire another amazing individual again. You could be the pick of the litter! Are you a resourceful problem solver who loves delivering top-notch customer service? Can you provide amazing and personalized phone support? If you’re good at diagnosing technical issues, enjoy helping customers, and can deliver a mind-blowing experience via phone, chat, and email support, then please apply!\n\nPorkbun is a fully remote domain name registrar. We’re looking to add multiple U.S.-based, full-time Technical Support Representatives. Applicants must be based in the USA and eligible for employment.\n\nTypical issues:\n\n-\n“How do I connect my domain to Shopify?”\n\n-\n“How do I transfer my domain to Porkbun?”\n\n-\n“My website isn’t working.”\n\n-\n“How do I purchase WordPress hosting?”\n\n-\n“Why didn’t my payment go through?”\n\n-\n“How do I connect my hosted email to Outlook?”\n\n-\n“Why is your company named Porkbun?”\n\nExperience – professional or personal – with domains, hosting, DNS is required, or, absent that, very strong experience in live technical support. We are looking for someone with proven technical and diagnostic ability who loves learning new things. Live support experience that spans multiple modes of support, such as email, chat, and phone, is valued.\n\nImportant skills:\n\n-\nYou can provide amazing live support via phone and chat, even in the face of customer stress, tantrums, and disasters of their own making (and sometimes ours)\n\n-\nYou can write emails with a professional tone\n\n-\nYou love the feeling of making a customer happy\n\n-\nYou’re an excellent problem solver\n\n-\nYou have at least two years of tech support experience, either at an internal help desk or customer-facing position\n\n-\nYou're experienced with domains, DNS, or hosting\n\n-\nYou have a steady Internet connection and a quiet room to work out of\n\n-\nYou work efficiently in a remote work environment\n\n-\nYou are perfectly fine with horrible hilarious puns\n\nCompensation: Starting pay: $45,000 - $55,000 / year + benefits. Applicants with years of professional experience in a domain registrar or hosting company are eligible for a starting salary at the higher-end of the range.\n\nHow to apply: If the above describes you, please follow the instructions below EXACTLY and respond accurately -- failure to do so means we will filter out your application.\n\n-\nAttach your resume and cover letter to an email as two separate .pdf documents\n\n-\nAddress your email with the subject line “Technical Support Representative”\n\n-\nBegin your email body by copying, pasting, and responding to the below qualifying questions. If you are responding NO, we are sorry, but you are not eligible for the role:\n\n-\nAre you based in the USA and eligible for employment (Yes/No)?\n\n- Do you have two or more years of live technical support experience, or experience with domains, DNS, hosting (Yes/No)?\n\n-\nAre you available and interested in working both Saturday and Sunday(Yes/No)?\n\n-\nFeel free to add other relevant, brief content to your email but it must begin with those questions and your accurate responses\n\n-\nSend that email with attachments to careers+support@porkbun.com\n\nWe are leaning into our growth and hiring for shifts that will bolster our live support coverage for US time zones. Answering phones and chats will be the primary priority of this role.\n\nWe are hiring for the following standard shifts (all times Pacific):\n\nWe are hiring for the following shift. Available Shifts:\n\n- Saturday - Wednesday 9 AM - 5 PM Pacific Time, and\n\n- Thursday - Monday, 9 AM - 5 PM Pacific Time\n\nWe believe that to do your job well, you need to take paid breaks – all 8-hour shifts include a total of one hour of paid breaks.\n\nOur hiring process: We run a three-round interview process. Your interview process is run by the role’s direct manager, and culminates in an interview with our CEO. Before round 1 you'll need two professional references, including at least one direct manager. We don't contact them until after round 3, but having them ready is required to move forward. After round 3, as we check your references we invite you to check ours: you can choose to interview any other current Porkbun employee.\n\nTo apply: https://weworkremotely.com/remote-jobs/porkbun-live-technical-support-representative-full-time-45-000-55-000-year-benefits-sat-sun-required",
-      "apply_url": "https://weworkremotely.com/remote-jobs/porkbun-live-technical-support-representative-full-time-45-000-55-000-year-benefits-sat-sun-required",
-      "source": "We Work Remotely",
-      "posted_at": "2026-09-04T22:58:37.000Z",
-      "scraped_at": "2026-11-27T17:07:27.322Z",
+      "scraped_at": "2026-11-28T15:55:19.600Z",
       "status": "open"
     }
   ]
