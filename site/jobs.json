@@ -1,10 +1,98 @@
 {
-  "generated_at": "2026-12-07T20:25:40.343Z",
+  "generated_at": "2026-12-08T19:14:33.120Z",
   "count": 100,
-  "total_open": 152,
-  "sources_ok": 53,
-  "sources_failed": 29,
+  "total_open": 150,
+  "sources_ok": 54,
+  "sources_failed": 28,
   "jobs": [
+    {
+      "id": "agg:weworkremotely:tether-operations-limited-executive-assistant-100-remote",
+      "hub": "business",
+      "title": "Executive Assistant (100% remote)",
+      "company": "Tether Operations Limited",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Executive Assistant",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "UK Only",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: London, Greater London, United Kingdom Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global fina…",
+      "description": "Headquarters: London, Greater London, United Kingdom\n\nJoin Tether and Shape the Future of Digital Finance\nAt Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction.\n\nInnovate with Tether\nTether Finance: Our innovative product suite features the world’s most trusted stablecoin, USDT, relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services.\nBut that’s just the beginning:\nTether Power: Driving sustainable growth, our energy solutions optimize excess power for Bitcoin mining using eco-friendly practices in state-of-the-art, geo-diverse facilities.\nTether Data: Fueling breakthroughs in AI and peer-to-peer technology, we reduce infrastructure costs and enhance global communications with cutting-edge solutions like KEET, our flagship app that redefines secure and private data sharing.\nTether Education: Democratizing access to top-tier digital learning, we empower individuals to thrive in the digital and gig economies, driving global growth and opportunity.\nTether Evolution: At the intersection of technology and human potential, we are pushing the boundaries of what is possible, crafting a future where innovation and human capabilities merge in powerful, unprecedented ways.\n\nWhy Join Us?\nOur team is a global talent powerhouse, working remotely from every corner of the world. If you’re passionate about making a mark in the fintech space, this is your opportunity to collaborate with some of the brightest minds, pushing boundaries and setting new standards. We’ve grown fast, stayed lean, and secured our place as a leader in the industry.\nIf you have excellent English communication skills and are ready to contribute to the most innovative platform on the planet, Tether is the place for you.\nAre you ready to be part of the future?\n\nAbout the job\nSituated within the CXO Office, this role blends high-level administrative mastery with operational strategy. You will do more than just manage schedules; you will actively research data for executive presentations, and occasionally analyze workflows to suggest improvements. You will also provide ad-hoc support to other tenured department heads, with your workload carefully balanced and monitored by the CXO office. The ideal candidate is a proactive problem-solver who thrives in a fast-paced, global environment, handles sensitive matters with absolute discretion, and keeps our leadership team operating at peak efficiency.\n\nResponsibilities\n- Managing complex calendars, expertly making appointments, resolving conflicts, and prioritizing the most sensitive and urgent matters;\n\n- Organizing and driving meeting governance, including scheduling, sending reminders, preparing pre-read materials, accurately recording minutes, and tracking action items to completion;\n\n- Researching and synthesizing data to prepare comprehensive documents, reports, and presentations for review by executives, committees, and boards of directors;\n\n- Occasionally supporting departmental operations by analyzing workflows, and proactively forwarding suggestions for process improvements to the Heads;\n\n- Coordinating complex, global travel arrangements, creating detailed itineraries, and processing expense reports in a timely manner;\n\n- Filing, organizing, and retrieving corporate records, documents, and reports, ensuring absolute discretion and data security;\n\n- Assisting with department-level HR functions, including supporting the recruitment and onboarding processes for new team members;\n\n- Traveling occasionally to provide critical on-site support when the Executive is attending industry conferences, external meetings, or internal corporate events;\n\n- Providing general administrative support and stepping in to assist other tenured department heads within the Expansion team on ad-hoc projects as directed and monitored by the CXO office.\n\nRequirements\nRequirements\n- 3+ years of experience as an Executive Assistant, Business Assistant, or in a similar support role, in a fast-paced, high-growth, or tech/fintech environment;\n\n- Exceptional time-management and organizational skills, with a proven ability to juggle competing priorities from multiple leaders seamlessly;\n\n- Experience with operational tracking, structuring data, and building executive-ready presentations;\n\n- High emotional intelligence and communication skills, serving as an effective and professional gatekeeper for internal and external stakeholders;\n\n- Absolute commitment to confidentiality, with experience handling sensitive corporate and personnel information;\n\n- Comfort working independently and asynchronously in a remote, cross-border environment across multiple time zones;\n\n- Excellent written and verbal communication skills in English;\n\n- Flexibility and willingness to travel internationally on occasion for event and offsite support.\n\nImportant information for candidates\nRecruitment scams have become increasingly common. To protect yourself, please keep the following in mind when applying for roles:\n- Apply only through our official channels. We do not use third-party platforms or agencies for recruitment unless clearly stated. All open roles are listed on our official careers page: https://tether.recruitee.com/\n\n- Verify the recruiter’s identity. All our recruiters have verified LinkedIn profiles. If you’re unsure, you can confirm their identity by checking their profile or contacting us through our website.\n\n- Be cautious of unusual communication methods. We do not conduct interviews over WhatsApp, Telegram, or SMS. All communication is done through official company emails and platforms.\n\n- Double-check email addresses. All communication from us will come from emails ending in @tether.to or @tether.io\n\n- We will never request payment or financial details. If someone asks for personal financial information or payment at any point during the hiring process, it is a scam. Please report it immediately.\n\nWhen in doubt, feel free to reach out through our official website.\n\nTo apply: https://weworkremotely.com/remote-jobs/tether-operations-limited-executive-assistant-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/tether-operations-limited-executive-assistant-100-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-08T18:00:29.000Z",
+      "scraped_at": "2026-12-08T19:14:31.443Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:alina-telehealth-hr-compliance-specialist",
+      "hub": "business",
+      "title": "HR & Compliance Specialist",
+      "company": "Alina Telehealth",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Other",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "Anywhere in the World, Texas",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: Missouri City, Texas. URL: https://alinatelehealth.com/ Position Overview: Job title: HR & Compliance Specialist Employment Type: Full Time.",
+      "description": "Headquarters: Missouri City, Texas.\n\nURL: https://alinatelehealth.com/\n\nPosition Overview:\n\nJob title: HR & Compliance Specialist\n\nEmployment Type: Full Time.\n\nSchedule: Monday to Friday, 9am - 6pm Central Time, 40 hours a week.\n\nLocation: Remote\n\nAbout the role\n\nAlina Telehealth is a telehealth staffing company placing licensed providers with hospitals and healthcare organizations across the US. We are hiring one HR & Healthcare Compliance Specialist to run day-to-day HR operations and keep our providers, staff, and client engagements compliant with federal and state healthcare regulations.\n\nThis role sits where people operations meets regulatory risk. You will own employee records, onboarding, and HR policy, while also tracking provider licensure, credentialing, HIPAA compliance, and audit readiness.\n\nKey responsibilities\n\nHuman Resources\n\n- Manage the full employee lifecycle: onboarding, documentation, status changes, and offboarding.\n\n- Maintain accurate, confidential personnel files for employees and contractors.\n\n- Support recruiting by posting roles, screening candidates, scheduling interviews, and preparing offer letters.\n\n- Draft, update, and enforce HR policies, the employee handbook, and department SOPs.\n\n- Handle employee relations issues, including documentation for performance improvement plans and terminations.\n\n- Respond to state agency requests, such as unemployment claims, within required deadlines.\n\n- Ensure I-9, W-4, W8, and new-hire reporting requirements are met on time.\n\nHealthcare Compliance\n\n- Track provider licenses, DEA registrations, board certifications, and expiration dates across all states served.\n\n- Monitor HIPAA compliance, including workforce training, access controls, and breach reporting procedures.\n\n- Review provider and client contracts for compliance terms, such as BAAs, malpractice coverage, and telehealth rules.\n\n- Keep current on federal and state telehealth regulations, including cross-state licensure and prescribing rules.\n\n- Prepare for internal and client audits, and maintain an organized, audit-ready compliance file.\n\n- Deliver compliance training and keep completion records for all staff and providers.\n\n- Monitor and conduct Ongoing Professional Peer Evaluations and Focused Professional Peer Evaluations as per the TJC standards.\n\nQualifications\n\nRequired\n\n- Bachelor's degree in Human Resources, Healthcare Administration, Business, or a related field.\n\n- 2+ years of experience in HR, healthcare compliance, or a combined role.\n\n- Working knowledge of HIPAA, US employment law, and provider licensing and credentialing.\n\n- Strong record-keeping skills and comfort handling confidential information.\n\nPreferred\n\n- Experience at a telehealth, healthcare staffing, or provider organization.\n\n- Certification such as SHRM-CP, PHR, CHC (Certified in Healthcare Compliance), or CPCS.\n\n- Familiarity with multi-state licensure, including the Interstate Medical Licensure Compact.\n\n- Experience supporting client or regulatory audits.\n\nSkills, schedule, and how to apply\n\nKey skills\n\n- Attention to detail and follow-through on deadlines and renewals.\n\n- Clear, professional written and verbal communication.\n\n- Sound judgment and discretion with sensitive employee and provider data.\n\n- Ability to manage competing priorities across HR and compliance work.\n\nWork schedule\n\nThis is a full-time, 40-hour position, Monday to Friday, 9:00 AM to 6:00 PM CST, including a one-hour unpaid break. Occasional flexibility may be needed for audit deadlines or time-sensitive agency requests.\n\nHow to apply\n\nSend your resume and a short cover letter to hr@alinatelehealth.org with the subject line \"HR & Healthcare Compliance Specialist.\" Alina Telehealth is an equal opportunity employer.\n\nTo apply: https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-08T16:52:07.000Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:valsoft-corporation-chief-of-staff-to-the-managing-director",
+      "hub": "business",
+      "title": "Chief of Staff to the Managing Director",
+      "company": "Valsoft Corporation",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Executive Assistant",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "Canada Only",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: Canada We are seeking an exceptional Chief of Staff to partner with the Managing Director of a growing portfolio of software businesses within TAG Software Group.",
+      "description": "Headquarters: Canada\n\nWe are seeking an exceptional Chief of Staff to partner with the Managing Director of a growing portfolio of software businesses within TAG Software Group. You will be the Managing Director's right hand: turning strategy into execution, driving priorities across multiple companies, and making sure the right work gets done, fast.\nThis role is designed for a highly analytical professional who thrives in a fast-paced, technology-forward environment. The Managing Director operates with speed and extensive use of AI and automation, and is seeking a partner who can match that pace, offer independent perspective, and consistently elevate the quality of decision-making. Success will be measured by clear outcomes: timely, well-informed decisions; disciplined execution of acquisitions and integrations; and measurable improvements in performance across the portfolio.\nRequirements\n· Act as a strategic thought partner to the Managing Director, preparing them for key decisions, meetings, and board and investor discussions.\n· Own the portfolio operating rhythm: leadership meetings, KPI reviews, quarterly business reviews, OKRs, and follow-through on decisions and actions.\n· Lead high-impact strategic projects across portfolio companies, from problem definition to analysis, recommendation, and execution.\n· Support M&A activity, including target evaluation, due diligence, business cases, and post-acquisition integration and value creation plans.\n· Build and maintain advanced financial and operating models, dashboards, and reporting on SaaS metrics such as ARR, retention, churn, margins, and EBITDA.\n· Create clear, executive-ready materials in PowerPoint, Excel, and Power BI that turn complex data into decisions.\n· Champion AI and automation across the portfolio, using tools such as Microsoft Copilot, ChatGPT, Claude, and Power Automate to speed up analysis, reporting, and workflows.\n· Lead change management for integrations, restructurings, and new initiatives, making sure people understand the why and the plan.\n· Partner with HR on organization design, workforce planning, leadership structures, and people-related initiatives across the portfolio.\n· Act as a trusted link between the Managing Director and portfolio leadership teams, handling sensitive and confidential matters with sound judgment.\n· Identify issues and opportunities early, cut through complexity, and remove roadblocks so teams can move faster.\n\nREQUIRED QUALIFICATIONS:\n· 7+ years of experience in strategy consulting, investment banking, private equity, corporate development, or strategy and operations roles in a technology or SaaS business.\n· Exceptional analytical and problem-solving ability, with a track record of tackling complex, ambiguous problems quickly and accurately.\n· Expert-level Excel skills, including financial modelling, scenario analysis, Power Query, pivot tables, and advanced formulas, plus advanced PowerPoint and Microsoft 365 skills.\n· Hands-on experience using AI tools and automation to work faster and smarter, and enthusiasm for finding new ways to apply them.\n· Experience with M&A, including due diligence, deal analysis, or post-acquisition integration.\n· Strong understanding of SaaS business models and financial metrics.\n· Proven change management experience, leading people and teams through integrations, restructurings, or transformations.\n· Outstanding written and verbal communication skills, with the ability to influence senior leaders and present to executives and boards.\n· Ability to operate at a fast pace, manage multiple priorities across several businesses, and deliver high-quality work under tight timelines.\n· High integrity and discretion when handling confidential financial, deal, and people information.\nADDITIONAL OR PREFERRED QUALIFICATIONS:\n· MBA, CPA/CFA, or related advanced degree.\n· Experience in a multi-company, holding company, or acquisition-focused environment.\n· Power BI, Power Automate, or other data visualization and workflow automation experience.\n· HR or people operations exposure, such as organization design, workforce planning, or compensation.\n· Experience working directly with a CEO, founder, or Managing Director.\n· Bilingual in English and French.\n· Criminal background check required.\nBenefits\nCompetitive salary\nCompany Match Plan\nGroup Benefits\nFlexible work environment\n\n#TagSoftwareGroup\n\nTo apply: https://weworkremotely.com/remote-jobs/valsoft-corporation-chief-of-staff-to-the-managing-director?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-chief-of-staff-to-the-managing-director?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-08T10:40:09.000Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:upstart-associate-regulatory-reporting-data-specialist",
+      "hub": "business",
+      "title": "Associate, Regulatory Reporting & Data Specialist",
+      "company": "Upstart",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Other",
+      "segment": "We Work Remotely",
+      "level": "Entry",
+      "location": "Anywhere in the World",
+      "employment_type": "full-time",
+      "comp_min": 84100,
+      "comp_max": 116300,
+      "summary": "Headquarters: United States | Remote About Upstart At Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans.",
+      "description": "Headquarters: United States | Remote\n\nAbout Upstart\n\nAt Upstart, we’re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence.\n\nAs the leading AI lending marketplace, we partner with banks and credit unions to expand access to affordable credit through technology that’s both radically intelligent and deeply human. Our platform runs over one million predictions per borrower using more than 3,000 signals, powering smarter, fairer decisions for millions of customers. But the numbers only hint at the impact. Every idea, every voice, and every contribution moves us closer to a world where credit never stands between people and their financial progress.\n\nWe’re proudly digital-first, giving most Upstarters the flexibility to do their best work from wherever they thrive, alongside teammates across 80+ cities in the US and Canada. Digital-first doesn’t mean distant. We’re intentional about in-person connection through team onsites, planning sessions, and moments that spark creativity and trust. And whether you choose to work primarily from home or collaborate in-person from one of our offices in Columbus, Austin, the Bay Area, or New York City, you’ll have the support to work in the way that works best for you.\n\nIf you’re energized by tackling meaningful problems, excited to innovate with purpose, and motivated by work that truly matters, we’d love to hear from you.\n\nThe Team:\n\nUpstart’s Bank Accounting team is responsible for building the accounting and regulatory reporting infrastructure necessary to support the operations and growth of a national bank. The team partners across Accounting, Treasury, Engineering, and Legal to establish scalable processes, effective controls, and accurate financial and regulatory reporting.\n\nAs an Associate on the Bank Accounting team, you will report directly to the Manager and play a key role in supporting the Bank’s accounting and regulatory reporting function. You will assist in preparing regulatory filings, supporting month-end close processes, creating and maintaining procedures, and assisting with intercompany transactions. This role requires a solid foundation in accounting, detail orientation, and the ability to work cross-functionally across Accounting, Finance, Treasury, and Legal.\n\nHow you’ll make an impact\n\n- Monitor intercompany transactions in partnership with Accounting Operations and Legal. Review month end intercompany expenses against associated SLAs to ensure accuracy and compliance.\n\n- Reconcile intra-month intercompany transactions against the general ledger and the Affiliate Transactions Ledger, posting true-up journal entries as needed.\n\n- Create affiliate invoices and process billings, posting intercompany journal entries and settlement journal entries in coordination with Treasury and Accounting Operations.\n\n- Prepare the weekly FR2644 and FR2900, Quarterly FFIEC 041 and FRY series for the HoldCo (FRY6, FRY8, FRY11, FRY9C).\n\n- Own full investment securities accounting and reporting including, investment purchases, sales, maturities, premiums, discounts, and fair-value changes. Post journal entries (as applicable), perform daily and month end reconciliations.\n\n- Monitor daily deposits activity in coordination with the deposits operations team. Ensure all entries are posted and reconciled to the deposit broker statements and update the daily deposits tracker.\n\n- Monitor regulatory changes and ensure accurate and timely implementation, as applicable.\n\n- Drive consistent process development and standardization for all owned regulatory filings.\n\nMinimum Qualifications\n\n- 3+ years of experience in accounting or finance, preferably in a banking or financial services environment.\n\n-\nUnderstanding of U.S. GAAP and regulatory reporting (e.g., Call Reports, Y-9 family of reports).\n\n- Experience working with complex financial data sets and an understanding of how data flows from source systems to the General Ledger and external reporting templates.\n\n-\nExperience preparing journal entries, performing account reconciliations, and supporting month-end close processes.\n\nPreferred Qualifications\n\n-\nExperience using generative AI tools or automation to improve accounting, reporting, or financial workflows.\n\n-\nAbility to manage competing deadlines, identify discrepancies, and collaborate with cross-functional partners to resolve accounting and reporting issues.\n\n- Ability to thrive in a high-growth environment. Strong attention to detail, organization, and a continuous improvement mindset.\n\nPosition location: This role is available in the following locations: Remote\n\nTravel requirements: As a digital first company, the majority of your work can be accomplished remotely. The majority of our employees can live and work anywhere in the U.S or Canada (outside of Quebec) but are expected to spend high quality time in-person collaborating via regular onsites and in-person meetings. The onsite cadence varies depending on the team and role; most teams meet once or twice per quarter for 2-4 consecutive days at a time.\n\n#LI-REMOTE\n\n#LI-Associate\n\nAt Upstart, your base pay is one part of your total compensation package. The anticipated base salary for this position is expected to be within the below range. Your actual base pay will depend on your geographic location–with our “digital first” philosophy, Upstart uses compensation regions that vary depending on location. Individual pay is also determined by job-related skills, experience, and relevant education or training. Your recruiter can share more about the specific salary range for your preferred location during the hiring process.\n\nIn addition, Upstart provides employees with target bonuses, equity compensation, and generous benefits packages (including medical, dental, vision, and 401k).\n\nUnited States | Remote - Anticipated Base Salary Range\n$84,100—$116,300 USD\n\nWhat you'll love\n\nAt Upstart, our benefits for full-time employees are designed to support your health, financial well-being, family, and personal growth. Here’s what you can expect:\n\n- Competitive compensation, including base pay, bonus opportunities, and annual equity grants that vest quarterly\n\n- Retirement benefits to help you plan for the future, including a 401(k) or Group Retirement Savings Plan with a company match of $2 for every $1 contributed, up to $15,000 annually (USD in the US, CAD in Canada)\n\n- Employee Stock Purchase Plan (ESPP) with discounted stock purchase options for eligible employees (US only)\n\n- Comprehensive health coverage designed to support you and your family, including medical, dental, vision, and wellness resources for US and supplemental health coverage for Canada.\n\n- Health Savings Account contributions from Upstart for eligible plans (US only)\n\n- Income protection benefits, including life insurance and disability coverage for added financial security\n\n- Paid time off, sick leave, and company holidays, in line with local requirements\n\n- Paid family and parental leave to support caregiving and major life moments (duration varies by country)\n\n- Family-centered benefits to support fertility, parenthood, and caregiving needs\n\n- Employee Assistance Program (EAP) offering mental health support and life-centered resources\n\n- Financial wellness resources, including access to financial planning tools and a financial concierge service (US Only)\n\n- Annual wellness allowance to support your physical and emotional well-being and personal development, based on what matters most to you\n\n- Annual productivity allowance to invest in relevant tools and resources you need to do your best work, no matter where you work from\n\n- Connection and community through team events, all-company updates, and employee resource groups (ERGs)\n\n- Onsite perks, including catered lunches and fully stocked micro-kitchens when working from one of our offices in the Bay Area, Austin, Columbus, and New York City\n\nFor roles based in Canada, please note that we are not currently able to hire in Quebec.\n\nUpstart is a proud Equal Opportunity Employer. Just as we are dedicated to improving access to affordable credit for all, we are committed to inclusive and fair hiring practices.\n\nIf you require reasonable accommodation in completing an application, interviewing, completing any pre-employment testing, or otherwise participating in the employee selection process, please email candidate_accommodations@upstart.com\n\nhttps://www.upstart.com/candidate_privacy_policy\n\nTo apply: https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-08T06:03:31.000Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
+      "status": "open"
+    },
     {
       "id": "lever:octopus-energy:e899a37c-d8d2-49be-9fbb-662c0327a91b",
       "hub": "business",
@@ -24,7 +112,7 @@
       "apply_url": "https://jobs.lever.co/octoenergy/e899a37c-d8d2-49be-9fbb-662c0327a91b",
       "source": "lever",
       "posted_at": "2026-12-07T14:50:23.106Z",
-      "scraped_at": "2026-12-07T20:25:11.016Z",
+      "scraped_at": "2026-12-08T19:14:19.596Z",
       "status": "open"
     },
     {
@@ -46,7 +134,7 @@
       "apply_url": "https://jobicy.com/jobs/159327-bilingual-customer-experience-t3-specialist-spanish",
       "source": "Jobicy",
       "posted_at": "2026-12-07T04:03:57.000Z",
-      "scraped_at": "2026-12-07T20:25:39.856Z",
+      "scraped_at": "2026-12-08T19:14:32.597Z",
       "status": "open"
     },
     {
@@ -68,7 +156,7 @@
       "apply_url": "https://jobicy.com/jobs/154748-customer-experience-specialist-french-bilingual",
       "source": "Jobicy",
       "posted_at": "2026-12-07T04:01:54.000Z",
-      "scraped_at": "2026-12-07T20:25:39.856Z",
+      "scraped_at": "2026-12-08T19:14:32.597Z",
       "status": "open"
     },
     {
@@ -90,7 +178,7 @@
       "apply_url": "https://jobicy.com/jobs/152536-customer-service-representative-5",
       "source": "Jobicy",
       "posted_at": "2026-12-07T04:01:30.000Z",
-      "scraped_at": "2026-12-07T20:25:39.856Z",
+      "scraped_at": "2026-12-08T19:14:32.597Z",
       "status": "open"
     },
     {
@@ -112,7 +200,7 @@
       "apply_url": "https://jobicy.com/jobs/167710-3d-design-implementation-specialist-clo",
       "source": "Jobicy",
       "posted_at": "2026-12-06T08:33:14.000Z",
-      "scraped_at": "2026-12-07T20:25:39.856Z",
+      "scraped_at": "2026-12-08T19:14:32.597Z",
       "status": "open"
     },
     {
@@ -134,29 +222,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/machinio-client-experience-specialist-saas-north-america?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-06T07:03:47.000Z",
-      "scraped_at": "2026-12-07T20:25:38.601Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:jobicy:159198",
-      "hub": "business",
-      "title": "Customer Onboarding Specialist",
-      "company": "Housecall Pro",
-      "company_id": "agg:jobicy",
-      "priority": false,
-      "category": "Other",
-      "segment": "Jobicy",
-      "level": "Mid",
-      "location": "Mexico",
-      "employment_type": "full-time",
-      "comp_min": 24000,
-      "comp_max": 24000,
-      "summary": "Why Housecall Pro? Help us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service profession…",
-      "description": "Why Housecall Pro?\n\nHelp us build solutions that build better lives. At Housecall Pro, we show up to work every day to make a difference for real people: the home service professionals that support America’s 100 million homes. We’re all about the Pro, and dedicate our days to helping them streamline operations, scale their businesses, and—ultimately—save time so they can be with their families and live well.\n\nWhile our headquarters are based in Denver, Colorado, our team spans the globe, with teammates across Brazil, Poland, the Philippines, Mexico, and beyond. We care deeply about our customers and foster a culture where our company, people and Pros grow and succeed together—no matter where they’re based. Leadership is as focused on growing team members’ careers as they expect their teams to be on creating solutions for Pros.\n\nWe also offer:\n\n- Paid holidays and flexible, take-it-as-you-need-it scheduled time off\n\n- A culture built on innovation that values big ideas, no matter where they come from\n\nRole Overview:\n\nAs a Specialist, Onboarding, you are a professional who thrives in ensuring a seamless and positive onboarding experience for our service professionals (our Pros) to our platform. You are responsible for coordinating and facilitating customer onboarding, while providing exceptional customer service and answering Pros' questions and concerns.\n\nAs the dedicated and primary point of contact during the most critical window post-enrollment, you take ownership of the Pro experience, guiding them through early adoption, building confidence, and ensuring they realize value quickly. You bring a proactive approach to addressing challenges, empathy, and problem-solving skills to help better our team and improve the lives of our Pros. You operate with an ownership mindset, acting as a continuation of the sales experience by reinforcing the value of HCP and ensuring Pros feel confident they made the right decision.\n\nOur team is passionate, empathetic, hard working, and above all else focused on improving the lives of our Pros. Our success is their success.\n\nWhat You Do Each Day:\n\n- Own relationship during initial onboarding phase for new Pros including account activation and transition, adoption and product utilization, relationship building, and delivery of product and service value\n\n- Serve as the primary and dedicated resource for Pros during their early lifecycle, ensuring a smooth transition from sales through onboarding\n\n- Reinforce and “resell” the value of HCP, helping Pros build confidence in their decision and driving early product adoption\n\n- Effectively communicate client information, trends, and feedback across teams (i.e. Sales, Marketing, Engineering, and Tech Support)\n\n- Partner cross-functionally to support Pro success, especially collaborating with Account Managers to mitigate risk, drive retention, and ensure long-term growth\n\n- Develop, prepare, and nurture our Pros for advocacy, using a consultative and empathetic approach\n\n- Identify opportunities for expansion, recommend areas for improvement, and proactively look for ways to better our Pros experience\n\n- Manage details, timelines, and action to drive efficiency\n\n- Improve our Pros opportunities by leveraging qualitative and quantitative analysis\n\n- Develop processes that distinguish our brand by exceeding customer expectations in support delivery\n\n- Eloquently troubleshoot technical issues, have deep product knowledge, and think outside the box for solutions\n\nQualifications:\n\n- 1-3+ years experience in full-time customer success, implementation or sales\n\n- Bachelor's degree or equivalent experience in a related field\n\n- Proven success in developing relationships with new customers and exceeding success metrics\n\n- Ability to work the scheduled shifts: Monday - Friday 9am-6pm PST\n\n- Advanced English proficiency\n\nWhat Will Help You Succeed:\n\n- Self-starter with motivation, drive, and ability to work in a fast paced environment\n\n- Strong problem solving skills\n\n- Excellent written and verbal communication skills\n\n- Prompt attention to detail\n\n- Strong time management and organizational skills\n\n- Experience using AI tools to increase quality and efficiency of work\n\n- A natural curiosity backed by action; you are multi-dimensional (volunteering, creative outlets, side projects, hobbies, athletics), with a proven ability to successfully start over, learn from scratch, and thrive in new environments\n\nLocation Dependent Information\n\nThis role is open to candidates and the expected compensation range for this role is $28,000-$30,000 annual OTE (includes $24,000 base plus variable bonus). The specific rate for the successful candidate will be determined based on permissible, non-discriminatory factors such as skills, experience, and geographic location. Housecall Pro is growing fast and we’re scaling our team to help enable and accelerate our growth.\n\nFounded in 2013, Housecall Pro helps home service professionals (Pros) streamline every aspect of their business. With easy-to-use tools for scheduling, dispatching, payments, and more, Housecall Pro enables Pros to save time, grow profitably, and provide best-in-class service.\n\nHousecall Pro’s brand portfolio includes Business Coaching by Housecall Pro, a business coaching solution for home services businesses. Our brands are united by a singular mission to champion our Pros to success.\n\nWe support more than 50,000 businesses and have over 2,000 ambitious, mission-driven, genuinely fun-loving teammates across the globe. If you want to do work that impacts real people, supported by a team that will invest in you every step of the way, we’d love to hear from you.\n\nHousecall Pro celebrates diversity and we are committed to creating an inclusive environment. We are an equal opportunity employer and do not discriminate on the basis of gender, race, religion, national origin, ethnicity, disability, gender identity/expression, sexual orientation, veteran or military status, or any other category protected under the law. #LI-Remote\n\nPrivacy Notice for California Job Candidates - Housecall Pro\n\nUse of Artificial Intelligence in Hiring and Engagement Processes: we may use artificial intelligence (AI)-powered tools to support the review and evaluation of employment and independent contractor applications, including screening and qualification assessments. All final hiring and engagement decisions are made by human representatives, not AI tools.\n\nAny specific metrics, targets, or performance goals referenced in this posting are illustrative only and are subject to change based on evolving business needs.",
-      "apply_url": "https://jobicy.com/jobs/159198-customer-onboarding-specialist-2",
-      "source": "Jobicy",
-      "posted_at": "2026-12-06T03:13:41.000Z",
-      "scraped_at": "2026-12-07T20:25:39.856Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -178,7 +244,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-licensing-specialist-i?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-05T18:31:09.000Z",
-      "scraped_at": "2026-12-07T20:25:38.601Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -200,7 +266,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T18:31:27.000Z",
-      "scraped_at": "2026-12-07T20:25:38.601Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -222,7 +288,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-technical-chief-of-staff-to-the-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T06:00:48.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -244,7 +310,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/manara-technical-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T20:40:44.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -266,7 +332,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant-hawaii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T18:33:27.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -288,7 +354,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/magnals-billing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T17:40:18.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -310,7 +376,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6260859004",
       "source": "greenhouse",
       "posted_at": "2026-12-03T11:05:36-05:00",
-      "scraped_at": "2026-12-07T20:24:45.458Z",
+      "scraped_at": "2026-12-08T19:14:03.469Z",
       "status": "open"
     },
     {
@@ -332,7 +398,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/everbridge-contract-specialist-namer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T10:40:07.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -354,7 +420,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tailscale-global-benefits-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T06:03:27.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -376,7 +442,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/twilio-phone-numbers-operations-specialist-2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T06:02:09.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -398,7 +464,7 @@
       "apply_url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
       "source": "Remotive",
       "posted_at": "2026-12-02T20:02:27.000Z",
-      "scraped_at": "2026-12-07T20:25:39.078Z",
+      "scraped_at": "2026-12-08T19:14:31.937Z",
       "status": "open"
     },
     {
@@ -420,7 +486,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-internal-controls-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:33:21.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -442,7 +508,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/stripe-indirect-tax-systems-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:31:49.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -464,7 +530,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/custom-data-processing-sr-retail-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T11:40:16.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -486,7 +552,7 @@
       "apply_url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8725888002",
       "source": "greenhouse",
       "posted_at": "2026-12-02T10:40:57-05:00",
-      "scraped_at": "2026-12-07T20:25:13.693Z",
+      "scraped_at": "2026-12-08T19:14:21.378Z",
       "status": "open"
     },
     {
@@ -508,7 +574,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/california-mental-health-services-authority-dmc-ods-system-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T10:40:18.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -530,7 +596,7 @@
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8220720003",
       "source": "greenhouse",
       "posted_at": "2026-12-02T05:04:41-05:00",
-      "scraped_at": "2026-12-07T20:25:11.101Z",
+      "scraped_at": "2026-12-08T19:14:19.655Z",
       "status": "open"
     },
     {
@@ -552,7 +618,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T23:44:56.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -574,7 +640,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:47:17.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -596,7 +662,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:01:00.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -618,7 +684,7 @@
       "apply_url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8929427002",
       "source": "greenhouse",
       "posted_at": "2026-12-01T15:08:17-05:00",
-      "scraped_at": "2026-12-07T20:25:13.693Z",
+      "scraped_at": "2026-12-08T19:14:21.378Z",
       "status": "open"
     },
     {
@@ -640,7 +706,7 @@
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8216847003",
       "source": "greenhouse",
       "posted_at": "2026-12-01T09:31:04-05:00",
-      "scraped_at": "2026-12-07T20:25:11.101Z",
+      "scraped_at": "2026-12-08T19:14:19.655Z",
       "status": "open"
     },
     {
@@ -662,7 +728,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-client-success-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T06:03:26.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -684,7 +750,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-collections-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T06:01:40.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -706,7 +772,7 @@
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/7667360003",
       "source": "greenhouse",
       "posted_at": "2026-12-01T02:57:33-05:00",
-      "scraped_at": "2026-12-07T20:25:11.101Z",
+      "scraped_at": "2026-12-08T19:14:19.655Z",
       "status": "open"
     },
     {
@@ -728,7 +794,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-30T18:33:25.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -750,7 +816,7 @@
       "apply_url": "https://jobs.lever.co/octoenergy/09941af3-d2fa-4584-9ec8-f839d1a4c8bd",
       "source": "lever",
       "posted_at": "2026-11-30T09:35:32.149Z",
-      "scraped_at": "2026-12-07T20:25:11.016Z",
+      "scraped_at": "2026-12-08T19:14:19.596Z",
       "status": "open"
     },
     {
@@ -772,7 +838,7 @@
       "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8260843",
       "source": "greenhouse",
       "posted_at": "2026-11-30T06:26:21-05:00",
-      "scraped_at": "2026-12-07T20:25:00.488Z",
+      "scraped_at": "2026-12-08T19:14:09.742Z",
       "status": "open"
     },
     {
@@ -794,7 +860,7 @@
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8213860003",
       "source": "greenhouse",
       "posted_at": "2026-11-30T03:32:52-05:00",
-      "scraped_at": "2026-12-07T20:25:11.101Z",
+      "scraped_at": "2026-12-08T19:14:19.655Z",
       "status": "open"
     },
     {
@@ -816,7 +882,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T21:08:27.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -838,7 +904,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/m3usa-expert-network-project-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T16:00:50.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -860,29 +926,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/m3usa-incentives-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T15:20:50.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:altisource-specialist-trustee-operations",
-      "hub": "business",
-      "title": "Specialist, Trustee Operations",
-      "company": "Altisource",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "USA Only",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: United States, UNITED STATES, United States Company Description We are seeking a Foreclosure Operations Specialist to provide non-legal, back-office operational suppo…",
-      "description": "Headquarters: United States, UNITED STATES, United States\n\nCompany Description\nWe are seeking a Foreclosure Operations Specialist to provide non-legal, back-office operational support for residential foreclosure matters. The role will support foreclosure files from referral through sale by performing file setup, title review support, document preparation, case management system (CMS) updates, vendor coordination, milestone tracking, and foreclosure sale support.\nThe ideal candidate will have experience in mortgage default, foreclosure, title, trustee, or law-firm operations and be comfortable working in a high-volume, deadline-driven environment.\nJob Description\nWhat you will do....\n- File Setup & Intake: Review foreclosure referrals and source documents, validate loan/property information, establish files, and update required data in client case management systems.\n- Title Review Support: Review title reports/search packages to identify ownership, chain of title/assignments, parties requiring notice, liens, taxes, HOA matters, and potential title exceptions. Escalate issues requiring legal or curative review.\n- Document Preparation: Prepare, assemble, and merge approved foreclosure documents and packages, including Notices of Default, Notices of Sale, Substitutions of Trustee, sale packages, and post-sale documents, as applicable.\n- CMS & Milestone Management: Maintain accurate file status, dates, milestones, tasks, notes, and supporting documentation in client/law-firm CMS.\n- Mailing, Posting & Publication: Coordinate approved foreclosure notices with mailing, posting, newspaper/publication, and other authorized vendors; monitor completion and obtain supporting evidence.\n- Auction/Sale Coordination: Prepare administrative sale packages, coordinate with approved auction vendors/auctioneers, track scheduled sales, obtain sale results, and update client systems.\n- Quality & Compliance: Perform checklist and quality reviews, follow state/client-specific procedures and SLAs, maintain complete audit trails, and promptly escalate discrepancies, missed milestones, or exceptions.\nRole Scope\nThis is a non-legal operational role. The Specialist will work within established procedures, approved templates, client instructions, and defined workflows and will not provide legal advice or make independent legal determinations. Matters requiring legal interpretation, title curative decisions, or discretionary legal judgment must be escalated to the designated attorney, trustee, client, or authorized party.\nQualifications\n- 1–2 years of relevant experience preferred in foreclosure, mortgage default servicing, trustee operations, title operations, creditor's rights, or foreclosure law-firm support.\n- Familiarity with mortgage and foreclosure documents, including Notes, Mortgages/Deeds of Trust, Assignments, title reports, Notices of Default, and Notices of Sale.\n- Experience with foreclosure, mortgage servicing, or legal case management systems preferred.\n- Strong attention to detail, data accuracy, document-review, and organizational skills.\n- Ability to manage multiple files, deadlines, vendors, and workflow milestones simultaneously.\n- Proficiency with Microsoft Outlook, Excel, Word, PDF/document-management tools, and web-based workflow systems.\n- Strong written communication and problem-solving skills.\nAdditional Information\nPERKS OF WORKING AT ALTISOURCE\nProsperity\n- Competitive base salaries up to $25/hour\n- 401k plan – we want to empower you to foster your career, and prepare for retirement\nGood Health\n- Comprehensive Medical, Dental, and Vision insurance plans\n- Tax-free Flexible Spending Account or Health Saving Account\n- Life insurance, short-term, and long-term disability\n...And Happiness!\n- Paid holidays, plus 19 days of accrued PTO for a total of 29 paid days off per year\nAre you up to the challenge? Apply today!\nAltisource’s Vision to drive innovation that powers the mortgage and real estate lifecycle is made possible by an inclusive culture that celebrates the diverse voices of our employees. We believe that diversity in gender, age, religion, ethnicity, sexual orientation, identity, physical ability, neurodiversity, socioeconomic background, and experience, fosters creativity, challenges groupthink, and makes our company stronger. At Altisource, anyone can prosper and have a positive impact on our path toward success, irrespective of their background.\nWe are committed to fair and impartial hiring, training, and growth opportunities. We also provide employee training to help foster their ability to work with one another in an inclusive manner. Altisource is an Equal Opportunity Employer, and our employment decisions are based on merit, qualifications, and business needs.\n\nTo apply: https://weworkremotely.com/remote-jobs/altisource-specialist-trustee-operations?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/altisource-specialist-trustee-operations?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-29T14:20:51.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -904,7 +948,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elevenlabs-technical-customer-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T19:20:41.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -926,7 +970,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/qr-8-ltd-eu-economic-and-financial-policy-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T12:35:30.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.444Z",
       "status": "open"
     },
     {
@@ -948,7 +992,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-contract-management-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T06:02:42.000Z",
-      "scraped_at": "2026-12-07T20:25:38.602Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -970,7 +1014,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T09:00:11.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -992,7 +1036,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-bilingual-spanish?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T06:01:37.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1014,7 +1058,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/partners-behavioral-health-management-access-member-services-specialist-remote-nc?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T02:40:09.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1036,7 +1080,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:33:00.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1058,7 +1102,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-inpatient-coding-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:32:22.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1080,7 +1124,7 @@
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6264795004",
       "source": "greenhouse",
       "posted_at": "2026-11-25T06:45:27-05:00",
-      "scraped_at": "2026-12-07T20:25:28.457Z",
+      "scraped_at": "2026-12-08T19:14:25.656Z",
       "status": "open"
     },
     {
@@ -1102,7 +1146,7 @@
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126669004",
       "source": "greenhouse",
       "posted_at": "2026-11-25T06:45:27-05:00",
-      "scraped_at": "2026-12-07T20:25:28.457Z",
+      "scraped_at": "2026-12-08T19:14:25.656Z",
       "status": "open"
     },
     {
@@ -1124,7 +1168,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/launchdarkly-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T06:02:45.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1146,7 +1190,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T18:31:23.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -1168,7 +1212,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-senior-ta-operations-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T17:01:17.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -1190,7 +1234,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/custom-data-processing-retail-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T17:00:36.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1212,7 +1256,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-new-college-graduate?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T06:02:28.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1234,7 +1278,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-chief-of-staff-director-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T06:01:48.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -1256,7 +1300,7 @@
       "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8383172",
       "source": "greenhouse",
       "posted_at": "2026-11-24T03:14:31-05:00",
-      "scraped_at": "2026-12-07T20:25:00.441Z",
+      "scraped_at": "2026-12-08T19:14:09.711Z",
       "status": "open"
     },
     {
@@ -1278,7 +1322,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:56.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1300,7 +1344,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elation-health-technical-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:03.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1322,7 +1366,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/umaez-llc-customer-support-resolution-outbound-retention-specialist-voice?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T17:00:23.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1344,7 +1388,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/jobgether-email-crm-marketing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T15:46:33.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1366,7 +1410,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T18:31:25.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1388,7 +1432,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/furry-fellas-pet-service-llc-part-time-remote-administrative-operations-bookkeeping-specialist-furry-fellas?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T17:01:01.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -1410,7 +1454,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T06:02:33.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1432,7 +1476,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:32:33.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -1454,7 +1498,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:31:39.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1476,7 +1520,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/medamerica-claims-specialist-west-coast-preferred?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:44.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -1498,7 +1542,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vessel-advisors-accounts-payable-ap-specialist-staff-accountant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:40.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -1520,7 +1564,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vivant-talent-acquisition-specialist-remote-latam?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:05.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1542,7 +1586,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vital-care-infusion-services-rcm-intake-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:00.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -1564,7 +1608,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/resolv-global-remote-customer-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:00:09.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1586,7 +1630,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/sezzle-customer-service-agent?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T18:32:06.000Z",
-      "scraped_at": "2026-12-07T20:25:38.605Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1608,7 +1652,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/resolv-global-bilingual-customer-support-specialist-english-french-canadian?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T17:00:30.000Z",
-      "scraped_at": "2026-12-07T20:25:38.605Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1630,7 +1674,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/global-dimensions-llc-part-time-hubzone-business-operations-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T17:00:26.000Z",
-      "scraped_at": "2026-12-07T20:25:38.605Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1652,7 +1696,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6261770004",
       "source": "greenhouse",
       "posted_at": "2026-11-20T14:31:36-05:00",
-      "scraped_at": "2026-12-07T20:24:45.458Z",
+      "scraped_at": "2026-12-08T19:14:03.470Z",
       "status": "open"
     },
     {
@@ -1674,7 +1718,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/mercury-customer-support-specialist-risk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:14.000Z",
-      "scraped_at": "2026-12-07T20:25:38.605Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1696,7 +1740,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-bilingual-spanish-speaking-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:10.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1718,7 +1762,7 @@
       "apply_url": "https://jobs.lever.co/ro/2d8805ac-9fa3-4e57-9e1f-da0f54ca95e2",
       "source": "lever",
       "posted_at": "2026-11-19T21:43:07.718Z",
-      "scraped_at": "2026-12-07T20:25:34.545Z",
+      "scraped_at": "2026-12-08T19:14:30.271Z",
       "status": "open"
     },
     {
@@ -1740,7 +1784,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/finch-legal-intake-specialist-bilingual-english-spanish-saturday-wednesday-6-00a-4-00p-est?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T17:00:35.000Z",
-      "scraped_at": "2026-12-07T20:25:38.605Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1762,7 +1806,7 @@
       "apply_url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8521816002",
       "source": "greenhouse",
       "posted_at": "2026-11-19T07:42:02-05:00",
-      "scraped_at": "2026-12-07T20:25:13.693Z",
+      "scraped_at": "2026-12-08T19:14:21.378Z",
       "status": "open"
     },
     {
@@ -1784,29 +1828,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T06:01:57.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:instacart-bilingual-customer-experience-t3-specialist-spanish",
-      "hub": "business",
-      "title": "Bilingual Customer Experience T3 Specialist (Spanish)",
-      "company": "Instacart",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "employment_type": "full-time",
-      "comp_min": 20670,
-      "comp_max": 20920,
-      "summary": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have ac…",
-      "description": "Headquarters: United States - Remote\n\nWe're transforming the grocery industry\n\nAt Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers.\n\nInstacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table.\n\nInstacart is a Flex First team\n\nThere’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work.\n\nOverview\n\nJoin Instacart as a Bilingual Customer Experience T3 Specialist, where you’ll play a key role in supporting the delivery experience for pharmacy orders and contributing to our mission of empowering healthier living. As part of a dedicated team, you’ll help create seamless, empathetic, and impactful interactions that enhance our customers’ trust and satisfaction with Instacart’s services.\n\nWe are currently seeking a Bilingual Customer Experience T3 Specialist to join our team. In this role, you’ll be the voice of Instacart, delivering exceptional service through real-time calls and occasionally emails. You’ll work directly with customers, shoppers, pharmacists, and retail partners to create personalized support experiences that reflect empathy, kindness, and professionalism. Your work will focus on ensuring customer satisfaction by supporting Instacart Health initiatives like Fresh Funds and delivery-related inquiries for Rx orders, helping users during the moments that matter most.\n\nThe Instacart Customer Experience Consumer Vanguard team is dedicated to supporting a range of interactions across our customer, shopper, retailer, and partner community. From assisting with inquiries about Fresh Funds under our Instacart Health initiative to supporting Rx customers with prescription delivery and related questions, we provide empathetic and solutions-focused service. Whether resolving app issues or troubleshooting delivery concerns, our team is committed to advocating on behalf of our users and creating exceptional support experiences that contribute to Instacart’s vision of accessible and reliable services for all.\n\nAbout the Job\n\n- Take ownership of delivering real-time support to customers with a focus on Rx delivery-related inquiries and Instacart Health programs like Fresh Funds.\n\n- Leverage exceptional problem-solving skills to provide fast, effective resolutions while navigating complex and evolving challenges at scale.\n\n- Thrive in a fast-paced, dynamic work environment where processes may rapidly change, and new priorities emerge without warning.\n\n- Communicate clearly, empathetically, and professionally across all interactions, ensuring a personalized and meaningful service experience that builds lasting trust.\n\n- Embrace operational ownership by proactively identifying trends in customer feedback and collaborating with your Manager to streamline processes and improve outcomes.\n\nAbout You\n\nMinimum Qualifications\n\n- 1+ years of experience in customer service or call center support, with a proven ability to handle high-pressure scenarios.\n\n- Superior communication skills, including clear and professional phone etiquette and excellent written skills.\n\n- Fluency in Spanish, both spoken and written\n\n- Comfort and proficiency with technology, from navigating web-based support platforms to using and troubleshooting smartphone apps (iPhone/Android).\n\n- A proven ability to multitask, prioritize, and problem-solve in a fast-paced, constantly changing environment.\n\n- A strong sense of empathy, customer advocacy, and sound judgment for creating positive outcomes in difficult or time-sensitive situations.\n\nPreferred Qualifications\n\n- Experience in delivery-focused customer support, particularly within delivery apps\n\n- Familiarity with handling inbound customer service calls and/or working within HIPAA-compliant environments.\n\n- Prior experience in a fast-paced, metrics-driven contact center setting.\n\n- Proficiency with customer support tools like Salesforce, Geneys, Admin or similar platforms.\n\n- A demonstrated ability to identify trends and provide feedback for continuous improvement in processes and workflows.\n\nWork Schedule:\nFor Bilingual only:\n\nThe working hours for this role are Monday - Friday 9:00 AM - 6:00 PM ET or Friday - Tuesday 9:00 AM - 6:00 PM ET\n\n#LI-Remote\nInstacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here.\n\nOffers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please read more about our benefits offerings here.\n\nFor US based candidates, the base pay ranges for a successful candidate are listed below.\n\nCA, NY, CT, NJ\n$20.67—$20.92 USD\n\nWA\n$19.71—$20.92 USD\n\nOR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI\n$19.23—$20.19 USD\n\nAll other states\n$17.31—$18.27 USD\n\nTo apply: https://weworkremotely.com/remote-jobs/instacart-bilingual-customer-experience-t3-specialist-spanish?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/instacart-bilingual-customer-experience-t3-specialist-spanish?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-19T06:01:49.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -1828,7 +1850,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-purchasing-coordinator-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-18T11:31:49.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -1850,7 +1872,7 @@
       "apply_url": "https://job-boards.greenhouse.io/cultureamp/jobs/8394839",
       "source": "greenhouse",
       "posted_at": "2026-11-16T23:53:41-05:00",
-      "scraped_at": "2026-12-07T20:24:50.130Z",
+      "scraped_at": "2026-12-08T19:14:08.336Z",
       "status": "open"
     },
     {
@@ -1872,7 +1894,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6261778004",
       "source": "greenhouse",
       "posted_at": "2026-11-16T17:00:58-05:00",
-      "scraped_at": "2026-12-07T20:24:45.458Z",
+      "scraped_at": "2026-12-08T19:14:03.470Z",
       "status": "open"
     },
     {
@@ -1894,7 +1916,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/prospex-crm-business-development-specialist-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-16T16:21:25.000Z",
-      "scraped_at": "2026-12-07T20:25:38.605Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1916,7 +1938,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/collette-travel-service-inc-group-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-14T17:00:29.000Z",
-      "scraped_at": "2026-12-07T20:25:38.605Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -1938,7 +1960,7 @@
       "apply_url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
       "source": "Remotive",
       "posted_at": "2026-11-13T17:29:57.000Z",
-      "scraped_at": "2026-12-07T20:25:39.078Z",
+      "scraped_at": "2026-12-08T19:14:31.937Z",
       "status": "open"
     },
     {
@@ -1960,7 +1982,7 @@
       "apply_url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8186832",
       "source": "greenhouse",
       "posted_at": "2026-11-13T17:08:08-05:00",
-      "scraped_at": "2026-12-07T20:25:28.352Z",
+      "scraped_at": "2026-12-08T19:14:25.640Z",
       "status": "open"
     },
     {
@@ -1982,7 +2004,7 @@
       "apply_url": "https://jobs.lever.co/includedhealth/ebbbe036-c260-477b-88bb-104650f9bd66",
       "source": "lever",
       "posted_at": "2026-11-13T15:27:00.886Z",
-      "scraped_at": "2026-12-07T20:25:34.596Z",
+      "scraped_at": "2026-12-08T19:14:30.240Z",
       "status": "open"
     },
     {
@@ -2004,7 +2026,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-12T17:02:20.000Z",
-      "scraped_at": "2026-12-07T20:25:38.604Z",
+      "scraped_at": "2026-12-08T19:14:31.446Z",
       "status": "open"
     },
     {
@@ -2026,7 +2048,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6260698004",
       "source": "greenhouse",
       "posted_at": "2026-11-12T14:38:53-05:00",
-      "scraped_at": "2026-12-07T20:24:45.458Z",
+      "scraped_at": "2026-12-08T19:14:03.469Z",
       "status": "open"
     },
     {
@@ -2048,7 +2070,7 @@
       "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
       "source": "Remotive",
       "posted_at": "2026-11-11T20:17:48.000Z",
-      "scraped_at": "2026-12-07T20:25:39.078Z",
+      "scraped_at": "2026-12-08T19:14:31.937Z",
       "status": "open"
     },
     {
@@ -2070,7 +2092,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/magic-inc-client-account-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-11T17:00:36.000Z",
-      "scraped_at": "2026-12-07T20:25:38.605Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -2092,7 +2114,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/weekday-interview-coordination-no-show-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-11T17:00:32.000Z",
-      "scraped_at": "2026-12-07T20:25:38.605Z",
+      "scraped_at": "2026-12-08T19:14:31.447Z",
       "status": "open"
     },
     {
@@ -2114,7 +2136,7 @@
       "apply_url": "https://jobs.lever.co/octoenergy/17e30055-b917-45f7-bfb5-e5ee6c1235e8",
       "source": "lever",
       "posted_at": "2026-11-11T14:06:39.648Z",
-      "scraped_at": "2026-12-07T20:25:11.017Z",
+      "scraped_at": "2026-12-08T19:14:19.597Z",
       "status": "open"
     },
     {
@@ -2136,7 +2158,7 @@
       "apply_url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
       "source": "Remotive",
       "posted_at": "2026-11-11T09:11:58.000Z",
-      "scraped_at": "2026-12-07T20:25:39.078Z",
+      "scraped_at": "2026-12-08T19:14:31.937Z",
       "status": "open"
     },
     {
@@ -2158,7 +2180,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/nm-mitchell-consultancy-ltd-remote-scheduling-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-09T03:24:16.000Z",
-      "scraped_at": "2026-12-07T20:25:38.603Z",
+      "scraped_at": "2026-12-08T19:14:31.445Z",
       "status": "open"
     },
     {
@@ -2180,29 +2202,7 @@
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6105549004",
       "source": "greenhouse",
       "posted_at": "2026-11-05T03:56:40-05:00",
-      "scraped_at": "2026-12-07T20:25:28.457Z",
-      "status": "open"
-    },
-    {
-      "id": "greenhouse:gocardless:8352299",
-      "hub": "fintech",
-      "title": "Assistant Management Accountant",
-      "company": "GoCardless",
-      "company_id": "gocardless",
-      "priority": false,
-      "category": "Other",
-      "segment": "Recurring Payments Platform",
-      "level": "Mid",
-      "location": "Lisbon, Portugal",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "About us GoCardless, a Mollie company, is a global leader in bank payments. Over 100,000 businesses, from start-ups to household names, use GoCardless to collect, manage and send b…",
-      "description": "About us\n\nGoCardless, a Mollie company, is a global leader in bank payments. Over 100,000 businesses, from start-ups to household names, use GoCardless to collect, manage and send bank payments through Direct Debit, real-time payments and open banking. With US$130bn+ processed annually across 30+ countries, we handle recurring and one-off payments without the chasing, stress, or expensive fees. Our end-to-end payment platform also features AI-powered solutions to improve payment success and reduce fraud, alongside connections to over 350 platforms businesses use everyday.\n\nWe are headquartered in the UK, with teams and operations spanning North America, Europe and Asia-Pacific. For more information, please visit www.gocardless.com and follow us on LinkedIn @GoCardless.\n\nMollie is the leading payments and financial services partner for business, rooted in Europe, with global reach.\n\nThe role\n\nThis is a key role in the Financial Control team. We are responsible for the month-end close, the preparation of financial accounts, and play a key role in delivering audits. Reporting to the Finance Manager, you will be an Assistant Management Accountant with experience delivering month-end activities and performing P&L and balance sheet reconciliations.\n\nWhat excites you\n\nOwnership:\n\n- Own the preparation and posting of monthly journals such as accruals, prepayments and adjustments across all entities.\n\n- Own key balance sheet accounts across the group, completing monthly reconciliations and resolving variances in a timely, documented manner\n\nCollaboration:\n\n- Work closely with teams across the business, including AP, Tax and Management Reporting\n\n- Supporting the Finance Manager when required\n\n- Assist with the annual audits in preparation and provide the requested documents\n\nAnalysis:\n\n- Produce P&L variance analysis and commentary\n\nWhat must you have\n\n- Experience in a financial control or management accounting environment\n\n- Use Excel or Google Sheets with confidence\n\n- Show attention to detail\n\n- Be a team player, with ability to work independently\n\nWhat might you have\n\n- Perform multi-currency balance sheet reconciliations, ideally across multiple entities\n\n- Familiar with NetSuite and FloQast apps\n\n- Communicate confidently with internationally based stakeholders\n\n- Hold an accounting qualification\n\n- Use AI to identify process efficiencies\n\n- Ability to prioritise time and stay organised in a fast-paced environment\n\nBase salary range: € 25,600- € 38,400 (gross), (including 13th and 14th salary).\n\nBase salary ranges are based on role, job level, location, and market data. Please note that whilst we strive to offer competitive compensation, our approach is to pay between the minimum and the mid-point (€ 25,600 - € 32,000) of the pay range until performance can be assessed in role. Offers will take into account level of experience, interview assessment, budgets and parity between you and fellow employees at GoCardless doing similar work.\n(some of) The good stuff\n\n- Wellbeing - stay healthy with dedicated support and medical cover\n\n- Lunch- based on the location, you either get a meal voucher or a paid lunch when working from the office\n\n- Work away scheme - gives you the option to work away from your country of residence for up to 20 working days in any 12-month period\n\n- Adaptive Working - allows you to work flexibly, around your lifestyle\n\n- Parental leave - to suit everyone embarking on life's great adventure\n\n- Learning Budget - lead your own development with an annual learning budget\n\n- Time off - generous holiday allowance + volunteer days for ERG events + one day off if you need to move house\n\nLife at GoCardless\n\nWe're an organisation defined by our values; We start with why before we begin any project, to ensure it’s aligned with our mission. We make it happen, working with urgency and taking personal accountability for getting things done. We act with integrity, always. We care deeply about what we do and we know it's essential that we be humble whilst we do it. Our Values form part of the GoCardless DNA, and are used to not only help us nurture and develop our culture, but to deliver impactful work that will help us to achieve our vision.\n\nDiversity & Inclusion\n\nAs of April 2025, we had 806 employees (GeeCees) globally, with 524 based in the UK, 163 based in Latvia and 119 across our other offices.\n\nTo ensure that we're representative of the world around us - and to be able to review relevant benchmarks - we ask GeeCees to voluntarily disclose diversity data. This year, the proportion of GeeCees providing data increased to 88% (up from 79% in 2024). With regards to diversity within GoCardless, we can see GeeCees identifying as:\n\nAsian, Black, Mixed or Other — 25%\n\nNeurodiverse — 9%\n\nLGBTQIA+ — 9%\n\nDisabled — 1%\n\nAverage age — 33\n\nFemale — 45%\n\nMale — 55%\n\nWe’re rooting for you during your application and GoCardless aims to provide reasonable adjustments to make our recruitment process as remarkable and accessible as we can. Please speak to your Talent Partner if you need extra support.\n\nIf you want to learn more, you can read about our Employee Resource Groups and objectives here\n\nSustainability\n\nWe’re committed to reducing our impact on the environment, leaving a more sustainable world for future generations. Check out our sustainability action plan here.\n\nFind out more about Life at GoCardless via Twitter, Instagram and LinkedIn.",
-      "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8352299",
-      "source": "greenhouse",
-      "posted_at": "2026-11-04T07:05:48-05:00",
-      "scraped_at": "2026-12-07T20:25:00.441Z",
+      "scraped_at": "2026-12-08T19:14:25.656Z",
       "status": "open"
     }
   ]
