@@ -1,10 +1,208 @@
 {
-  "generated_at": "2026-12-09T21:56:25.124Z",
+  "generated_at": "2026-12-10T23:41:57.446Z",
   "count": 100,
   "total_open": 152,
-  "sources_ok": 54,
-  "sources_failed": 28,
+  "sources_ok": 53,
+  "sources_failed": 30,
   "jobs": [
+    {
+      "id": "agg:weworkremotely:aecom-project-planning-scheduling-specialist-remote",
+      "hub": "business",
+      "title": "Project Planning & Scheduling Specialist (Remote)",
+      "company": "AECOM",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Other",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "USA Only",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: Denver, CO, United States Company Description Work with Us. Change the World. At AECOM, we're delivering a better world.",
+      "description": "Headquarters: Denver, CO, United States\n\nCompany Description\nWork with Us. Change the World.\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and communities thrive. We are the world's trusted infrastructure consulting firm, partnering with clients to solve the world’s most complex challenges and build legacies for future generations.\nThere has never been a better time to be at AECOM. With accelerating infrastructure investment worldwide, our services are in great demand. We invite you to bring your bold ideas and big dreams and become part of a global team of over 50,000 planners, designers, engineers, scientists, digital innovators, program and construction managers and other professionals delivering projects that create a positive and tangible impact around the world.\nWe're one global team driven by our common purpose to deliver a better world. Join us.\nJob Description\nAECOM is seeking a Project Planning & Scheduling Specialist to join our Water business line. In this role, you will help multidisciplinary teams plan and deliver water and wastewater infrastructure projects by building schedules that connect engineering, procurement, and construction. You will translate drawings, specifications, and contract milestones into workable schedules, then use progress data to identify emerging delays and help project managers evaluate recovery options.\nYou will partner with engineers, procurement specialists, construction teams, and contractors to keep schedules current and give project leadership a clear view of upcoming milestones, schedule risks, and decisions that could affect delivery. You will also help shape proposal schedules and lead selected planning and schedule review meetings.\nKey Responsibilities\n- Develop and maintain critical path method (CPM) schedules for engineering, procurement, and construction using drawings, specifications, contract requirements, and input from project teams.\n- Support the development and maintenance of the work breakdown structure (WBS), apply consistent project coding, and maintain assigned portions of the baseline schedule.\n- Coordinate schedule inputs across disciplines, validate progress data, and update activity status, forecasts, and milestone dates.\n- Analyze critical and near-critical paths, schedule variances, and performance trends. Recommend corrective actions and track their implementation.\n- Resource-load schedules and assess schedule risks and recovery options to help project teams evaluate the impact of delays and changes.\n- Review purchase order and subcontract schedules, assess the impact of contract milestones and delivery dates, and report on supplier and subcontractor performance.\n- Measure contractor progress and review invoices against documented progress in support of payment review.\n- Evaluate the schedule impact of approved scope changes and incorporate authorized changes into the baseline through established change control procedures.\n- Prepare schedule reports and support project performance measurement, earned value analysis, and cost and schedule forecasting.\n- Develop proposal schedules and support project planning by identifying key milestones, dependencies, and sequencing assumptions.\n- Participate in and lead selected planning and scheduling reviews, help develop and implement scheduling procedures, and guide junior staff on assigned tasks.\nQualifications\nMinimum Requirements\n- Bachelor’s degree and 4+ years of experience in project planning and scheduling for engineering or construction projects, or demonstrated equivalency of experience and/or education.\nPreferred Qualifications\n- 8+ years of experience developing and maintaining CPM schedules for water or wastewater infrastructure projects across engineering, procurement, and construction.\n- Proficiency with Primavera P6 or comparable enterprise scheduling software, including schedule logic development, baseline management, and resource loading.\n- Experience supporting water or wastewater treatment facilities, pump stations, pipelines, or conveyance projects.\n- Experience with schedule variance analysis, recovery planning, schedule risk assessment, and earned value methodology.\n- Familiarity with construction contracts, contractor progress measurement, and the schedule implications of procurement and subcontract commitments.\n- Ability to communicate schedule risks, forecast changes, and recommended actions to technical teams and project leadership.\nAdditional Information\n- Sponsorship is not available for this position\n- THIS POSTING IS FOR A CURRENT VACANCY, AND AECOM INTENDS TO FILL THIS POSITION BY MARCH 10TH, 2027.\n\nAt AECOM, we are committed to maintaining a secure and trustworthy recruitment process and take any fraudulent hiring activity seriously. To support this commitment, all newly hired employees are required to attend an in-person Day 1 onboarding at an AECOM office location as a condition of employment.\n\nAbout AECOM\nAECOM is proud to offer comprehensive benefits to meet the diverse needs of our employees. Depending on your employment status, AECOM benefits may include medical, dental, vision, life, AD&D, disability benefits, paid time off, leaves of absences, voluntary benefits, perks, flexible work options, well-being resources, employee assistance program, business travel insurance, service recognition awards, retirement savings plan, and employee stock purchase plan.\nAECOM is the global infrastructure leader, committed to delivering a better world. As a trusted professional services firm powered by deep technical abilities, we solve our clients’ complex challenges in water, environment, energy, transportation and buildings. Our teams partner with public- and private-sector clients to create innovative, sustainable and resilient solutions throughout the project lifecycle – from advisory, planning, design and engineering to program and construction management. AECOM is a Fortune 500 firm that had revenue of $16.1 billion in fiscal year 2025. Learn more at aecom.com.\nWhat makes AECOM a great place to work\nYou will be part of a global team that champions your growth and career ambitions. Work on groundbreaking projects - both in your local community and on a global scale - that are transforming our industry and shaping the future. With cutting-edge technology and a network of experts, you’ll have the resources to make a real impact. Our award-winning training and development programs are designed to expand your technical expertise and leadership skills, helping you build the career you’ve always envisioned. Here, you’ll find a welcoming workplace built on respect, collaboration and community—where you have the freedom to grow in a world of opportunity.\nAs an Equal Opportunity Employer, we believe in your potential and are here to help you achieve it. All your information will be kept confidential according to EEO guidelines.\n\nTo apply: https://weworkremotely.com/remote-jobs/aecom-project-planning-scheduling-specialist-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/aecom-project-planning-scheduling-specialist-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-10T23:00:20.000Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:esource-corp-master-agent-esource-bookkeeper",
+      "hub": "business",
+      "title": "Master Agent – ESource Bookkeeper",
+      "company": "ESource Corp",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Bookkeeping Assistant",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "USA Only",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: Braselton, GA, United States Company Description ESource AI Group, Inc.",
+      "description": "Headquarters: Braselton, GA, United States\n\nCompany Description\nESource AI Group, Inc. develops AI-enabled software designed to help businesses improve productivity, reduce operating costs and grow.\nESource Bookkeeper is our AI-enabled bookkeeping software designed specifically for accounting and bookkeeping firms. It combines intelligent bookkeeping tools, competitive pricing and white-label branding capabilities that allow firms to operate under their own brand.\nWe are expanding our national distribution network through independent Master Agents.\nLearn more at https://www.esourcebookkeeper.com.\nJob Description\nMaster Agent – Nationwide Business Opportunity\n**This is an independent, commission-only business opportunity with no base salary or guaranteed earnings.**\nESource AI Group is seeking experienced, entrepreneurial sales professionals to introduce ESource Bookkeeper to accounting and bookkeeping firms throughout the United States.\nAs an independent Master Agent, you will have the opportunity to build a recurring commission-based business through direct customer sales and the development of your own approved network of independent sales agents.\nResponsibilities:\n- Develop relationships with accounting and bookkeeping firm owners.\n\n- Identify and pursue qualified sales opportunities.\n\n- Recruit, develop and support independent sales agents.\n\n- Coordinate product demonstrations with ESource AI Group.\n\n- Establish relationships with industry associations and referral sources.\n\n- Build and manage a sales pipeline.\n\n- Represent ESource Bookkeeper professionally and ethically.\n\nQualifications\n- Successful experience in business-to-business sales.\n\n- Established relationships within the accounting, bookkeeping, payroll or financial software industries.\n\n- Experience developing sales channels or independent sales organizations.\n\n- Strong communication and relationship-building skills.\n\n- Entrepreneurial mindset and the ability to operate independently.\n\nPrevious sales experience with Intuit, QuickBooks, Xero, Sage, Zoho, ADP, Paychex, Gusto or similar organizations is highly desirable.\nAdditional Information\nWhat ESource AI Group Provides:\n- Recurring commission opportunities on qualifying customer subscription revenue.\n\n- Product training and onboarding.\n\n- Professional sales and marketing materials.\n\n- Product demonstration and technical sales support.\n\n- Direct access to executive leadership.\n\n- Nationwide sales opportunities.\n\nCompensation and Business Relationship\nThis is an independent contractor, commission-only business opportunity, not a salaried employment position. Compensation is based on qualifying customer sales, not agent recruitment alone, and is governed by the Master Agent Agreement. Earnings are not guaranteed.\nQualified candidates are invited to submit their résumé for consideration.\n\nTo apply: https://weworkremotely.com/remote-jobs/esource-corp-master-agent-esource-bookkeeper?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/esource-corp-master-agent-esource-bookkeeper?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-10T22:40:23.000Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:jobicy:168369",
+      "hub": "business",
+      "title": "Tech Support Specialist",
+      "company": "Palmetto Clean Technology",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Other",
+      "segment": "Jobicy",
+      "level": "Mid",
+      "location": "Philippines",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Company Description Palmetto helps homeowners make home energy more affordable, reliable and accessible.",
+      "description": "Company Description\n\nPalmetto helps homeowners make home energy more affordable, reliable and accessible. Palmetto’s consumer home energy platform provides homeowners with a single destination to discover, purchase, finance, install, monitor and manage their home’s energy. By offering one integrated platform Palmetto is building the operating platform for the consumer energy transition, one home at a time.\n\nDepartment Description\n\nService Operations is a core function within Palmetto’s Service and Asset Management organization, responsible for post-PTO service and maintenance across the residential solar asset lifecycle. The team ensures system performance, reliability, and customer satisfaction by managing service requests from intake through resolution. This includes remote troubleshooting, site visit coordination, and field execution through both in-house technicians and a national network of service partners.\n\nService Operations plays a critical role in protecting asset performance and optimizing the cost of service at scale. Our focus is to resolve issues quickly, efficiently, and with high quality—balancing speed, cost, and customer satisfaction while supporting the long-term performance of the assets we manage.\n\nLocation\n\nThis position will be based remotely in the Philippines.\n\nSummary of Role\n\nThe Tech Support Specialist is responsible for monitoring system performance and resolving service issues through remote troubleshooting across Palmetto’s residential solar portfolio.\n\nThis role is the first line of defense in identifying and addressing system underperformance, using monitoring tools, diagnostics, and customer interaction to resolve issues without requiring a site visit whenever possible.\n\nTech Support Specialists are accountable for quickly identifying root causes, executing effective troubleshooting steps, and determining when escalation to a site visit is necessary. They play a critical role in optimizing service timelines, reducing cost of service, and ensuring a seamless customer experience.\n\nStrategic & Tactical\n\n- Monitor system performance across the residential solar portfolio, proactively identifying underperforming or non-producing systems through alerting and diagnostic tools.\n\n- Triage and investigate service cases, validating issues and determining appropriate troubleshooting paths based on system data and known failure modes.\n\n- Execute remote troubleshooting steps to resolve system issues, including inverter resets, communication troubleshooting, and guiding homeowners through required actions.\n\n- Maximize remote resolution by identifying and applying effective solutions, minimizing unnecessary site visits.\n\n- Communicate clearly and empathetically with homeowners to explain issues, guide troubleshooting steps, and set expectations for resolution.\n\n- Accurately document all troubleshooting steps, findings, and outcomes within Salesforce to ensure clear case history and enable downstream coordination if needed.\n\n- Escalate unresolved or complex issues to Service Project Coordinators with clear, complete context, including validated scope and recommended next steps.\n\n- Manage and prioritize service queues to ensure all cases are addressed within defined SLA timelines.\n\n- Identify trends, recurring issues, and failure patterns across the portfolio, contributing insights to improve monitoring, processes, and product performance.\n\n- Collaborate cross-functionally with Service Operations, Product, and Engineering teams to improve alert quality, reduce false positives, and enhance troubleshooting workflows.\n\n- Participate in root cause analysis and continuous improvement initiatives to increase remote resolution rates and reduce overall service cost.\n\nQualifications\n\n- BS/BA is preferred.\n\n- 2+ years of experience in technical support, customer support, or operations in a high-volume environment.\n\n- Experience in residential solar, electrical systems, or field service environments is required.\n\n- Strong troubleshooting and problem-solving skills, with the ability to diagnose issues using data and structured thinking.\n\n- Ability to quickly learn and navigate monitoring platforms, CRM systems, and technical tools (Salesforce experience preferred).\n\n- Strong communication skills, with the ability to explain technical concepts clearly to non-technical customers.\n\n- Attention to detail in documenting cases, troubleshooting steps, and outcomes.\n\n- Ability to manage multiple cases simultaneously while maintaining SLA performance.\n\n- Proactive, resourceful, and comfortable operating in a fast-paced, evolving environment.\n\n- Familiarity with OEM monitoring platforms (e.g., Enphase, SolarEdge) is preferred.\n\nSuccess Defined\n\nSuccess in this role is measured by the ability to resolve issues quickly and accurately through remote troubleshooting, while ensuring high-quality case handling and seamless escalation when required.\n\n- Remote Resolution Rate & Timeline\nAchieve target remote resolution rate while maintaining a fast median time to resolution, minimizing the need for site visits and reducing overall service timelines.\n\n- Troubleshooting Quality & Escalation Accuracy\nConsistently identify root causes and execute effective troubleshooting steps, with clear, complete escalations that enable efficient downstream coordination and minimize rework.\n\n- Queue Management & SLA Adherence\nMaintain strong performance against SLA targets by effectively prioritizing and managing case queues, ensuring timely response and resolution across all service requests.\n\nEmployment is contingent upon the successful completion of a background check.\n\nEmployment is contingent upon the successful completion of a background check.\n\nEqual Employment Opportunity\n\nPalmetto embraces diversity and is an Equal Employment Opportunity employer. Employment is decided on the basis of qualifications, merit, and business need. We do not discriminate based upon race, religion, color, national origin, gender, sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or any other status protected under federal, state, or local law.\n\nTo ensure a fair evaluation, we may use AI to assist in sorting applications, but all final decisions are made by our hiring team and no candidate dispositions are automated. We will keep your information on file for four years from the date of your application. For detailed information about how we handle your data and our use of AI, please review our full privacy policy.\n\nFor more about our Privacy Policy, visit: https://palmetto.com/privacy-policy",
+      "apply_url": "https://jobicy.com/jobs/168369-tech-support-specialist",
+      "source": "Jobicy",
+      "posted_at": "2026-12-10T12:49:15.000Z",
+      "scraped_at": "2026-12-10T23:41:56.932Z",
+      "status": "open"
+    },
+    {
+      "id": "greenhouse:tide-uk:8231411003",
+      "hub": "fintech",
+      "title": "Business Development Executive (Sales Assistant)",
+      "company": "Tide",
+      "company_id": "tide-uk",
+      "priority": false,
+      "category": "Other",
+      "segment": "Business Banking",
+      "level": "Mid",
+      "location": "India, Hyderabad",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "ABOUT TIDE At Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a co…",
+      "description": "ABOUT TIDE\n\nAt Tide, we help SMEs save time and money in the running of their businesses by not only offering business accounts and related finance and admin services, but also a comprehensive set of highly usable and connected administrative solutions, from invoicing to accounting.\n\nTide is transforming the small business banking market and now supports nearly 1 million SME members in the UK (16% market share) also live and growing in Germany and France.\n\nUsing advanced technology, all solutions are designed with SMEs in mind. With quick onboarding, low fees and innovative features, we thrive on making data driven decisions to serve our mission: to help SMEs save time and money so they can get back to doing what they love.\n\nTide facts:\n\n- Tide is available for UK, German and French SMEs\n\n- Nearly 1 million members in the UK, with numbers growing in Germany and France\n\n- Over $300 million raised in funding\n\n- We have offices in Central London, with a member support and technology centre in Sofia, Bulgaria, technology centres in Serbia, Romania, Lithuania and Hyderabad and offices in Gurugram, New Delhi, Berlin, Paris and Luxembourg\n\nABOUT THE TEAM:\n\nAt Tide, we’re on a mission to save businesses time and money. We’re the leading provider of UK SME business accounts and one of the fastest-growing FinTechs in the UK. Using the latest tech, we design solutions with SMEs in mind and our member-driven financial platform is transforming the business banking market. Not only do we offer our members business accounts and related banking services, but also a comprehensive set of highly connected admin tools for businesses.\n\nTide is about doing what you love. We’re looking for someone to join us on our exciting scale up journey and be a part of something special. We are wanting passionate Tideans to drive innovation and help build a best-in-class platform to support our members. You will be comfortable in ambiguous situations and will be able to navigate the evolving FinTech environment. Imagine shaping how millions of Tide members discover and engage with business banking platforms and building this on a global scale.\n\nABOUT THE ROLE:\n\nAs a Business Development Executive you’ll be entrepreneurial, target oriented and passionate about helping small businesses. Working in a fast-paced, ever changing environment will excite you along with an interest in the fintech industry and all that we are doing to save small business owners time and money. You’ll be target focused and confident at handling objections to achieve your revenue goals. You’ll also have an excellent telephone manner, will be outgoing and thrive working in a close-knit team. You’ll possess excellent commercial awareness, constantly seeking new opportunities to generate revenue, and will be happy in a field sales role approaching prospects in person. Passion, drive and enthusiasm are a must.\n\nWHAT WE ARE LOOKING FOR:\n\n-\nAs a Business Development Executive:\n\n1) Conversion:\n\n- You’ll be calling potential members that have downloaded the Tide app but sometimes, as life gets in the way, they have not signed up. Your job is to chase them.\n\n- You will walk these potential members through our signup process, answer their questions and use your persuasion skills to reassure them that we are the best and convert them into full fledged Tide Members!\n\n- You’ll work with the KYC team to ensure that the members have provided all the correct documentation and will troubleshoot any issues that come their way. For this reason, you’ll need to be technically minded.\n\n2) Revenue:\n\n- You’ll call our existing members, build rapport with them, understand their businesses and will upsell relevant products or services to help them thrive\n\n- You’ll work cross-functionally with other departments to understand upcoming product launches and ensure that you can pitch these to our members\n\n- You’ll source your own leads that you identify as having potential to generate revenue\n\n- You’ll get to know these leads/prospective members, and how their businesses plan to operate and will recommend relevant products and services to help them thrive. You’ll be entirely comfortable with cold calls, cold emails and cold outreach, and will not need extensive coaching on this.\n\n- You’ll spend time coaching them through the setup process, and will support wherever needed; giving them a 5 star service as you welcome them to Tide\n\nWhat makes you a great fit;\n\n- Are passionate, driven, have a can do attitude and positive!\n\n- You have excellent written and spoken English language skills\n\n- You have previous customer service or telesales experience\n\n- You’re focused on revenue and can up-sell to our prospective members\n\n- You’re target driven\n\n- You are comfortable with constant change and switching of priorities\n\n- You love to troubleshoot and have a member first mentality\n\n- You’re able to articulate the onboarding requirements depending on the nature of the business efficiently and within a limited time frame.\n\n- You’re a team player and can complete ad-hoc tasks to help the KYC Analyst Team on occasions\n\n- You will be incredibly self-motivated and conscientious, wanting to make a real difference to the business\n\n- You have the ability to be able to listen, learn and adapt to feedback\n\n- You may also have some knowledge of compliance, KYC, AML, and associated regulations\n\n- You may also have previous experience working with a Fintech or digital bank\n\nWHAT YOU’LL GET IN RETURN:\n\nMake work, work for you! We are embracing new ways of working and support flexible working arrangements. With our Working Out of Office (WOO) policy our colleagues can work remotely from home or anywhere in their home country. Additionally, you can work from a different country for 90 days of the year. Plus, you’ll get:\n\n- 25 days paid annual leave\n\n- 3 paid days off for volunteering or L&D activities\n\n- Extended maternity and paternity leave covered by the company\n\n- Personal L&D budget in the amount of 1000 BGN per year\n\n- Additional health & dental insurance\n\n- Mental wellbeing platform\n\n- Fully covered Multisports card\n\n- Food vouchers\n\n- Snacks, light food, drinks in the office\n\n- WFH equipment allowance\n\n- Flexible working from home\n\n- Sabbatical Leave\n\nTIDEAN WAYS OF WORKING\n\nAt Tide, we’re Member First and Data Driven, but above all, we’re One Team. Our Working Out of Office (WOO) policy allows you to work from anywhere in the world for one month of the year. We are remote first, but when you do want to meet new people, collaborate with your team or simply hang out with your colleagues, our offices are always available and equipped to the highest standard. We offer flexible working hours and trust our employees to do their work well, at times that suit them and their team.\n\nTide is a place for everyone\n\nAt Tide, we believe that we can only succeed if we let our differences enrich our culture. Our Tideans come from a variety of backgrounds and experience levels. We consider everyone irrespective of their ethnicity, religion, sexual orientation, gender identity, family or parental status, national origin, veteran, neurodiversity status or disability status. We believe it’s what makes us awesome at solving problems! We are One Team and foster a transparent and inclusive environment, where everyone’s voice is heard.\nTIDE IS A PLACE FOR EVERYONE\n\nAt Tide, we believe that we can only succeed if we let our differences enrich our culture. Our Tideans come from a variety of backgrounds and experience levels. We consider everyone irrespective of their ethnicity, religion, sexual orientation, gender identity, family or parental status, national origin, veteran, neurodiversity or differently-abled status. We celebrate diversity in our workforce as a cornerstone of our success. Our commitment to a broad spectrum of ideas and backgrounds is what enables us to build products that resonate with our members’ diverse needs and lives.\n\nWe are One Team and foster a transparent and inclusive environment, where everyone’s voice is heard.\n\nAt Tide, we thrive on diversity, embracing various backgrounds and experiences. We welcome all individuals regardless of ethnicity, religion, sexual orientation, gender identity, or disability. Our inclusive culture is key to our success, helping us build products that meet our members' diverse needs. We are One Team, committed to transparency and ensuring everyone’s voice is heard.\n\nDisclaimer\n\nIt has come to our attention that individuals or agencies are falsely claiming to represent Tide and are reaching out to candidates regarding job opportunities. Please be aware that:\n\n- Tide does not charge any fees at any stage of the recruitment process.\n\n- All official Tide job opportunities are listed exclusively on our Careers Page and applications should be submitted through this channel.\n\n- Communication from Tide will only come from an official @tide.co email address.\n\n- Tide does not work with agencies or recruiters without prior formal engagement, and we do not authorize third parties to make job offers on our behalf.\n\nIf you are contacted by anyone misrepresenting Tide or requesting payment, please treat it as fraudulent and report it to us immediately at talent@tide.co\nYour safety and trust are important to us, and we are committed to ensuring a fair and transparent recruitment process.\n\nTide leverages AI to enhance our hiring experience. You can read more about how we use AI in our recruitment process in our AI Policy.\n\nYour personal data will be processed by Tide for recruitment purposes and in accordance with Tide's Recruitment Privacy Notice.",
+      "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8231411003",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10T06:12:29-05:00",
+      "scraped_at": "2026-12-10T23:41:43.113Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:jobicy:160710",
+      "hub": "business",
+      "title": "Customer Experience Specialist",
+      "company": "Clipboard",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Other",
+      "segment": "Jobicy",
+      "level": "Mid",
+      "location": "APAC",
+      "employment_type": "full-time",
+      "comp_min": 10800,
+      "comp_max": 10800,
+      "summary": "About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces th…",
+      "description": "About Clipboard\n\nOur mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This enables hundreds of thousands of people to achieve financial stability for themselves and their families while providing essential care to millions of people across the U.S.\n\nFounded in 2016, we are a remote-first team of over 1,000 people building a top Y-Combinator company and have been profitable since 2022. We’re the leader in Long-Term Care staffing and are rapidly expanding into Home Health, Hospitals, and more, meaning we have more work to do than people to do it, and are growing our team to support millions more people and their communities.\n\nOverview\n\n📍 Fully Remote - Philippines & Other APAC Regions\n\nReady to grow beyond traditional customer support? Clipboard is hiring Worker Operations Customer Experience Specialists to support more than 400,000+ professionals using our platform. You’ll solve real-time issues across chat, voice, and email while building deep operational experience in a fast-moving environment.\n\nWe’re looking for proactive problem-solvers who communicate clearly, think critically, and stay composed under pressure. Many of our leaders started in this role, and we’re committed to growing talent from within. You can learn more about our operations team on our candidate hub.\n\nWhat You’ll Do\n\n-\nDeliver fast, accurate, and empathetic support across chat, voice, and email\n\n-\nResolve shift, payment, onboarding, and platform-related issues in real time\n\n-\nInvestigate cases using tools like Zendesk and Salesforce while maintaining clear and accurate documentation\n\n-\nTroubleshoot issues independently, applying sound judgment before escalating\n\n-\nPersonalize communication while maintaining a confident, professional, and helpful tone\n\n-\nIdentify recurring issues, workflow gaps, and operational pain points to improve the worker experience\n\n-\nGuide new professionals through onboarding and help them quickly build confidence using the platform\n\n-\nUphold our values such as unreasonably fast, ownership, and uncomfortably high standards in every interaction\n\nWho We’re Looking For\n\n-\nFluent, professional-level English communication skills, both written and verbal\n\n-\nStrong customer service instincts and the ability to communicate clearly, empathetically, and professionally\n\n-\nComfortable learning new tools, systems, and workflows quickly\n\n-\nThrives in fast-paced, high-ownership environments where priorities can shift quickly\n\n-\nProactive problem-solver who takes initiative without waiting for direction\n\n-\nStrong attention to detail and ability to stay composed under pressure\n\n-\nCollaborative teammate who communicates clearly and contributes positively to team performance\n\n-\nComfortable working across chat, voice, and email channels\n\nHiring Process\n\n-\nApplication Review + Skills Assessment\n\n-\nCase Study\n\n-\nFirst Round Interview (Role Play and Case Discussion)\n\n-\nInterview with Head of Worker Support\n\nImportant Note: Clipboard operates 24/7. Team members work 5 days within a 7-day schedule, including both Saturday and Sunday availability. Shifts are assigned based on business needs.\n\nQuick Note on Scammers:\n\nClipboard would never ask you for money or your bank details to participate in our hiring process. Report any scammers impersonating the Clipboard hiring team members here.",
+      "apply_url": "https://jobicy.com/jobs/160710-customer-experience-specialist-8",
+      "source": "Jobicy",
+      "posted_at": "2026-12-10T03:13:25.000Z",
+      "scraped_at": "2026-12-10T23:41:56.932Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:spotter-driver-support-specialist",
+      "hub": "business",
+      "title": "Driver Support Specialist",
+      "company": "Spotter",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Other",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "USA Only",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: United States URL: https://careers.spotter.ai We are seeking a dedicated and reliable Driver Support Specialist to join our team.",
+      "description": "Headquarters: United States\n\nURL: https://careers.spotter.ai\n\nWe are seeking a dedicated and reliable Driver Support Specialist to join our team. The ideal candidate will have immaculate English and the propensity to go above and beyond to provide excellent customer service. This position requires availability 24/7, with primary business hours aligned with Chicago time.\n\nKey Responsibilities:\n- Provide on-the-road assistance to drivers, addressing their needs and resolving issues promptly.\n\n- Respond to inquiries and support requests through various communication channels (phone, email, chat).\n\n- Maintain accurate records of driver interactions and support activities.\n\n- Coordinate with other departments to ensure timely resolution of driver issues.\n\n- Monitor and track the status of drivers and their shipments.\n\n- Deliver exceptional customer service and ensure driver satisfaction.\n\nRequired Skills & Qualifications:\n- Proven experience in customer support or a related field.\n\n- Familiarity with the trucking industry is a significant advantage.\n\n- Experience in cold calling is extremely important and highly valued.\n\n- Excellent communication and interpersonal skills.\n\n- Ability to work under pressure and handle multiple tasks simultaneously.\n\n- Strong problem-solving skills and attention to detail.\n\n- Proficiency in using customer support software and tools.\n\n- Ability to work independently and as part of a team.\n\nCompensation:\n- The first month is a training period, during which the company will invest significant resources in teaching and onboarding.\n\n- During this training period, the pay is $150.\n\nWorking Hours:\n- On-call 24/7 to meet the needs of our drivers.\n\n- Main business hours are based on Chicago time.\n\nTo apply: https://weworkremotely.com/remote-jobs/spotter-driver-support-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/spotter-driver-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-10T00:20:17.000Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:veritext-canada-specialized-legal-transcriptionist",
+      "hub": "business",
+      "title": "Specialized Legal Transcriptionist",
+      "company": "Veritext Canada",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Transcriptionist",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "Canada Only",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: Job Description Job DescriptionVeritext Canada is a leader in litigation support with a sustained and growing work stream in our Legal Transcription division.",
+      "description": "Headquarters:\n\nJob Description\nJob DescriptionVeritext Canada is a leader in litigation support with a sustained and growing work stream in our Legal Transcription division. We are looking for top-level legal transcriptionists who are interested in highly impactful work with depositions, hearings, and other proceedings.\n\nWhat Sets Us Apart\n- We believe that continuity of transcript ownership is important to obtaining the highest quality, and because of this, we do not butcher jobs into segments to be puzzled back together with a blanket certification – we assign whole jobs.\n- We believe in providing a potential livelihood to those interested in one and offer individual whole-job assignments directly to our partners versus posting a list rewarding most those who can grab it first.\n- Our annual double-digit growth is fueled by multiple inputs – new clients, more jobs per client, and record adoption rates of digital reporting work\n\nNote: To apply, please fill out the full application and candidate assessments on our website:\nhttps://forms.monday.com/forms/322b4375096c1a2135e3b70216f23605?r=use1\n\nJob Type: Contract\nBenefits:\n- Flexible schedule\n- Work from home\n\nWork Location: Remote\n\nTo apply: https://weworkremotely.com/remote-jobs/veritext-canada-specialized-legal-transcriptionist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/veritext-canada-specialized-legal-transcriptionist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-09T22:04:17.000Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:connection-inc-remote-customer-success-support-specialist-highlevel-required",
+      "hub": "business",
+      "title": "Remote Customer Success & Support Specialist (HighLevel Required)",
+      "company": "Connection Inc.",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Other",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "Canada Only",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: Job Description Job DescriptionJob Description Do you love helping people, building strong client relationships, and delivering exceptional customer service? Have you…",
+      "description": "Headquarters:\n\nJob Description\nJob DescriptionJob Description\nDo you love helping people, building strong client relationships, and delivering exceptional customer service? Have you worked in a digital marketing or mortgage environment?\nConnection Inc. is growing, and we're hiring a Remote Customer Success & Support Specialist to deliver a world-class client experience and help our clients succeed.\nWhat You'll Do\n- Respond to inbound client support requests (FreshDesk)\n- Support Clients in cutting-edge AI technology (we train you)\n- Make proactive outbound client check-ins via phone, SMS, and email\n- Support clients inside HighLevel, including onboarding, workflows, and automations\n- Help build customer \"delight\" and follow-up sequences\n- Communicate internally via Slack\nRequired Experience\n✅ HighLevel experience (REQUIRED)\n✅ Strong communication, written and verbal\n✅ Confident on camera for client Zoom calls\n✅ Organized, proactive, and tech-savvy\n\nTools You'll Use\nHighLevel, FreshDesk, Google Workspace, Zoom, Slack, Canva, Facebook, Claude, Open-AI\n\n\\nCompany DescriptionAt Connection Inc. we are helping create the future of the mortgage industry by helping our clients successfully implement A.I. The Loan Officer CRM. Providing database marketing and appointment setting services and digital marketing that gets results. We also provide the coaching, support and accountability that help keep our clients motivated and getting results.\n\nCompany Description\nAt Connection Inc. we are helping create the future of the mortgage industry by helping our clients successfully implement A.I. The Loan Officer CRM. Providing database marketing and appointment setting services and digital marketing that gets results. We also provide the coaching, support and accountability that help keep our clients motivated and getting results.\n\nTo apply: https://weworkremotely.com/remote-jobs/connection-inc-remote-customer-success-support-specialist-highlevel-required?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/connection-inc-remote-customer-success-support-specialist-highlevel-required?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-09T22:03:20.000Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
+      "status": "open"
+    },
+    {
+      "id": "agg:weworkremotely:aegis-net-inc-sarbanes-oxley-sox-testing-specialist",
+      "hub": "business",
+      "title": "Sarbanes-Oxley (SOX) Testing Specialist",
+      "company": "AEGIS.net, Inc.",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Other",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "USA Only",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: Washington, District of Columbia Job Description Job DescriptionAEGIS.net, Inc.",
+      "description": "Headquarters: Washington, District of Columbia\n\nJob Description\nJob DescriptionAEGIS.net, Inc. is currently seeking a Sarbanes-Oxley (SOX) Testing Specialist to support IT general controls (ITGC) testing for a federal client. This role will test controls for cloud-based financial systems, including Workday and Coupa, and evaluate the client’s Risk Control Matrix (RCM).\nThe ideal candidate knows the GAO Federal Information System Controls Audit Manual (FISCAM) and the NIST Risk Management Framework. They understand both how controls should be implemented and how to test them. They will plan and perform audit procedures, evaluate control design and operating effectiveness, and communicate clear, well-supported findings to client management.\nWe are seeking candidates that meet the following qualifications:\n- CISA certification required; CPA preferred, strong IT audit experience considered.\n- Minimum of 5 years of IT SOX audit, technology controls testing, and external audit of cloud-based applications or enterprise GRC equivalent.\n· Demonstrated proficiency in GAO Federal Information System Controls Audit Manual (FISCAM), NIST SP 800-53/53A and Risk Management Framework. Understand both how controls should be implemented and how to test them.\n- Minimum of 3 years of experience auditing or working with emerging technologies (e.g., cloud deployment, process automation, AI, data analytics).\n- Minimum of 3 years of comprehensive knowledge of Workday, Coupa, Taleo, or enterprise GRC equivalent, including the standard functionality of ServiceNow.\n- Audit testing knowledge of SOX general computer controls and cloud controls for service and subservice organizations (SOC 1 Type 2 reports, Complementary User Entity Controls (CUECs)).\n- Comprehensive knowledge of SOX. NIST SP 800-53, FISMA, FISCAM, and COSO.\n\nThis role is being offered as a full-time employee with full benefits. The position would start immediately.\nResponsibilities include, but are not limited to:\n- Test Planning. Evaluate prior year provided by client (PBC) lists, SOX exceptions, and Notices of Findings and Recommendations, plan/perform audit procedures, evaluate test of control design (ToD) and test of operating effectiveness (ToE) test steps, and update test procedures.\nITGC Testing. Perform test of design and operating effectiveness for security management, access controls, identification and authentication controls, incident management, integrations, plan of action and milestones (POA&Ms), risk acceptances, continuous monitoring, configuration and change management, separation of duties, and others controls as applicable. Perform walkthroughs, select samples, inspect evidence and reperform controls. Evaluate configurations, user access listings, audit logs, change requests, custom reports, incidents tickets, integration errors, etc.\n- RCM and Control Design Assessment. Verify risks are mapped to the correct controls and CUECs, identify gaps, and recommend changes.\n- Separation of Duties (SOD) Analysis. Review Workday and Coupa SOD rulesets and conflicts.\n- Documentation and Reporting. Prepare testing matrices, issues logs, and workpapers, draft testing reports, and present results to client staff. Develop recommendations /findings with clear condition, criteria, cause, effect, risks and recommendation.\n- Ramp up. Quickly obtain a thorough understanding of the organization’s IT environment, key business processes, financial systems, and system interfaces.\n\n- This role requires job seekers to successfully complete a federal background check with fingerprinting and PIV credentialing. US Citizenship required\n- This is a remote position with occasional on-site meetings in Washington D.C\n\n\\nCompany DescriptionThe Company AEGIS.net, Inc. (AEGIS) is a premier provider of Information Technology consulting services to Federal Civilian, Defense and Commercial sector clients. AEGIS is a quality process driven organization dedicated to providing technical and subject matter expertise in the areas of comprehensive systems and business process analyses; information technology modernization and transformation; and financial, health care, regulatory compliance, logistics, and human resource systems. To learn more about AEGIS, please visit our website at http://www.aegis.net. AEGIS.net, Inc. is an Equal Opportunity Employer.\n\nCompany Description\nThe Company AEGIS.net, Inc. (AEGIS) is a premier provider of Information Technology consulting services to Federal Civilian, Defense and Commercial sector clients. AEGIS is a quality process driven organization dedicated to providing technical and subject matter expertise in the areas of comprehensive systems and business process analyses; information technology modernization and transformation; and financial, health care, regulatory compliance, logistics, and human resource systems. To learn more about AEGIS, please visit our website at http://www.aegis.net. AEGIS.net, Inc. is an Equal Opportunity Employer.\n\nTo apply: https://weworkremotely.com/remote-jobs/aegis-net-inc-sarbanes-oxley-sox-testing-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/aegis-net-inc-sarbanes-oxley-sox-testing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-09T22:01:34.000Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
+      "status": "open"
+    },
     {
       "id": "agg:weworkremotely:astor-simovitch-llp-civil-litigation-paralegal",
       "hub": "legal",
@@ -24,73 +222,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/astor-simovitch-llp-civil-litigation-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-09T21:40:09.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:resilient-stars-llc-certified-peer-specialist",
-      "hub": "business",
-      "title": "Certified Peer Specialist",
-      "company": "Resilient Stars LLC",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "USA Only",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: Charlotte, North Carolina Job Description Job DescriptionRESILIENT STARS LLC Certified Peer Support Specialist (CPSS) Position Location: Statewide – North Carolina Se…",
-      "description": "Headquarters: Charlotte, North Carolina\n\nJob Description\nJob DescriptionRESILIENT STARS LLC\nCertified Peer Support Specialist (CPSS)\nPosition Location: Statewide – North Carolina\nService Area: All counties throughout North Carolina\nEmployment Type: Full-Time / Part-Time\nDepartment: Behavioral Health – Peer Support Services\nReports To: Qualified Professional (QP) / Designated Supervisor\nStatewide Recruitment Opportunity\nResilient Stars LLC is expanding its Peer Support Services and actively recruiting qualified Certified Peer Support Specialists throughout North Carolina.\nWe welcome applications from candidates residing in all 100 North Carolina counties. Opportunities may be available in both urban and rural communities, depending on service needs, client assignments, and organizational coverage.\nSelected candidates may provide community-based Peer Support Services within their assigned service areas while working remotely for administrative communication and documentation when approved by the agency.\nAreas of Recruitment\nResilient Stars LLC welcomes applications from qualified CPSS candidates in:\n- Charlotte and Mecklenburg County\n- Gaston, Cabarrus, Union, and surrounding counties\n- Piedmont and Triad regions\n- Triangle region\n- Western North Carolina\n- Eastern North Carolina\n- Sandhills region\n- All other North Carolina counties\nCandidate Requirements\n- Must possess an active North Carolina Certified Peer Support Specialist (CPSS) certification.\n- Must meet applicable employment and background screening requirements.\n- Must have reliable transportation for assigned community-based services.\n- Must demonstrate professionalism, dependability, and strong communication skills.\n- Must be willing to complete agency orientation, training, and supervision requirements.\n- Must maintain accurate documentation and follow agency policies and applicable Medicaid requirements.\nWhy Join Resilient Stars LLC?\nBecome part of an organization committed to recovery, empowerment, personal growth, and independent living. We value lived experience, professional development, compassion, and the opportunity to make a meaningful difference in communities throughout North Carolina.\nYour community needs your experience. Your passion can inspire hope. Join the Resilient Stars LLC team!\nTo Apply: Submit your resume and current CPSS certification.\n\nResilient Stars LLC – Helping individuals recognize their strength, rebuild their confidence, and shine through every stage of recovery.\n\n\\nCompany DescriptionResilient Stars LLC is a community-based behavioral health agency located in Charlotte, North Carolina, dedicated to empowering individuals through Peer Support Services. Our mission is to help individuals strengthen their recovery, build confidence, develop independent living skills, and achieve meaningful personal goals.\nWe believe every individual has strengths, potential, and the ability to move forward with the right support and encouragement. Through person-centered, recovery-oriented services, we help individuals navigate barriers, connect with community resources, strengthen self-advocacy, and work toward greater stability and independence.\nOur Certified Peer Support Specialists use their lived experience, compassion, and professional training to encourage hope, promote recovery, and support individuals as they work toward positive changes in their lives.\nAt Resilient Stars LLC, we value professionalism, integrity, accountability, teamwork, confidentiality, and a genuine commitment to making a difference.\nOur vision is to help individuals recognize their inner strength, embrace their potential, and never lose sight of the light within them.\nResilient Stars LLC — Helping individuals find their strength, rebuild their confidence, and shine through every stage of recovery.\n\nCompany Description\nResilient Stars LLC is a community-based behavioral health agency located in Charlotte, North Carolina, dedicated to empowering individuals through Peer Support Services. Our mission is to help individuals strengthen their recovery, build confidence, develop independent living skills, and achieve meaningful personal goals.\\n\\nWe believe every individual has strengths, potential, and the ability to move forward with the right support and encouragement. Through person-centered, recovery-oriented services, we help individuals navigate barriers, connect with community resources, strengthen self-advocacy, and work toward greater stability and independence.\\n\\nOur Certified Peer Support Specialists use their lived experience, compassion, and professional training to encourage hope, promote recovery, and support individuals as they work toward positive changes in their lives.\\n\\nAt Resilient Stars LLC, we value professionalism, integrity, accountability, teamwork, confidentiality, and a genuine commitment to making a difference.\\n\\nOur vision is to help individuals recognize their inner strength, embrace their potential, and never lose sight of the light within them.\\n\\nResilient Stars LLC — Helping individuals find their strength, rebuild their confidence, and shine through every stage of recovery.\n\nTo apply: https://weworkremotely.com/remote-jobs/resilient-stars-llc-certified-peer-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/resilient-stars-llc-certified-peer-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-12-09T21:39:49.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:aldridge-pite-llp-litigation-paralegal",
-      "hub": "legal",
-      "title": "Litigation Paralegal",
-      "company": "Aldridge Pite LLP",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Legal Assistant",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "USA Only",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: Plano, Texas Job Description Job Description\\n \\n \\n \\n \\n \\n \\n \\n \\n \\n Aldridge Pite, LLP is a multi-state law firm that focuses heavily on the utilization of tech…",
-      "description": "Headquarters: Plano, Texas\n\nJob Description\nJob Description\\n \\n \\n \\n \\n \\n \\n \\n\n\n\\n\n\\n Aldridge Pite, LLP is a multi-state law firm that focuses heavily on the utilization of technology to create work flow synergies with its clients and business partners. Aldridge Pite is a full-service provider of legal services to depository and non-depository financial institutions including banks, credit unions, mortgage servicing concerns, institutional investors, private firms, and other commercial clients. Aldridge Pite is dedicated to providing best-in-class representation across all of its Practice Areas through its unwavering subscription to three fundamental tenets: Partnership, Integrity, and Innovation.\n\\n\n\\n\n\\n \\n \\n\n\\n Purpose\n\\n A Paralegal assists and provides a range of legal support and administration to lawyers and other legal professionals engaged in the firm’s practice of representing financial institutions in bankruptcy, foreclosure, residential real estate or mortgage law. A Paralegal position is not exempt from overtime laws.\n\\n\n\\n Specific Duties, Activities and Responsibilities\n\\n Assisting attorneys in the representation of clients in litigation including, but not limited to, the following duties:\n\\n \\n - Support one or more litigation attorneys to ensure cases progress to resolution.\n\\n - Draft pleadings, motions, notices and other court filings for attorney review.\n\\n - Draft written discovery, including but not limited to Request for Production, Interrogatories, Request for Admission as well as proposed responses for attorney review.\n\\n - Request documents from clients to respond to written discovery.\n\\n - Analyze incoming mail, court filings, and other communications to coordinate with attorney on calendaring, responses and case strategy.\n\\n - Update and manage attorney calendar and case dockets to ensure proper reminders scheduled and hearings covered.\n\\n - File pleadings and/or documents with the courts.\n\\n - Prepare table of contents and/or table of authorities in Word documents; edit documents for formatting requirements and/or typographical errors.\n\\n - Monitor litigation deadlines to ensure compliance.\n\\n - Draft correspondences to borrowers, clerks, judge, clients, etc. for attorney review.\n\\n - Update client systems for assigned matters.\n\\n - Ensure case management system is updated and organized\n\\n - Ability to manage and prioritize multiple cases.\n\\n - Assist with other duties and special projects as needed\n\\n \\n\n\\n Job Requirements\n\\n \\n - High School Diploma\n\\n - At least 2 years’ experience working as a Legal Assistant or Paralegal\n\\n - Paralegal certificate a plus but not required.\n\\n - Thorough knowledge of legal principles, legal research techniques and legal terminology.\n\\n - In depth knowledge of government regulations.\n\\n - Relevant computer knowledge and experience.\n\\n - Excellent communication (oral and written) and interpersonal skills.\n\\n - Excellent planning and organizing skills, attention to detail and accuracy.\n\\n - Excellent research, analytical, critical thinking skills.\n\\n \\n\n\\n General Competency Factors\n\\n \\n - Demonstrates strong written and verbal communication skills.\n\\n - Effectively communicates with all clients (via client systems, e-mail and phone).\n\\n - Provides exceptional customer service to internal and external customers.\n\\n - Identifies and resolves problems in a timely manner.\n\\n - Conscientious with respect to work completion, deadlines, time management and attendance.\n\\n - Takes initiative in face of obstacles and identifies what needs to be done and takes action.\n\\n - Demonstrates commitment to Firm’s vision, mission, and core values.\n\\n - Processes work in compliance with client requirements as well as SOPs and Operations Matrices.\n\\n \\n\n\\n\n\\n\n\\n \\n \\n In addition to remote work for most positions, we offer a comprehensive benefit program including:\n\\n \\n - Company Paid Life and Disability Insurance plans\n\\n - Medical, Dental and Vision Plans with Prescription coverage\n\\n - 401K Retirement Savings Plan\n\\n - Flexible scheduling (within reason, depending on position)\n\\n - Generous PTO plan for all full-time employees\n\\n - Full equipment station at no cost for remote employees, including dual monitors\n\\n - Employee Assistance Plan, offering free 24/7 counseling and consulting services to support emotional health and wellbeing\n\\n - Wellness programs and employee discounts\n\\n - Learning and development training opportunities for both personal and professional growth\n\\n - And so much more!\n\\n \\n Aldridge Pite, LLP is fully committed to Equal Employment Opportunity and to attracting, retaining, developing and promoting the most qualified employees without regard to race, gender, color, religion, sexual orientation, national origin, age, physical or mental disability, citizenship status, veteran status, or any other characteristic prohibited by federal, state or local law. We are dedicated to providing a work environment free from discrimination and harassment, and where employees are treated with respect and dignity.\n\\n\n\\n\n\\n\n\\n\n\\n \\n \\n \\n Job Details\\n\n\\n \\n \\n \\n \\n \\n \\n \\n Pay TypeHourly\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\nTo apply: https://weworkremotely.com/remote-jobs/aldridge-pite-llp-litigation-paralegal?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/aldridge-pite-llp-litigation-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-12-09T21:38:25.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:aldridge-pite-llp-operations-specialist-ii",
-      "hub": "business",
-      "title": "Operations Specialist II",
-      "company": "Aldridge Pite LLP",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "USA Only",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: Plano, Texas Job Description Job Description\\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n Remote Work from Home!",
-      "description": "Headquarters: Plano, Texas\n\nJob Description\nJob Description\\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n \\n Remote Work from Home!\n\\n\n\n\\n Aldridge Pite, LLP is a multi-state law firm that focuses heavily on the utilization of technology to create work flow synergies with its clients and business partners. Aldridge Pite is a full-service provider of legal services to depository and non-depository financial institutions including banks, credit unions, mortgage servicing concerns, institutional investors, private firms, and other commercial clients. Aldridge Pite is dedicated to providing best-in-class representation across all of its Practice Areas through its unwavering subscription to three fundamental tenets: Partnership, Integrity, and Innovation.\n\\n\n\n\\n Purpose:\n\\n The Operations Specialist II is a primarily remote position in the NY Foreclosure Department and is responsible for the review and management of all functions from Motion preparation to filing. The Specialist will also correspond with clients, courts, counsel and vendors related to all functions within the team, and maintaining up to date information in the firm’s case management system and client systems.\n\\n ESSENTIAL DUTIES / PRIMARY RESPONSIBILITIES:\n\\n \\n - Review and compile the data / documents necessary to proceed Orders of Reference, Motions for Summary Judgment, Combined Motions and Judgment of Foreclosure & Sale.\n\\n - Draft and file the Orders of Reference, Motions for Summary Judgment, Combined Motions and Judgment of Foreclosure & Sale.\n\\n - Follow up with court(s) on status of actions pending to ensure matters are moving through the courts\n\\n - Prepare and file all required court pleadings related to the Motion (i.e. Military Affidavits, Notice of Entry), as needed.\n\\n - Provide court updates to appearing attorneys for department; Status conferences/Motion appearances\n\\n - Timely and thoroughly updates case management/client system as files are worked and in regard to status.\n\\n - Run and review SCRA/PACER checks as determined by firm and client requirements\n\\n - Request fee approvals when applicable\n\\n - Assist with other duties and special projects as needed and assigned by management.\n\\n \\n MINIMUM QUALIFICATIONS:\n\\n \\n \\n - Bachelor’s Degree Preferred\n\\n - Minimum 1-2 years of foreclosure experience; 2+ years preferred. Experience with New York Foreclosure preferred\n\\n - Basic knowledge of Microsoft Office (including Microsoft Excel) preferred, prior experience in foreclosure processing client systems preferred, previous law firm or loan processing experience preferred.\n\\n - Ability to type quickly and accurately, and proficiency with technology is a must.\n\\n \\n\n\\n General Competency Factors:\n\\n \\n - Communications: Writes and speaks effectively, using proper communication techniques for the situation; states own opinions clearly and concisely; demonstrates openness and honesty; listens well during meetings and feedback sessions; explains reasoning behind own opinions; ask others for their opinions and feedback; asks questions to ensure understanding; exercises a professional approach with others using all appropriate tools of communication; uses consideration and tact when offering opinions. Able to express ideas and transmit information clearly in writing.\n\\n - Customer Service: Is dedicated to meeting the expectations and requirements of internal and external customers; gets first-hand customer information and uses it for improvements in products and services; acts with customers in mind; establishes and maintains effective relationships with customers and gains their trust and respect.\n\\n - Dependability: Conscientious, responsible, and reliable with respect to work completion, schedules and deadlines, as well as attendance; demonstrates ability to adjust to changing job requirements and/or volume of work; uses resources, including time, effectively and efficiently; learns and uses technology and equipment to improve productivity.\n\\n - Initiative: Identifies what needs to be done and takes action; keeps current with new work methods, skills, and technologies related to job/profess; willingly accepts additional assignments; takes appropriate action in face of obstacles; takes ownership for self-development and learning.\n\\n - Integrity and Ethics: Demonstrates commitment to Bluegreen/Division/Department vision, mission and core values; participates in Bluegreen/Division/Department initiatives; takes action consistent with core values even when others don’t; follows company/division/department policies, standards and procedures; follows through on commitments and agreements; holds self accountable for mistakes.\n\\n - Interpersonal Skills: Develops and fosters professional relationships; builds rapport with others; approaches others about sensitive issues in non-threatening ways; listens to and acknowledges other ideas and concerns, even when holding a different opinion; regulates own emotions, thoughts and feelings. Is open to giving and receiving feedback.\n\\n - Job Knowledge: Demonstrates knowledge of techniques, skills, equipment, procedures and materials applicable to their position. Applies knowledge to identify issues and internal problems; works to develop additional technical knowledge and skills.\n\\n - Quality of Work: Maintains high standards despite pressing deadlines; does work right the first time; corrects own errors; regularly produces accurate, thorough, professional work relative to the position.\n\\n - Quantity of Work: Produces an appropriate quantity of work; does not get bogged down in unnecessary detail; able to manage multiple projects; able to determine project urgency in a meaningful and practical way; organizes and schedules people and or tasks.\n\\n \\n\n\\n\n\\n \\n \\n In addition to remote work for most positions, we offer a comprehensive benefit program including:\n\\n \\n - Company Paid Life and Disability Insurance plans\n\\n - Medical, Dental and Vision Plans with Prescription coverage\n\\n - 401K Retirement Savings Plan\n\\n - Flexible scheduling (within reason, depending on position)\n\\n - Generous PTO plan for all full-time employees\n\\n - Full equipment station at no cost for remote employees, including dual monitors\n\\n - Employee Assistance Plan, offering free 24/7 counseling and consulting services to support emotional health and wellbeing\n\\n - Wellness programs and employee discounts\n\\n - Learning and development training opportunities for both personal and professional growth\n\\n - And so much more!\n\\n \\n Aldridge Pite, LLP is fully committed to Equal Employment Opportunity and to attracting, retaining, developing and promoting the most qualified employees without regard to race, gender, color, religion, sexual orientation, national origin, age, physical or mental disability, citizenship status, veteran status, or any other characteristic prohibited by federal, state or local law. We are dedicated to providing a work environment free from discrimination and harassment, and where employees are treated with respect and dignity.\n\\n\n\\n\n\\n\n\\n\n\\n \\n \\n \\n\n\\n\n\n\\n\n\\n \\n \\n \\n \\n \\n \\n \\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\\n\n\nTo apply: https://weworkremotely.com/remote-jobs/aldridge-pite-llp-operations-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/aldridge-pite-llp-operations-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-12-09T21:38:17.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -112,7 +244,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-09T18:34:35.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -134,7 +266,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/ruvixx-emea-appointment-setter?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-09T17:20:17.000Z",
-      "scraped_at": "2026-12-09T21:56:23.525Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -156,29 +288,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/think-ahead-accounts-receivable-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-09T15:40:28.000Z",
-      "scraped_at": "2026-12-09T21:56:23.525Z",
-      "status": "open"
-    },
-    {
-      "id": "greenhouse:ifood:8929427002",
-      "hub": "business",
-      "title": "PRODUCT MANANGER SPECIALIST | ADVOLVE",
-      "company": "iFood",
-      "company_id": "ifood",
-      "priority": false,
-      "category": "Other",
-      "segment": "Food Delivery Platform",
-      "level": "Mid",
-      "location": "Brasil",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Nosso Modo de Fazer no Time: Transforme sua carreira com o iFood! Somos uma empresa brasileira de tecnologia referência na América Latina.",
-      "description": "Nosso Modo de Fazer no Time:\n\nTransforme sua carreira com o iFood! Somos uma empresa brasileira de tecnologia referência na América Latina. Por meio de soluções inovadoras, conectamos milhares de restaurantes a milhões de consumidores diariamente com uma média de 100 milhões de pedidos mensais. Além do delivery de comida, também somos Mercado, Farmácia e Pet. Temos também o iFood Pago, nossa Fintech, que engloba o iFood Benefícios, o vale alimentação e refeição do iFood e o próprio iFood Pago, o banco do restaurante. Junte-se a nós e faça parte de uma equipe que está sempre à frente com tecnologia de ponta e inovação constante.\n\nSeu Cardápio Diário:\n\n- Organizar a operação diária e estratégica dos produtos, garantindo alinhamento com os objetivos de negócio;\n\n- Atuar de forma híbrida entre product manager e project manager, conduzindo o desenvolvimento e execução das iniciativas;\n\n- Detalhar funcionalidades e apresentar o produto para equipes internas e stakeholders, promovendo entendimento e engajamento;\n\n- Coletar e analisar feedbacks de restaurantes parceiros para ajustar precificação, tráfego e experiência do usuário;\n\n- Desenvolver e escalar rapidamente soluções utilizando plataformas como Creative Studio e agentes orquestradores;\n\n- Fazer interface com áreas de captação e marketing para otimizar campanhas de aquisição;\n\n- Atuar como product owner com visão holística, priorizando funcionalidades com base em KPIs de negócio;\n\n- Comunicar melhorias e direcionamentos do produto para diversas áreas, assegurando transparência e alinhamento;\n\n- Participar de reuniões estratégicas com lideranças para acompanhar progresso e definir próximos passos;\n\n- Priorizar o produto e comunicar melhorias aos stakeholders.\n\n- Identificar features necessárias e direcionar o produto com base em KPIs de negócio.\n\nIngredientes Que Buscamos:\n\n- Habilidade avançada em análise e modelagem de dados para suportar decisões estratégicas;\n\n- Domínio de ferramentas de task management, especialmente Monday,(jira, clickup, etc), para organização e acompanhamento de entregas;\n\n- Conhecimento intermediário em marketing digital e gestão de tráfego, com foco em resultados mensuráveis;\n\n- Familiaridade com inteligência artificial aplicada ao desenvolvimento de produtos;\n\n- Compreensão técnica de produtos de IA e limites operacionais;\n\n- Competência em Cloud Code ou Codex para suporte técnico ao produto;\n\n- Definição e acompanhamento de métricas de ativação retenção e receita;\n\n- Design e análise de experimentos A/B e metodologias de experimentação\n\n- Excel avançado para manipulação e interpretação de dados;\n\n- Experiência com o mercado de restaurantes, especialmente em marketing e tráfego, será um diferencial importante;\n\nPara Realçar o Sabor:\n\n- Capacidade de comunicação clara e eficaz, facilitando o diálogo entre times multidisciplinares e parceiros externos;\n\n- Autonomia para tomada de decisões estratégicas com foco em resultados e escalabilidade;\n\n- Forte habilidade em relacionamento interpessoal e gestão de conflitos, promovendo um ambiente colaborativo;\n\n- Experiência em ambientes digitais dinâmicos e orientados ao atendimento ao cliente;\n\n- Visão estratégica para pivotar produtos e explorar novos segmentos, como farmácia e shopping;\n\n- Plataformas de dados e machine learning (Databricks ML platforms Feature Store)\n\n- SaaS;\n\n- Marketing digital;\n\n- Pequenos negócios;\n\n- SQL.\n\nBuscamos uma pessoa apaixonada por inovação, que valorize a colaboração e esteja pronta para transformar desafios em oportunidades de crescimento. Se você se identifica com este perfil, adoraríamos conhecer você!",
-      "apply_url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8929427002",
-      "source": "greenhouse",
-      "posted_at": "2026-12-09T13:11:30-05:00",
-      "scraped_at": "2026-12-09T21:56:11.737Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -200,7 +310,7 @@
       "apply_url": "https://jobicy.com/jobs/148512-technical-support-specialist-remote-entry-level-no-degree-required-15-18",
       "source": "Jobicy",
       "posted_at": "2026-12-09T03:22:30.000Z",
-      "scraped_at": "2026-12-09T21:56:24.655Z",
+      "scraped_at": "2026-12-10T23:41:56.933Z",
       "status": "open"
     },
     {
@@ -222,7 +332,7 @@
       "apply_url": "https://jobicy.com/jobs/148515-chat-support-agent-remote-entry-level-no-degree-required-15-18-per-hour",
       "source": "Jobicy",
       "posted_at": "2026-12-09T03:22:18.000Z",
-      "scraped_at": "2026-12-09T21:56:24.655Z",
+      "scraped_at": "2026-12-10T23:41:56.933Z",
       "status": "open"
     },
     {
@@ -244,7 +354,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/oscilar-chief-of-staff?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T21:20:17.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -266,29 +376,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/magnals-research-and-scheduling-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T20:40:20.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:tether-operations-limited-executive-assistant-100-remote",
-      "hub": "business",
-      "title": "Executive Assistant (100% remote)",
-      "company": "Tether Operations Limited",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Executive Assistant",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "UK Only",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: London, Greater London, United Kingdom Join Tether and Shape the Future of Digital Finance At Tether, we’re not just building products, we’re pioneering a global fina…",
-      "description": "Headquarters: London, Greater London, United Kingdom\n\nJoin Tether and Shape the Future of Digital Finance\nAt Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction.\n\nInnovate with Tether\nTether Finance: Our innovative product suite features the world’s most trusted stablecoin, USDT, relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services.\nBut that’s just the beginning:\nTether Power: Driving sustainable growth, our energy solutions optimize excess power for Bitcoin mining using eco-friendly practices in state-of-the-art, geo-diverse facilities.\nTether Data: Fueling breakthroughs in AI and peer-to-peer technology, we reduce infrastructure costs and enhance global communications with cutting-edge solutions like KEET, our flagship app that redefines secure and private data sharing.\nTether Education: Democratizing access to top-tier digital learning, we empower individuals to thrive in the digital and gig economies, driving global growth and opportunity.\nTether Evolution: At the intersection of technology and human potential, we are pushing the boundaries of what is possible, crafting a future where innovation and human capabilities merge in powerful, unprecedented ways.\n\nWhy Join Us?\nOur team is a global talent powerhouse, working remotely from every corner of the world. If you’re passionate about making a mark in the fintech space, this is your opportunity to collaborate with some of the brightest minds, pushing boundaries and setting new standards. We’ve grown fast, stayed lean, and secured our place as a leader in the industry.\nIf you have excellent English communication skills and are ready to contribute to the most innovative platform on the planet, Tether is the place for you.\nAre you ready to be part of the future?\n\nAbout the job\nSituated within the CXO Office, this role blends high-level administrative mastery with operational strategy. You will do more than just manage schedules; you will actively research data for executive presentations, and occasionally analyze workflows to suggest improvements. You will also provide ad-hoc support to other tenured department heads, with your workload carefully balanced and monitored by the CXO office. The ideal candidate is a proactive problem-solver who thrives in a fast-paced, global environment, handles sensitive matters with absolute discretion, and keeps our leadership team operating at peak efficiency.\n\nResponsibilities\n- Managing complex calendars, expertly making appointments, resolving conflicts, and prioritizing the most sensitive and urgent matters;\n\n- Organizing and driving meeting governance, including scheduling, sending reminders, preparing pre-read materials, accurately recording minutes, and tracking action items to completion;\n\n- Researching and synthesizing data to prepare comprehensive documents, reports, and presentations for review by executives, committees, and boards of directors;\n\n- Occasionally supporting departmental operations by analyzing workflows, and proactively forwarding suggestions for process improvements to the Heads;\n\n- Coordinating complex, global travel arrangements, creating detailed itineraries, and processing expense reports in a timely manner;\n\n- Filing, organizing, and retrieving corporate records, documents, and reports, ensuring absolute discretion and data security;\n\n- Assisting with department-level HR functions, including supporting the recruitment and onboarding processes for new team members;\n\n- Traveling occasionally to provide critical on-site support when the Executive is attending industry conferences, external meetings, or internal corporate events;\n\n- Providing general administrative support and stepping in to assist other tenured department heads within the Expansion team on ad-hoc projects as directed and monitored by the CXO office.\n\nRequirements\nRequirements\n- 3+ years of experience as an Executive Assistant, Business Assistant, or in a similar support role, in a fast-paced, high-growth, or tech/fintech environment;\n\n- Exceptional time-management and organizational skills, with a proven ability to juggle competing priorities from multiple leaders seamlessly;\n\n- Experience with operational tracking, structuring data, and building executive-ready presentations;\n\n- High emotional intelligence and communication skills, serving as an effective and professional gatekeeper for internal and external stakeholders;\n\n- Absolute commitment to confidentiality, with experience handling sensitive corporate and personnel information;\n\n- Comfort working independently and asynchronously in a remote, cross-border environment across multiple time zones;\n\n- Excellent written and verbal communication skills in English;\n\n- Flexibility and willingness to travel internationally on occasion for event and offsite support.\n\nImportant information for candidates\nRecruitment scams have become increasingly common. To protect yourself, please keep the following in mind when applying for roles:\n- Apply only through our official channels. We do not use third-party platforms or agencies for recruitment unless clearly stated. All open roles are listed on our official careers page: https://tether.recruitee.com/\n\n- Verify the recruiter’s identity. All our recruiters have verified LinkedIn profiles. If you’re unsure, you can confirm their identity by checking their profile or contacting us through our website.\n\n- Be cautious of unusual communication methods. We do not conduct interviews over WhatsApp, Telegram, or SMS. All communication is done through official company emails and platforms.\n\n- Double-check email addresses. All communication from us will come from emails ending in @tether.to or @tether.io\n\n- We will never request payment or financial details. If someone asks for personal financial information or payment at any point during the hiring process, it is a scam. Please report it immediately.\n\nWhen in doubt, feel free to reach out through our official website.\n\nTo apply: https://weworkremotely.com/remote-jobs/tether-operations-limited-executive-assistant-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/tether-operations-limited-executive-assistant-100-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-12-08T18:00:29.000Z",
-      "scraped_at": "2026-12-09T21:56:23.525Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -310,7 +398,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T16:52:07.000Z",
-      "scraped_at": "2026-12-09T21:56:23.525Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -332,7 +420,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/valsoft-corporation-chief-of-staff-to-the-managing-director?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T10:40:09.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -354,7 +442,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T06:03:31.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -376,7 +464,7 @@
       "apply_url": "https://jobs.lever.co/octoenergy/e899a37c-d8d2-49be-9fbb-662c0327a91b",
       "source": "lever",
       "posted_at": "2026-12-07T14:50:23.106Z",
-      "scraped_at": "2026-12-09T21:56:08.319Z",
+      "scraped_at": "2026-12-10T23:41:43.547Z",
       "status": "open"
     },
     {
@@ -398,7 +486,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/machinio-client-experience-specialist-saas-north-america?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-06T07:03:47.000Z",
-      "scraped_at": "2026-12-09T21:56:23.525Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -420,7 +508,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-licensing-specialist-i?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-05T18:31:09.000Z",
-      "scraped_at": "2026-12-09T21:56:23.525Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -442,7 +530,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T18:31:27.000Z",
-      "scraped_at": "2026-12-09T21:56:23.525Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -464,7 +552,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-technical-chief-of-staff-to-the-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T06:00:48.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -486,7 +574,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/manara-technical-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T20:40:44.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -508,7 +596,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant-hawaii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T18:33:27.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -530,7 +618,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/magnals-billing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T17:40:18.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -552,7 +640,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6260859004",
       "source": "greenhouse",
       "posted_at": "2026-12-03T11:05:36-05:00",
-      "scraped_at": "2026-12-09T21:55:52.382Z",
+      "scraped_at": "2026-12-10T23:41:25.208Z",
       "status": "open"
     },
     {
@@ -574,7 +662,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/everbridge-contract-specialist-namer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T10:40:07.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -596,29 +684,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tailscale-global-benefits-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T06:03:27.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:twilio-phone-numbers-operations-specialist-2",
-      "hub": "business",
-      "title": "Phone Numbers Operations Specialist 2",
-      "company": "Twilio",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: Remote - India Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes.",
-      "description": "Headquarters: Remote - India\n\nWho we are\n\nAt Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences.\n\nOur dedication to remote-first work, and strong culture of connection and global inclusion means that no matter your location, you’re part of a vibrant team with diverse experiences making a global impact each day. As we continue to revolutionize how the world interacts, we’re acquiring new skills and experiences that make work feel truly rewarding. Your career at Twilio is in your hands.\n.\n\nHiring and how we work\n\nWe use Artificial Intelligence (AI) to help make our hiring process efficient. That said, every hiring decision is made by real Twilions!\n\nAlso, while we are a remote-first company, you may be asked to report in person on an ad-hoc basis for team gatherings, functional off-sites or customer meetings.\n.\n\nSee yourself at Twilio\n\nJoin the team as Twilio’s next Phone Operations Specialist L2\n\nAbout the job\n\nTwilio is seeking an Operations Specialist to join the team that runs Twilio’s phone number operations globally. This role will work directly with customers to help them port their phone numbers into Twilio, procure short codes and Sender IDs, and have access to phone numbers they require for their applications. The Product Operations Specialist II role is the second tier on the Level 2 team. The Product Operations team is a key part of Twilio’s Super Network, whose mission is to provide the infrastructure that catalogs, orchestrates, and delivers the world's connectivity.\n\nResponsibilities\n\nIn this role, you’ll:\n\n- Provide support to Twilio customers inquiries received by email to ensure customers have an excellent experience with Twilio.\n\n- Assess the nature of product or service issues and resolve basic-to-intermediate level problems.Effectively respond to intermediate-to-advanced questions from customers (external and internal) in core areas and basic questions across multiple areas.\n\n- Log customer interactions and tag/categorize issues accordingly, Learn new processes across a variety of subject areas and ensure our operations are running smoothly.\n\n- Respond to and action incoming carrier partner notifications.\n\n- Quickly and confidently manage complex issues in a timely manner for customers and internal teams with transparency with all the respect.\n\nQualifications\n\nTwilio values diverse experiences from all kinds of industries, and we encourage everyone who meets the required qualifications to apply. If your career is just starting or hasn't followed a traditional path, don't let that stop you from considering Twilio. We are always looking for people who will bring something new to the table!\n\n*Required:\n\n- Willingness to work flexibly in rotational schedules.\n\n- You have 4-6 years of experience working with global customers in the operations in the customers facing teams, preferably within an eCommerce or Telecommunications organization.\n\n- You have basic technical skills including basic SQL and an understanding of APIs and data analytics.\n\n- You’re empathetic and love working with customers and carriers to solve their problems and questions, backed with data.\n\n- You are detail-oriented with great organizational skills and comfortable with ambiguity.\n\n- You have above average written and verbal communication skills and are able to articulate concepts/ideas in a clear, concise manner.\n\n- You are willing to collaborate with communications partners and players in the industry to resolve issues, troubleshoot, and build trust.\n\n- You have good time management and organizational skills and are comfortable working under pressure.\n\nDesired:\n\n- Hands-on experience in SQL, Looker, Tableau or similar data extraction and data visualization tools.\n\n- Experience & understanding APIs and related technologies.\n\n- Background in telecommunications is desired.\n\nLocation\n\n This role will be based remotely in India (Karnataka, Tamil Nadu, Telangana, Maharashtra, Delhi)\n\nTravel\n\nWe prioritize connection and opportunities to build relationships with our customers and each other. For this role, you may be required to travel occasionally to participate in project or team in-person meetings.\n\nWhat We Offer\n\nWorking at Twilio offers many benefits, including competitive pay, generous time off, ample parental and wellness leave, healthcare, a retirement savings program, and much more. Offerings vary by location.\n.\n\nTwilio thinks big. Do you?\n\nWe like to solve problems, take initiative, pitch in when needed, and are always up for trying new things. That's why we seek out colleagues who embody our values — something we call Twilio Magic. Additionally, we empower employees to build positive change in their communities by supporting their volunteering and donation efforts.\n\nSo, if you're ready to unleash your full potential, do your best work, and be the best version of yourself, apply now! If this role isn't what you're looking for, please consider other open positions.\n.\n\nStay alert to recruitment fraud\n\nWe care about your safety. Scammers sometimes impersonate Twilio recruiters through fake job postings, emails, websites, or messages. Please ensure you are engaging with an official @twilio.com email address. We will never ask for payment, gift cards, cryptocurrency, or banking information during the recruiting process. We do not make job offers without a formal interview process or conduct interviews exclusively through text-based messaging apps.\n.\n\nTwilio is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, reproductive health decisions, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, genetic information, political views or activity, or other applicable legally protected characteristics. We also consider qualified applicants with criminal histories, consistent with applicable federal, state and local law. Qualified applicants with arrest or conviction records will be considered for employment in accordance with the Los Angeles County Fair Chance Ordinance for Employers and the California Fair Chance Act. Additionally, Twilio participates in the E-Verify program in certain locations, as required by law.\n\nTo apply: https://weworkremotely.com/remote-jobs/twilio-phone-numbers-operations-specialist-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/twilio-phone-numbers-operations-specialist-2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-12-03T06:02:09.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -640,7 +706,7 @@
       "apply_url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
       "source": "Remotive",
       "posted_at": "2026-12-02T20:02:27.000Z",
-      "scraped_at": "2026-12-09T21:56:23.946Z",
+      "scraped_at": "2026-12-10T23:41:56.374Z",
       "status": "open"
     },
     {
@@ -662,7 +728,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-internal-controls-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:33:21.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -684,7 +750,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/stripe-indirect-tax-systems-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:31:49.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -706,7 +772,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/custom-data-processing-sr-retail-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T11:40:16.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -728,7 +794,7 @@
       "apply_url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8725888002",
       "source": "greenhouse",
       "posted_at": "2026-12-02T10:40:57-05:00",
-      "scraped_at": "2026-12-09T21:56:11.737Z",
+      "scraped_at": "2026-12-10T23:41:45.906Z",
       "status": "open"
     },
     {
@@ -750,7 +816,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/california-mental-health-services-authority-dmc-ods-system-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T10:40:18.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -772,7 +838,7 @@
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8220720003",
       "source": "greenhouse",
       "posted_at": "2026-12-02T05:04:41-05:00",
-      "scraped_at": "2026-12-09T21:56:07.694Z",
+      "scraped_at": "2026-12-10T23:41:43.113Z",
       "status": "open"
     },
     {
@@ -794,7 +860,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T23:44:56.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -816,7 +882,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:47:17.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -838,7 +904,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:01:00.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -860,7 +926,7 @@
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8216847003",
       "source": "greenhouse",
       "posted_at": "2026-12-01T09:31:04-05:00",
-      "scraped_at": "2026-12-09T21:56:07.694Z",
+      "scraped_at": "2026-12-10T23:41:43.113Z",
       "status": "open"
     },
     {
@@ -882,7 +948,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-client-success-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T06:03:26.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -904,7 +970,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-collections-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T06:01:40.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -926,7 +992,7 @@
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/7667360003",
       "source": "greenhouse",
       "posted_at": "2026-12-01T02:57:33-05:00",
-      "scraped_at": "2026-12-09T21:56:07.695Z",
+      "scraped_at": "2026-12-10T23:41:43.113Z",
       "status": "open"
     },
     {
@@ -948,7 +1014,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-30T18:33:25.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -970,7 +1036,7 @@
       "apply_url": "https://jobs.lever.co/octoenergy/09941af3-d2fa-4584-9ec8-f839d1a4c8bd",
       "source": "lever",
       "posted_at": "2026-11-30T09:35:32.149Z",
-      "scraped_at": "2026-12-09T21:56:08.319Z",
+      "scraped_at": "2026-12-10T23:41:43.546Z",
       "status": "open"
     },
     {
@@ -992,7 +1058,7 @@
       "apply_url": "https://job-boards.greenhouse.io/monzo/jobs/8260843",
       "source": "greenhouse",
       "posted_at": "2026-11-30T06:26:21-05:00",
-      "scraped_at": "2026-12-09T21:55:57.335Z",
+      "scraped_at": "2026-12-10T23:41:28.828Z",
       "status": "open"
     },
     {
@@ -1014,7 +1080,7 @@
       "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8213860003",
       "source": "greenhouse",
       "posted_at": "2026-11-30T03:32:52-05:00",
-      "scraped_at": "2026-12-09T21:56:07.694Z",
+      "scraped_at": "2026-12-10T23:41:43.113Z",
       "status": "open"
     },
     {
@@ -1036,7 +1102,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T21:08:27.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -1058,7 +1124,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/m3usa-expert-network-project-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T16:00:50.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -1080,7 +1146,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/m3usa-incentives-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T15:20:50.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -1102,7 +1168,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elevenlabs-technical-customer-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T19:20:41.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -1124,7 +1190,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/qr-8-ltd-eu-economic-and-financial-policy-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T12:35:30.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.965Z",
       "status": "open"
     },
     {
@@ -1146,7 +1212,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-contract-management-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T06:02:42.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -1168,7 +1234,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/okx-assistant-vip-relationship-manager?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T09:00:11.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -1190,7 +1256,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-bilingual-spanish?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T06:01:37.000Z",
-      "scraped_at": "2026-12-09T21:56:23.526Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -1212,7 +1278,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/partners-behavioral-health-management-access-member-services-specialist-remote-nc?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T02:40:09.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -1234,7 +1300,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:33:00.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -1256,7 +1322,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-inpatient-coding-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:32:22.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -1278,7 +1344,7 @@
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6126669004",
       "source": "greenhouse",
       "posted_at": "2026-11-25T06:45:27-05:00",
-      "scraped_at": "2026-12-09T21:56:17.820Z",
+      "scraped_at": "2026-12-10T23:41:50.597Z",
       "status": "open"
     },
     {
@@ -1300,7 +1366,7 @@
       "apply_url": "https://job-boards.greenhouse.io/smartlyio/jobs/6264795004",
       "source": "greenhouse",
       "posted_at": "2026-11-25T06:45:27-05:00",
-      "scraped_at": "2026-12-09T21:56:17.820Z",
+      "scraped_at": "2026-12-10T23:41:50.598Z",
       "status": "open"
     },
     {
@@ -1322,7 +1388,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T18:31:23.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -1344,7 +1410,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-senior-ta-operations-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T17:01:17.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -1366,29 +1432,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/custom-data-processing-retail-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T17:00:36.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:cadence-health-outbound-patient-enrollment-specialist-new-college-graduate",
-      "hub": "business",
-      "title": "Outbound Patient Enrollment Specialist (New College Graduate)",
-      "company": "Cadence Health",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "employment_type": "full-time",
-      "comp_min": 23000,
-      "comp_max": 24000,
-      "summary": "Headquarters: Remote Cadence is the clinical AI company automating the treatment of chronic disease.",
-      "description": "Headquarters: Remote\n\nCadence is the clinical AI company automating the treatment of chronic disease. Its Clinical Intelligence takes on the routine, high-volume work of chronic care – monitoring patients, surfacing risks, and coordinating action – so clinicians can focus on the decisions that require them. Grounded in partnerships with more than 20 leading health systems, deep EMR integrations, dedicated medical group, and experience serving a population of more than 100,000 patients, the system learns from real-world care delivery, improving as it scales. Cadence has been recognized by TIME as one of the Top 100 HealthTech Companies and by LinkedIn as a Top Startup (#4, 2025).\n\nThe Role\n\nWe're hiring an Outbound Patient Enrollment Specialist to conduct outbound outreach to patients referred to Cadence by partner physicians. You will own the outbound patient enrollment conversation from first contact through completed enrollment. This is a high volume, phone based role that requires clear communication and high attention to detail.\n\nSchedule: Standard working hours are Monday through Friday 9:30 AM to 6:00 PM on Eastern, Central, Mountain, or Pacific Time.\n\nWhat You'll Do\n\n- Clearly communicate program details, benefits, expected outcomes, patient responsibilities, and the value to patients.\n\n- Facilitate virtual patient enrollments and schedule follow-up appointments with the Cadence Care team.\n\n- Build strong rapport and trust with patients, nurturing lasting relationships based on mutual respect and understanding.\n\n- Follow established scripts to meet quality assurance standards, while adapting your communication to connect authentically with patients.\n\n- Maintain a balance between delivering high-quality patient interactions and achieving productivity targets.\n\nThese responsibilities are intended to describe the general nature and level of work being performed by personnel assigned to this job classification. They are not to be construed as an exhaustive list of job duties performed by personnel in this classification. Other job related duties may be assigned by management.\n\nWhat You Need\n\n- Bilingual English/Spanish is preferred.\n\n- 0-2 years of sales or customer service experience.\n\n- Prior experience conducting high-volume outbound or inbound calls is preferred.\n\n- Strong communication and problem-solving skills, with the ability to address concerns and provide patients with the information needed to support informed decisions.\n\n- Ability to maintain strict patient confidentiality in accordance with HIPAA and Cadence standards.\n\n- Experience with AI tools (such as Claude and Google Gemini).\n\nCompensation\n\nThe anticipated compensation range for this role is $23-$24/hr, which is based on role scope, level, and location. In addition to base compensation, this role is eligible for incentive compensation as part of the overall total rewards package with an OTE of $67K-$70K. This position is remote and based in the United States. Actual compensation will be determined based on factors including experience, skills, internal equity, and applicable law.\nBenefits & Perks\n\n- Competitive pay & equity*\n\n- Fully remote\n\n- Comprehensive health coverage: Medical, dental & vision\n\n- Paid time off\n\n- 401k plan + matching\n\n- Paid parental leave\n\n- Home office stipend\n\n*benefit offerings may vary depending on job profile, job level and worker type\n\nCadence is committed to equal opportunity and fairness regardless of race, color, religion, sex, gender identity, sexual orientation, nation of origin, ancestry, age, physical or mental disability, country of citizenship, medical condition, marital or domestic partner status, family status, family care status, military or veteran status or any other basis protected by local, state or federal laws.\n\nA notice to Cadence applicants: Our Talent team only directs candidates to apply through our official careers page at https://www.cadence.care/our-team. Cadence will never refer you to external websites, ask for payment or personal information, or conduct interviews via messaging apps. We receive all applications through our website and anyone suggesting otherwise is not with Cadence.\n\nIf you require a reasonable accommodation during the hiring process, please contact people@cadencerpm.com\n\nCandidate Privacy Notice & SMS Terms\n\nWhen you apply for a position with Cadence, we may collect and process personal information related to your application and candidacy, including your name, contact information, resume/CV, work history, education, qualifications, interview notes, job preferences, compensation expectations, availability, and any other information you choose to provide during the application process.\n\nWe use this information to evaluate your qualifications, communicate with you about your application, schedule interviews, provide updates on your candidacy, maintain recruiting records, and consider you for current or future opportunities.\n\nWe may share candidate information with internal hiring teams and trusted service providers that support our recruiting process, including our Applicant Tracking System, Greenhouse, and our text messaging platform, Grayscale by Paylocity, as applicable. These service providers process information on our behalf and in accordance with our instructions.\n\nWe retain candidate information for as long as necessary to support our recruiting process, comply with legal obligations, resolve disputes, and maintain appropriate business records.\n\nSMS/Text Messaging Communications\n\nIf you provide your mobile phone number and consent to receive text messages, Cadence may contact you by SMS for recruiting-related purposes. These messages may include application status updates, interview scheduling and confirmations, reminders, follow-ups, and offer-related communications.\n\nWe do not use recruiting SMS messages for marketing purposes. We do not sell, rent, or share your mobile phone number, SMS opt-in data, or SMS consent with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties, except with service providers that help us deliver recruiting-related SMS communications.\n\nBy opting in to receive SMS messages from Cadence, you agree to receive recruiting-related text messages. Message frequency may vary. Message and data rates may applyYou may opt out of SMS messages at any time by replying STOP, STOPALL, OPTOUT, CANCEL, END, QUIT, UNSUBSCRIBE, or REVOKE. After you opt out, we may send one final message confirming that you have been unsubscribed. No further recruiting SMS messages will be sent unless you opt in again.\n\nTo opt back in, reply START, UNSTOP, or YES. For help, reply HELP or contact us at TAHealth@cadencerpm.com.\n\nCarriers are not liable for delayed or undelivered messages. For questions about this notice or how we handle candidate information, please contact us at TAHealth@cadencerpm.com.\n\nTo apply: https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-new-college-graduate?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-new-college-graduate?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-24T06:02:28.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -1410,7 +1454,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-chief-of-staff-director-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T06:01:48.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -1432,7 +1476,7 @@
       "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8383172",
       "source": "greenhouse",
       "posted_at": "2026-11-24T03:14:31-05:00",
-      "scraped_at": "2026-12-09T21:55:57.292Z",
+      "scraped_at": "2026-12-10T23:41:28.796Z",
       "status": "open"
     },
     {
@@ -1454,7 +1498,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:56.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -1476,7 +1520,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elation-health-technical-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:03.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -1498,7 +1542,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/umaez-llc-customer-support-resolution-outbound-retention-specialist-voice?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T17:00:23.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -1520,29 +1564,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/jobgether-email-crm-marketing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T15:46:33.000Z",
-      "scraped_at": "2026-12-09T21:56:23.529Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:cadence-health-outbound-patient-enrollment-specialist",
-      "hub": "business",
-      "title": "Outbound Patient Enrollment Specialist",
-      "company": "Cadence Health",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "employment_type": "full-time",
-      "comp_min": 23000,
-      "comp_max": 24000,
-      "summary": "Headquarters: Remote Cadence is the clinical AI company automating the treatment of chronic disease.",
-      "description": "Headquarters: Remote\n\nCadence is the clinical AI company automating the treatment of chronic disease. Its Clinical Intelligence takes on the routine, high-volume work of chronic care – monitoring patients, surfacing risks, and coordinating action – so clinicians can focus on the decisions that require them. Grounded in partnerships with more than 20 leading health systems, deep EMR integrations, dedicated medical group, and experience serving a population of more than 100,000 patients, the system learns from real-world care delivery, improving as it scales. Cadence has been recognized by TIME as one of the Top 100 HealthTech Companies and by LinkedIn as a Top Startup (#4, 2025).\n\nThe Role\n\nWe're hiring an Outbound Patient Enrollment Specialist to conduct outbound outreach to patients referred to Cadence by partner physicians. You will own the outbound patient enrollment conversation from first contact through completed enrollment. This is a high volume, phone based role that requires clear communication and high attention to detail.\n\nSchedule: Standard working hours are Monday through Friday 9:30 AM to 6:00 PM on Eastern, Central, Mountain, or Pacific Time.\n\nWhat You'll Do\n\n- Clearly communicate program details, benefits, expected outcomes, patient responsibilities, and the value to patients.\n\n- Facilitate virtual patient enrollments and schedule follow-up appointments with the Cadence Care team.\n\n- Build strong rapport and trust with patients, nurturing lasting relationships based on mutual respect and understanding.\n\n- Follow established scripts to meet quality assurance standards, while adapting your communication to connect authentically with patients.\n\n- Maintain a balance between delivering high-quality patient interactions and achieving productivity targets.\n\nThese responsibilities are intended to describe the general nature and level of work being performed by personnel assigned to this job classification. They are not to be construed as an exhaustive list of job duties performed by personnel in this classification. Other job related duties may be assigned by management.\n\nWhat You Need\n\n- Bilingual English/Spanish is preferred.\n\n- 0-2 years of sales or customer service experience.\n\n- Prior experience conducting high-volume outbound or inbound calls is preferred.\n\n- Strong communication and problem-solving skills, with the ability to address concerns and provide patients with the information needed to support informed decisions.\n\n- Ability to maintain strict patient confidentiality in accordance with HIPAA and Cadence standards.\n\n- Experience with AI tools (such as Claude and Google Gemini).\n\nCompensation\n\nThe anticipated compensation range for this role is $23-$24/hr, which is based on role scope, level, and location. In addition to base compensation, this role is eligible for incentive compensation as part of the overall total rewards package with an OTE of $67K-$70K. This position is remote and based in the United States. Actual compensation will be determined based on factors including experience, skills, internal equity, and applicable law.\nBenefits & Perks\n\n- Competitive pay & equity*\n\n- Fully remote\n\n- Comprehensive health coverage: Medical, dental & vision\n\n- Paid time off\n\n- 401k plan + matching\n\n- Paid parental leave\n\n- Home office stipend\n\n*benefit offerings may vary depending on job profile, job level and worker type\n\nCadence is committed to equal opportunity and fairness regardless of race, color, religion, sex, gender identity, sexual orientation, nation of origin, ancestry, age, physical or mental disability, country of citizenship, medical condition, marital or domestic partner status, family status, family care status, military or veteran status or any other basis protected by local, state or federal laws.\n\nA notice to Cadence applicants: Our Talent team only directs candidates to apply through our official careers page at https://www.cadence.care/our-team. Cadence will never refer you to external websites, ask for payment or personal information, or conduct interviews via messaging apps. We receive all applications through our website and anyone suggesting otherwise is not with Cadence.\n\nIf you require a reasonable accommodation during the hiring process, please contact people@cadencerpm.com\n\nCandidate Privacy Notice & SMS Terms\n\nWhen you apply for a position with Cadence, we may collect and process personal information related to your application and candidacy, including your name, contact information, resume/CV, work history, education, qualifications, interview notes, job preferences, compensation expectations, availability, and any other information you choose to provide during the application process.\n\nWe use this information to evaluate your qualifications, communicate with you about your application, schedule interviews, provide updates on your candidacy, maintain recruiting records, and consider you for current or future opportunities.\n\nWe may share candidate information with internal hiring teams and trusted service providers that support our recruiting process, including our Applicant Tracking System, Greenhouse, and our text messaging platform, Grayscale by Paylocity, as applicable. These service providers process information on our behalf and in accordance with our instructions.\n\nWe retain candidate information for as long as necessary to support our recruiting process, comply with legal obligations, resolve disputes, and maintain appropriate business records.\n\nSMS/Text Messaging Communications\n\nIf you provide your mobile phone number and consent to receive text messages, Cadence may contact you by SMS for recruiting-related purposes. These messages may include application status updates, interview scheduling and confirmations, reminders, follow-ups, and offer-related communications.\n\nWe do not use recruiting SMS messages for marketing purposes. We do not sell, rent, or share your mobile phone number, SMS opt-in data, or SMS consent with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties, except with service providers that help us deliver recruiting-related SMS communications.\n\nBy opting in to receive SMS messages from Cadence, you agree to receive recruiting-related text messages. Message frequency may vary. Message and data rates may applyYou may opt out of SMS messages at any time by replying STOP, STOPALL, OPTOUT, CANCEL, END, QUIT, UNSUBSCRIBE, or REVOKE. After you opt out, we may send one final message confirming that you have been unsubscribed. No further recruiting SMS messages will be sent unless you opt in again.\n\nTo opt back in, reply START, UNSTOP, or YES. For help, reply HELP or contact us at TAHealth@cadencerpm.com.\n\nCarriers are not liable for delayed or undelivered messages. For questions about this notice or how we handle candidate information, please contact us at TAHealth@cadencerpm.com.\n\nTo apply: https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-22T18:31:25.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.969Z",
       "status": "open"
     },
     {
@@ -1564,7 +1586,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/furry-fellas-pet-service-llc-part-time-remote-administrative-operations-bookkeeping-specialist-furry-fellas?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T17:01:01.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -1586,7 +1608,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T06:02:33.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     },
     {
@@ -1608,7 +1630,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:32:33.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -1630,7 +1652,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:31:39.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -1652,7 +1674,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/medamerica-claims-specialist-west-coast-preferred?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:44.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -1674,7 +1696,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vessel-advisors-accounts-payable-ap-specialist-staff-accountant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:40.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -1696,7 +1718,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vivant-talent-acquisition-specialist-remote-latam?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:05.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.966Z",
       "status": "open"
     },
     {
@@ -1718,7 +1740,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/vital-care-infusion-services-rcm-intake-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:01:00.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -1740,7 +1762,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/resolv-global-remote-customer-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T17:00:09.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     },
     {
@@ -1762,7 +1784,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/sezzle-customer-service-agent?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T18:32:06.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     },
     {
@@ -1784,7 +1806,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/resolv-global-bilingual-customer-support-specialist-english-french-canadian?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T17:00:30.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     },
     {
@@ -1806,7 +1828,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/global-dimensions-llc-part-time-hubzone-business-operations-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T17:00:26.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     },
     {
@@ -1828,7 +1850,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6261770004",
       "source": "greenhouse",
       "posted_at": "2026-11-20T14:31:36-05:00",
-      "scraped_at": "2026-12-09T21:55:52.383Z",
+      "scraped_at": "2026-12-10T23:41:25.208Z",
       "status": "open"
     },
     {
@@ -1850,7 +1872,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/mercury-customer-support-specialist-risk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:14.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     },
     {
@@ -1872,7 +1894,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-bilingual-spanish-speaking-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:10.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -1894,7 +1916,7 @@
       "apply_url": "https://jobs.lever.co/ro/2d8805ac-9fa3-4e57-9e1f-da0f54ca95e2",
       "source": "lever",
       "posted_at": "2026-11-19T21:43:07.718Z",
-      "scraped_at": "2026-12-09T21:56:21.933Z",
+      "scraped_at": "2026-12-10T23:41:54.149Z",
       "status": "open"
     },
     {
@@ -1916,7 +1938,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/finch-legal-intake-specialist-bilingual-english-spanish-saturday-wednesday-6-00a-4-00p-est?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T17:00:35.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     },
     {
@@ -1938,7 +1960,7 @@
       "apply_url": "https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8521816002",
       "source": "greenhouse",
       "posted_at": "2026-11-19T07:42:02-05:00",
-      "scraped_at": "2026-12-09T21:56:11.737Z",
+      "scraped_at": "2026-12-10T23:41:45.906Z",
       "status": "open"
     },
     {
@@ -1960,7 +1982,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T06:01:57.000Z",
-      "scraped_at": "2026-12-09T21:56:23.527Z",
+      "scraped_at": "2026-12-10T23:41:55.967Z",
       "status": "open"
     },
     {
@@ -1982,7 +2004,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-purchasing-coordinator-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-18T11:31:49.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -2004,7 +2026,7 @@
       "apply_url": "https://job-boards.greenhouse.io/cultureamp/jobs/8394839",
       "source": "greenhouse",
       "posted_at": "2026-11-16T23:53:41-05:00",
-      "scraped_at": "2026-12-09T21:55:55.493Z",
+      "scraped_at": "2026-12-10T23:41:27.405Z",
       "status": "open"
     },
     {
@@ -2026,7 +2048,7 @@
       "apply_url": "https://job-boards.greenhouse.io/mercury/jobs/6261778004",
       "source": "greenhouse",
       "posted_at": "2026-11-16T17:00:58-05:00",
-      "scraped_at": "2026-12-09T21:55:52.383Z",
+      "scraped_at": "2026-12-10T23:41:25.209Z",
       "status": "open"
     },
     {
@@ -2048,7 +2070,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/prospex-crm-business-development-specialist-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-16T16:21:25.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     },
     {
@@ -2070,7 +2092,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/collette-travel-service-inc-group-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-14T17:00:29.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     },
     {
@@ -2092,7 +2114,7 @@
       "apply_url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8186832",
       "source": "greenhouse",
       "posted_at": "2026-11-13T17:08:08-05:00",
-      "scraped_at": "2026-12-09T21:56:17.796Z",
+      "scraped_at": "2026-12-10T23:41:50.611Z",
       "status": "open"
     },
     {
@@ -2114,7 +2136,7 @@
       "apply_url": "https://jobs.lever.co/includedhealth/ebbbe036-c260-477b-88bb-104650f9bd66",
       "source": "lever",
       "posted_at": "2026-11-13T15:27:00.886Z",
-      "scraped_at": "2026-12-09T21:56:22.393Z",
+      "scraped_at": "2026-12-10T23:41:54.754Z",
       "status": "open"
     },
     {
@@ -2136,7 +2158,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/stayd-collective-cleaning-operations-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-12T17:02:20.000Z",
-      "scraped_at": "2026-12-09T21:56:23.528Z",
+      "scraped_at": "2026-12-10T23:41:55.968Z",
       "status": "open"
     },
     {
@@ -2158,7 +2180,7 @@
       "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
       "source": "Remotive",
       "posted_at": "2026-11-11T20:17:48.000Z",
-      "scraped_at": "2026-12-09T21:56:23.946Z",
+      "scraped_at": "2026-12-10T23:41:56.374Z",
       "status": "open"
     },
     {
@@ -2180,29 +2202,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/magic-inc-client-account-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-11T17:00:36.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:weekday-interview-coordination-no-show-specialist",
-      "hub": "business",
-      "title": "Interview Coordination & No-Show Specialist",
-      "company": "Weekday",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Asia Only",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: India URL: http://weekday.com This is an internal role not for our client role Experience: 0–2 years Shifts: 8 AM–5 PM / 12 AM–9 AM Location: Remote Compensation : 10…",
-      "description": "Headquarters: India\n\nURL: http://weekday.com\n\nThis is an internal role not for our client role\n\nExperience: 0–2 years\nShifts: 8 AM–5 PM / 12 AM–9 AM\nLocation: Remote\nCompensation : 10k - 20k (This includes fixed and variable component)\n\nAre you the person who never lets an interview slip through the cracks?\n\nWe’re looking for a highly reliable coordinator to ensure every scheduled interview happens smoothly. You’ll be the go-to person between clients and candidates - confirming interviews, preventing no-shows, and keeping everything on track.\n\nWhat You’ll Do\n\n-\nConfirm interviews with candidates and clients before they happen.\n\n-\nSend invites, reminders, and joining links.\n\n-\nCoordinate timings, reschedules, and last-minute changes.\n\n-\nFollow up quickly on delayed or missed interviews.\n\n-\nMaintain simple interview trackers and share daily updates.\n\nWho We Want\n\n-\nExcellent English communication - confident on calls, email, and chat.\n\n-\nA proactive follow-up mindset: you don’t wait to be reminded.\n\n-\nStrong attention to detail with timings, names, links, and client instructions.\n\n-\nBasic ATS, tools and calendar skills.\n\n-\nRecruitment, BPO, customer support, or client coordination experience is a plus.\n\nYou’ll Fit Right In If You\n\n-\nTake ownership and follow through without supervision.\n\n-\nStay calm and professional when plans change.\n\n-\nEnjoy organizing, tracking, and closing the loop.\n\n-\nUnderstand that one missed interview affects both a client and a candidate.\n\nWhy Join\n\n-\nDirectly improve client satisfaction and candidate experience.\n\n-\nBuild strong skills in recruitment operations and client coordination.\n\n-\nWork in a structured team where reliability is recognized.\n\n\\n\n\n\\n\n\nTo apply: https://weworkremotely.com/remote-jobs/weekday-interview-coordination-no-show-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/weekday-interview-coordination-no-show-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-11T17:00:32.000Z",
-      "scraped_at": "2026-12-09T21:56:23.530Z",
+      "scraped_at": "2026-12-10T23:41:55.970Z",
       "status": "open"
     }
   ]

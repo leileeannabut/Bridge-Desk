@@ -495,7 +495,7 @@ export const COMPANIES = [
   { id: "zomato", name: "Zomato", hub: "business", careersUrl: "https://www.zomato.com/careers", website: "https://www.zomato.com", segment: "Food Delivery Platform", country: "India", verified: false, method: null, atsSlug: null, active: true },
   { id: "meesho", name: "Meesho", hub: "business", careersUrl: "https://www.meesho.io/careers", website: "https://www.meesho.com", segment: "Social Commerce Marketplace", country: "India", verified: false, method: null, atsSlug: null, active: true },
   { id: "cred", name: "CRED", hub: "fintech", careersUrl: "https://careers.cred.club/", website: "https://cred.club", segment: "Credit Card Rewards & Fintech", country: "India", verified: false, method: null, atsSlug: null, active: true },
-  { id: "postman", name: "Postman", hub: "saas", careersUrl: "https://www.postman.com/careers/", website: "https://www.postman.com", segment: "API Development Platform", country: "India", verified: false, method: null, atsSlug: null, active: true },
+  { id: "postman", name: "Postman", hub: "saas", careersUrl: "https://www.postman.com/careers/", website: "https://www.postman.com", segment: "API Development Platform", country: "India", verified: false, method: "workday", atsSlug: "postman.wd108.myworkdayjobs.com", active: true },
   { id: "chargebee", name: "Chargebee", hub: "fintech", careersUrl: "https://www.chargebee.com/careers/", website: "https://www.chargebee.com", segment: "Subscription Billing Platform", country: "India", verified: false, method: "dom", atsSlug: null, active: true },
 
   // Singapore (additional)
