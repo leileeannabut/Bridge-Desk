@@ -303,6 +303,44 @@ function offshoreScope(location, description, remoteBoard = false) {
 }
 
 /* ==========================================================================
+   VIRTUAL ASSISTANT LEADS
+   ========================================================================== */
+
+// "Virtual Assistant", "Virtual Executive Assistant", "VA". The lookbehind
+// stops "Richmond, VA" (Virginia) counting.
+const VA_TITLE = /\b(virtual (?:[a-z-]+ ){0,2}assistant|(?<!,\s)va)\b/i;
+
+/** Some adapters (dom, workday) return no description, so the offshore filter
+ *  cannot pass them. For VA titles only, read the posting page itself. */
+async function fillDescription(job) {
+  if (job.description || !VA_TITLE.test(job.title)) return job;
+  try {
+    const res = await get(job.url);
+    if (!res.ok) return job;
+    return { ...job, description: toText(await res.text()).slice(0, 8000) };
+  } catch {
+    return job;
+  }
+}
+
+const sqlValue = (v) =>
+  v == null || v === '' ? 'null'
+    : typeof v === 'number' ? String(v)
+      : "'" + String(v).replace(/\0/g, '').replace(/'/g, "''") + "'";
+
+function leadsSql(jobs) {
+  const cols = ['job_id', 'title', 'company', 'location', 'offshore_scope', 'comp_min', 'comp_max',
+    'summary', 'description', 'apply_url', 'source', 'posted_at', 'last_seen_at'];
+  const update = cols.slice(1).map((c) => `${c}=excluded.${c}`).join(', ');
+  return jobs.map((j) => {
+    const values = [j.id, j.title, j.company, j.location, j.offshore_scope, j.comp_min, j.comp_max,
+      j.summary, String(j.description || '').slice(0, 4000), j.apply_url, j.source, j.posted_at, j.scraped_at];
+    return `insert into job_leads (${cols.join(', ')}) values (${values.map(sqlValue).join(', ')}) ` +
+      `on conflict(job_id) do update set ${update};`;
+  }).join('\n') + '\n';
+}
+
+/* ==========================================================================
    ADAPTERS
    Each returns an array of raw jobs, or throws. Throwing is how a source
    reports failure — the caller decides what to do about it.
@@ -751,7 +789,9 @@ async function scrapeOne(company) {
     // Only assistant-type roles belong on this board — a company's full feed
     // is mostly engineering, sales, etc.
     const assistantRoles = usable.filter((j) => isAssistantRole(j.title));
-    const offshore = assistantRoles
+    const detailed = [];
+    for (const j of assistantRoles) detailed.push(await fillDescription(j));
+    const offshore = detailed
       .map((j) => ({ ...j, offshoreScope: offshoreScope(j.location, j.description) }))
       .filter((j) => j.offshoreScope);
     const dropped = usable.length - offshore.length;
@@ -1131,6 +1171,11 @@ const deduped = [...byId.values()];
 // run re-derives the full set from each company's live feed rather than from
 // today's file, so a role that ages out of the 100 today can reappear once
 // older roles close.
+// VA leads are taken before the board's cap, so none are lost to it.
+const leads = deduped.filter((j) => VA_TITLE.test(j.title));
+await writeFile('leads.sql', leadsSql(leads));
+console.log(`\nwrote leads.sql — ${leads.length} virtual assistant leads`);
+
 const MAX_PUBLISHED = 100;
 const published = deduped.slice(0, MAX_PUBLISHED);
 if (deduped.length > MAX_PUBLISHED) {
