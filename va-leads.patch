@@ -1,0 +1,147 @@
+diff --git a/.github/workflows/scrape.yml b/.github/workflows/scrape.yml
+index ba1ffbe..24f0c08 100644
+--- a/.github/workflows/scrape.yml
++++ b/.github/workflows/scrape.yml
+@@ -39,6 +39,10 @@ jobs:
+     runs-on: ubuntu-latest
+     timeout-minutes: 30
+ 
++    env:
++      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
++      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
++
+     # The only permission this needs: writing the feed back to the repo.
+     permissions:
+       contents: write
+@@ -77,6 +81,14 @@ jobs:
+         if: inputs.hub == 'business' || inputs.hub == 'legal'
+         run: node run.js --hub=${{ inputs.hub }} --out=site/jobs.json
+ 
++      # Loads VA leads into D1. Skipped until both repository secrets exist.
++      - name: Load VA leads into D1
++        if: env.CLOUDFLARE_API_TOKEN != ''
++        run: |
++          if grep -q '^insert' leads.sql; then
++            npx --yes wrangler@4.118.0 d1 execute bridgedesk-db --remote --file=leads.sql --yes
++          fi
++
+       # Guard against publishing a broken or empty feed. A scrape that fails
+       # halfway should leave yesterday's feed in place, not replace it with
+       # nothing — the site would show "no roles" and look shut down.
+diff --git a/.gitignore b/.gitignore
+index 2d663c7..892fe7b 100644
+--- a/.gitignore
++++ b/.gitignore
+@@ -2,3 +2,5 @@ node_modules/
+ .wrangler/
+ .DS_Store
+ *.log
++
++leads.sql
+diff --git a/run.js b/run.js
+index 85013e9..f7470d2 100644
+--- a/run.js
++++ b/run.js
+@@ -302,6 +302,44 @@ function offshoreScope(location, description, remoteBoard = false) {
+   return null;
+ }
+ 
++/* ==========================================================================
++   VIRTUAL ASSISTANT LEADS
++   ========================================================================== */
++
++// "Virtual Assistant", "Virtual Executive Assistant", "VA". The lookbehind
++// stops "Richmond, VA" (Virginia) counting.
++const VA_TITLE = /\b(virtual (?:[a-z-]+ ){0,2}assistant|(?<!,\s)va)\b/i;
++
++/** Some adapters (dom, workday) return no description, so the offshore filter
++ *  cannot pass them. For VA titles only, read the posting page itself. */
++async function fillDescription(job) {
++  if (job.description || !VA_TITLE.test(job.title)) return job;
++  try {
++    const res = await get(job.url);
++    if (!res.ok) return job;
++    return { ...job, description: toText(await res.text()).slice(0, 8000) };
++  } catch {
++    return job;
++  }
++}
++
++const sqlValue = (v) =>
++  v == null || v === '' ? 'null'
++    : typeof v === 'number' ? String(v)
++      : "'" + String(v).replace(/\0/g, '').replace(/'/g, "''") + "'";
++
++function leadsSql(jobs) {
++  const cols = ['job_id', 'title', 'company', 'location', 'offshore_scope', 'comp_min', 'comp_max',
++    'summary', 'description', 'apply_url', 'source', 'posted_at', 'last_seen_at'];
++  const update = cols.slice(1).map((c) => `${c}=excluded.${c}`).join(', ');
++  return jobs.map((j) => {
++    const values = [j.id, j.title, j.company, j.location, j.offshore_scope, j.comp_min, j.comp_max,
++      j.summary, String(j.description || '').slice(0, 4000), j.apply_url, j.source, j.posted_at, j.scraped_at];
++    return `insert into job_leads (${cols.join(', ')}) values (${values.map(sqlValue).join(', ')}) ` +
++      `on conflict(job_id) do update set ${update};`;
++  }).join('\n') + '\n';
++}
++
+ /* ==========================================================================
+    ADAPTERS
+    Each returns an array of raw jobs, or throws. Throwing is how a source
+@@ -751,7 +789,9 @@ async function scrapeOne(company) {
+     // Only assistant-type roles belong on this board — a company's full feed
+     // is mostly engineering, sales, etc.
+     const assistantRoles = usable.filter((j) => isAssistantRole(j.title));
+-    const offshore = assistantRoles
++    const detailed = [];
++    for (const j of assistantRoles) detailed.push(await fillDescription(j));
++    const offshore = detailed
+       .map((j) => ({ ...j, offshoreScope: offshoreScope(j.location, j.description) }))
+       .filter((j) => j.offshoreScope);
+     const dropped = usable.length - offshore.length;
+@@ -1131,6 +1171,11 @@ const deduped = [...byId.values()];
+ // run re-derives the full set from each company's live feed rather than from
+ // today's file, so a role that ages out of the 100 today can reappear once
+ // older roles close.
++// VA leads are taken before the board's cap, so none are lost to it.
++const leads = deduped.filter((j) => VA_TITLE.test(j.title));
++await writeFile('leads.sql', leadsSql(leads));
++console.log(`\nwrote leads.sql — ${leads.length} virtual assistant leads`);
++
+ const MAX_PUBLISHED = 100;
+ const published = deduped.slice(0, MAX_PUBLISHED);
+ if (deduped.length > MAX_PUBLISHED) {
+diff --git a/schema.sql b/schema.sql
+index 83e0d77..ddc3dd0 100644
+--- a/schema.sql
++++ b/schema.sql
+@@ -103,3 +103,30 @@ create table if not exists job_clicks (
+   created_at  text default (datetime('now'))
+ );
+ create index if not exists idx_clicks_job on job_clicks(job_id);
++
++-- Job leads scraped by run.js: Virtual Assistant roles only.
++-- Loaded from leads.sql. Re-loading updates a lead but never overwrites
++-- lead_status, notes or first_seen_at.
++create table if not exists job_leads (
++  job_id          text primary key,     -- stable id from run.js, so no duplicates
++  title           text not null,
++  company         text not null,
++  category        text not null default 'Virtual Assistant'
++                    check (category = 'Virtual Assistant'),
++  location        text,
++  offshore_scope  text,                 -- worldwide / philippines / apac / stated_in_description
++  comp_min        integer,              -- annual, null when not stated
++  comp_max        integer,
++  summary         text,
++  description     text,
++  apply_url       text not null,
++  source          text,
++  posted_at       text,
++  lead_status     text not null default 'new'
++                    check (lead_status in ('new','contacted','applied','placed','dismissed')),
++  notes           text,
++  first_seen_at   text not null default (datetime('now')),
++  last_seen_at    text not null
++);
++create index if not exists idx_job_leads_status on job_leads(lead_status);
++create index if not exists idx_job_leads_posted on job_leads(posted_at);
