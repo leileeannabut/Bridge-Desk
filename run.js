@@ -303,17 +303,25 @@ function offshoreScope(location, description, remoteBoard = false) {
 }
 
 /* ==========================================================================
-   VIRTUAL ASSISTANT LEADS
+   ASSISTANT LEADS
    ========================================================================== */
 
-// "Virtual Assistant", "Virtual Executive Assistant", "VA". The lookbehind
-// stops "Richmond, VA" (Virginia) counting.
-const VA_TITLE = /\b(virtual (?:[a-z-]+ ){0,2}assistant|(?<!,\s)va)\b/i;
+// The four kinds of lead saved to job_leads. Order matters: the specific kinds
+// are checked before the general one. Every role reaching this point is already
+// remote, so a title does not need the word "virtual" for EA, PA or legal.
+const LEAD_TYPES = [
+  ['Legal Assistant', /\b(legal (virtual )?assistant|paralegal|legal secretary)\b/i],
+  ['Virtual Executive Assistant', /\bexecutive (virtual )?assistant\b/i],
+  ['Virtual Personal Assistant', /\bpersonal (virtual )?assistant\b/i],
+  // The lookbehind stops "Richmond, VA" (Virginia) counting.
+  ['Virtual Assistant', /\b(virtual (?:[a-z-]+ ){0,2}assistant|(?<!,\s)va)\b/i],
+];
+const leadCategory = (title) => LEAD_TYPES.find(([, re]) => re.test(title))?.[0] || null;
 
 /** Some adapters (dom, workday) return no description, so the offshore filter
- *  cannot pass them. For VA titles only, read the posting page itself. */
+ *  cannot pass them. For lead titles only, read the posting page itself. */
 async function fillDescription(job) {
-  if (job.description || !VA_TITLE.test(job.title)) return job;
+  if (job.description || !leadCategory(job.title)) return job;
   try {
     const res = await get(job.url);
     if (!res.ok) return job;
@@ -329,11 +337,11 @@ const sqlValue = (v) =>
       : "'" + String(v).replace(/\0/g, '').replace(/'/g, "''") + "'";
 
 function leadsSql(jobs) {
-  const cols = ['job_id', 'title', 'company', 'location', 'offshore_scope', 'comp_min', 'comp_max',
+  const cols = ['job_id', 'title', 'company', 'category', 'location', 'offshore_scope', 'comp_min', 'comp_max',
     'summary', 'description', 'apply_url', 'source', 'posted_at', 'last_seen_at'];
   const update = cols.slice(1).map((c) => `${c}=excluded.${c}`).join(', ');
   return jobs.map((j) => {
-    const values = [j.id, j.title, j.company, j.location, j.offshore_scope, j.comp_min, j.comp_max,
+    const values = [j.id, j.title, j.company, leadCategory(j.title), j.location, j.offshore_scope, j.comp_min, j.comp_max,
       j.summary, String(j.description || '').slice(0, 4000), j.apply_url, j.source, j.posted_at, j.scraped_at];
     return `insert into job_leads (${cols.join(', ')}) values (${values.map(sqlValue).join(', ')}) ` +
       `on conflict(job_id) do update set ${update};`;
@@ -1171,10 +1179,10 @@ const deduped = [...byId.values()];
 // run re-derives the full set from each company's live feed rather than from
 // today's file, so a role that ages out of the 100 today can reappear once
 // older roles close.
-// VA leads are taken before the board's cap, so none are lost to it.
-const leads = deduped.filter((j) => VA_TITLE.test(j.title));
+// Leads are taken before the board's cap, so none are lost to it.
+const leads = deduped.filter((j) => leadCategory(j.title));
 await writeFile('leads.sql', leadsSql(leads));
-console.log(`\nwrote leads.sql — ${leads.length} virtual assistant leads`);
+console.log(`\nwrote leads.sql — ${leads.length} assistant leads`);
 
 const MAX_PUBLISHED = 100;
 const published = deduped.slice(0, MAX_PUBLISHED);
