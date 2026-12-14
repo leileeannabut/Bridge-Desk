@@ -39,6 +39,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
     # The only permission this needs: writing the feed back to the repo.
     permissions:
       contents: write
@@ -76,6 +80,14 @@ jobs:
       - name: Scrape one hub
         if: inputs.hub == 'business' || inputs.hub == 'legal'
         run: node run.js --hub=${{ inputs.hub }} --out=site/jobs.json
+
+      # Loads VA leads into D1. Skipped until both repository secrets exist.
+      - name: Load VA leads into D1
+        if: env.CLOUDFLARE_API_TOKEN != ''
+        run: |
+          if grep -q '^insert' leads.sql; then
+            npx --yes wrangler@4.118.0 d1 execute bridgedesk-db --remote --file=leads.sql --yes
+          fi
 
       # Guard against publishing a broken or empty feed. A scrape that fails
       # halfway should leave yesterday's feed in place, not replace it with
