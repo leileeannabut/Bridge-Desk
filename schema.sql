@@ -103,3 +103,30 @@ create table if not exists job_clicks (
   created_at  text default (datetime('now'))
 );
 create index if not exists idx_clicks_job on job_clicks(job_id);
+
+-- Job leads scraped by run.js: Virtual Assistant roles only.
+-- Loaded from leads.sql. Re-loading updates a lead but never overwrites
+-- lead_status, notes or first_seen_at.
+create table if not exists job_leads (
+  job_id          text primary key,     -- stable id from run.js, so no duplicates
+  title           text not null,
+  company         text not null,
+  category        text not null default 'Virtual Assistant'
+                    check (category = 'Virtual Assistant'),
+  location        text,
+  offshore_scope  text,                 -- worldwide / philippines / apac / stated_in_description
+  comp_min        integer,              -- annual, null when not stated
+  comp_max        integer,
+  summary         text,
+  description     text,
+  apply_url       text not null,
+  source          text,
+  posted_at       text,
+  lead_status     text not null default 'new'
+                    check (lead_status in ('new','contacted','applied','placed','dismissed')),
+  notes           text,
+  first_seen_at   text not null default (datetime('now')),
+  last_seen_at    text not null
+);
+create index if not exists idx_job_leads_status on job_leads(lead_status);
+create index if not exists idx_job_leads_posted on job_leads(posted_at);
