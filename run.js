@@ -234,14 +234,12 @@ function isAssistantRole(title = '') {
 }
 
 /* ==========================================================================
-   GLOBAL-FRIENDLY FILTER
+   REMOTE + OFFSHORE FILTER
    --------------------------------------------------------------------------
-   Every company in config.js is a real startup — that is guaranteed by the
-   scrape list, not by this filter. What this filter checks is the posting
-   itself: could this role actually be done remotely by someone outside the
-   company's home country, or does it require physical presence in an office
-   / residency in one specific country? A candidate should never be shown a
-   role they cannot actually take.
+   Only work-from-home roles that are open to offshore hires reach the board.
+   This is strict: a posting has to SHOW it is open (worldwide, APAC/Asia, the
+   Philippines, or explicit wording in the description). Anything ambiguous or
+   locked to another country/region is dropped.
    ========================================================================== */
 
 // Phrases that mean "this seat is in a building," not "remote."
@@ -262,37 +260,46 @@ const HYBRID = /\b(hybrid|partially remote|flex(?:ible)?[- ]hybrid|\d+\s*days?\s
 // confident about (see the function doc below).
 const RESIDENCY_LOCKED = /\b(u\.?s\.? citizens? only|must be (a )?u\.?s\.? citizen|must reside in the (united states|u\.?s\.?)|u\.?s\.?[- ]based candidates only|no (visa sponsorship|international candidates)|not open to candidates outside the (u\.?s\.?|united states)|EU residents? only|UK residents? only|singapore(an)? citizens? only|malaysian citizens? only|australian citizens? only|must (be|reside) in singapore|must (be|reside) in malaysia|must (be|reside) in australia|must (have|possess) (u\.?s\.?|united states) work authorization|requires? (u\.?s\.?|united states) work authorization|authoriz(?:ed|ation) to work in the (u\.?s\.?|united states) (?:is required|without (?:sponsorship|visa))|must have a green card|w-?2 only|no c2c|no corp-to-corp|physically located (?:in|within) [a-z]+ time ?zone|must be physically (?:located|present|based) in)\b/i;
 
-// Phrases in the location or description that signal the opposite — genuinely
-// open to hiring anywhere, which is exactly what this board is looking for.
-const OPEN_ANYWHERE = /\b(remote|anywhere|worldwide|global|international|work from home|distributed team|remote[- ]first)\b/i;
+// Location values that are open to offshore hires.
+const WORLDWIDE_LOC = /\b(anywhere|worldwide|global)\b/i;
+const PH_LOC = /\b(philippines|manila)\b/i;
+const ASIA_LOC = /\b(asia|apac)\b/i;
+
+// A location that names no place at all, so the description has to prove it.
+const UNSPECIFIED_LOC = /^\s*((fully|100%)\s+)?(remote|remoto|work from home|wfh|distributed|see posting)\s*$/i;
+
+// Explicit offshore wording. "Work from anywhere in the US" must not count.
+const OFFSHORE_TEXT = /\b(work(ing)? from anywhere|anywhere in the world|(hiring|candidates|applicants) (from )?(anywhere|worldwide|globally|around the world)|remote[- ,(]+(worldwide|anywhere|global)|offshore (candidates|applicants|hiring|talent)|(based in|talent (in|from)) (the )?philippines|filipino (candidates|applicants|talent))\b(?!\s+(in|within)\s+(?!the world))/i;
+
+const REMOTE_TEXT = /\b(fully remote|remote (role|position|job)|work[- ]from[- ]home)\b/i;
 
 /**
- * Could an internationally-based hire actually take this role?
+ * Why is this role open to an offshore work-from-home hire?
+ * Returns 'worldwide' | 'philippines' | 'apac' | 'stated_in_description',
+ * or null when it should not be on the board.
  *
- * Deliberately asymmetric, the same way the original US-only filter was: a
- * posting that clearly locks itself to a physical office or a residency
- * requirement is dropped; anything ambiguous is kept. A missing job is harder
- * to notice than an extra one, so this only removes what it is confident
- * about. Hybrid is the one exception to "ambiguous is kept" — it's a
- * specific, deliberate term employers use, not an ambiguous phrase, so it's
- * treated as a hard exclusion rather than something an "OPEN_ANYWHERE" match
- * elsewhere in the posting can override.
+ * remoteBoard: the source only lists remote jobs (the aggregators), so a
+ * region such as "Asia Only" does not need separate proof that it is remote.
  */
-function isGloballyOpen(location, description) {
-  const loc = String(location || '').toLowerCase();
-  const text = (loc + ' ' + String(description || '').toLowerCase()).trim();
-  if (!text) return true;                    // unknown: keep
+function offshoreScope(location, description, remoteBoard = false) {
+  const loc = String(location || '').trim();
+  const desc = String(description || '');
+  const text = loc + ' ' + desc;
 
-  if (HYBRID.test(text)) return false;
-  if (RESIDENCY_LOCKED.test(text)) return false;
-  if (ONSITE_ONLY.test(text) && !OPEN_ANYWHERE.test(text)) return false;
+  if (HYBRID.test(text) || RESIDENCY_LOCKED.test(text)) return null;
+  if (WORLDWIDE_LOC.test(loc)) return 'worldwide';
 
-  // A bare US city/state with no remote language at all reads as an
-  // in-office role — keep it only if the description says otherwise.
-  const looksLikeBareUSCity = /,\s*[A-Z]{2}\b/.test(String(location || '')) && !OPEN_ANYWHERE.test(text);
-  if (looksLikeBareUSCity && ONSITE_ONLY.test(text)) return false;
+  const region = PH_LOC.test(loc) ? 'philippines' : ASIA_LOC.test(loc) ? 'apac' : null;
+  if (region) {
+    const remote = remoteBoard || /\b(remote|work from home|wfh)\b/i.test(loc) ||
+      (REMOTE_TEXT.test(desc) && !ONSITE_ONLY.test(text));
+    return remote ? region : null;
+  }
 
-  return true;
+  if (UNSPECIFIED_LOC.test(loc) && OFFSHORE_TEXT.test(desc)) return 'stated_in_description';
+
+  // Any other named city, country or region is treated as locked to it.
+  return null;
 }
 
 /* ==========================================================================
@@ -713,6 +720,9 @@ function normalise(raw, company) {
     segment: segmentOf(company),
     level: levelOf(raw.title),
     location: String(raw.location || 'Remote').trim(),
+    work_arrangement: 'remote',
+    offshore_eligible: true,
+    offshore_scope: raw.offshoreScope,
     employment_type: /intern/i.test(raw.title) ? 'contract' : 'full-time',
     comp_min: raw.min,
     comp_max: raw.max,
@@ -741,9 +751,11 @@ async function scrapeOne(company) {
     // Only assistant-type roles belong on this board — a company's full feed
     // is mostly engineering, sales, etc.
     const assistantRoles = usable.filter((j) => isAssistantRole(j.title));
-    const globallyOpen = assistantRoles.filter((j) => isGloballyOpen(j.location, j.description));
-    const dropped = usable.length - globallyOpen.length;
-    return { company, ok: true, jobs: globallyOpen.map((j) => normalise(j, company)), dropped };
+    const offshore = assistantRoles
+      .map((j) => ({ ...j, offshoreScope: offshoreScope(j.location, j.description) }))
+      .filter((j) => j.offshoreScope);
+    const dropped = usable.length - offshore.length;
+    return { company, ok: true, jobs: offshore.map((j) => normalise(j, company)), dropped };
   } catch (err) {
     return { company, ok: false, reason: err.message, jobs: [] };
   }
@@ -916,6 +928,9 @@ function normaliseAggregatorJob(raw, sourceKey, sourceLabel) {
     segment: sourceLabel,
     level: levelOf(raw.title),
     location: String(raw.location || 'Remote').trim(),
+    work_arrangement: 'remote',
+    offshore_eligible: true,
+    offshore_scope: raw.offshoreScope,
     employment_type: /intern/i.test(raw.title) ? 'contract' : 'full-time',
     comp_min: raw.min ?? null,
     comp_max: raw.max ?? null,
@@ -935,11 +950,13 @@ async function scrapeAggregator(key) {
     const raw = await agg.fetch();
     const usable = raw.filter((j) => j && j.title && j.company && j.sourceId);
     const assistantRoles = usable.filter((j) => isAssistantRole(j.title));
-    const globallyOpen = assistantRoles.filter((j) => isGloballyOpen(j.location, j.description));
-    const dropped = usable.length - globallyOpen.length;
+    const offshore = assistantRoles
+      .map((j) => ({ ...j, offshoreScope: offshoreScope(j.location, j.description, true) }))
+      .filter((j) => j.offshoreScope);
+    const dropped = usable.length - offshore.length;
     return {
       key, label: agg.label, ok: true, dropped,
-      jobs: globallyOpen.map((j) => normaliseAggregatorJob(j, key, agg.label)),
+      jobs: offshore.map((j) => normaliseAggregatorJob(j, key, agg.label)),
     };
   } catch (err) {
     return { key, label: agg.label, ok: false, reason: err.message, jobs: [] };
@@ -964,7 +981,7 @@ for (let i = 0; i < ready.length; i += CONCURRENCY) {
     const label = r.company.name.padEnd(30).slice(0, 30);
     console.log(r.ok
       ? `  ok    ${label} ${r.jobs.length} role${r.jobs.length === 1 ? '' : 's'}` +
-        (r.dropped ? `  (${r.dropped} not assistant-type/not globally open)` : '')
+        (r.dropped ? `  (${r.dropped} not assistant-type/not remote offshore)` : '')
       : `  FAIL  ${label} ${r.reason}`);
   }
   results.push(...batch);
@@ -990,7 +1007,7 @@ if (!args.only) {
     const label = r.label.padEnd(30).slice(0, 30);
     console.log(r.ok
       ? `  ok    ${label} ${r.jobs.length} role${r.jobs.length === 1 ? '' : 's'}` +
-        (r.dropped ? `  (${r.dropped} not assistant-type/not globally open)` : '')
+        (r.dropped ? `  (${r.dropped} not assistant-type/not remote offshore)` : '')
       : `  FAIL  ${label} ${r.reason}`);
     await sleep(DELAY_MS);
   }
@@ -1030,7 +1047,17 @@ const scrapedIds = new Set([
   ...aggregatorOk.map((r) => `agg:${r.key}`),
 ]);
 const previous = await loadPrevious(OUT);
-const carried = previous.filter((j) => !scrapedIds.has(j.company_id));
+// Carried rows go through the same filter, so roles saved under older, looser
+// rules do not linger on the board.
+const carried = previous
+  .filter((j) => !scrapedIds.has(j.company_id))
+  .map((j) => ({
+    ...j,
+    work_arrangement: 'remote',
+    offshore_eligible: true,
+    offshore_scope: offshoreScope(j.location, j.description, String(j.company_id).startsWith('agg:')),
+  }))
+  .filter((j) => j.offshore_scope);
 
 const outOfScope = carried.filter((j) => !failedIds0.has(j.company_id)).length;
 const fromFailed = carried.length - outOfScope;
@@ -1040,7 +1067,7 @@ const all = [...fresh, ...carried];
 console.log('\n' + '-'.repeat(60));
 const droppedTotal = okResults.reduce((n, r) => n + (r.dropped || 0), 0);
 console.log(`scraped   ${fresh.length} roles from ${okResults.length} sources`);
-if (droppedTotal) console.log(`filtered  ${droppedTotal} roles (not assistant-type or not globally open)`);
+if (droppedTotal) console.log(`filtered  ${droppedTotal} roles (not assistant-type or not remote offshore)`);
 if (fromFailed) console.log(`carried   ${fromFailed} roles from ${failed.length} failed source(s)`);
 if (outOfScope) console.log(`kept      ${outOfScope} roles from companies not in this run`);
 if (pending.length) console.log(`skipped   ${pending.length} companies with no method — run scripts/detect-ats.js`);
