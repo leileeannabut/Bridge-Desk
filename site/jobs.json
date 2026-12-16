@@ -1,10 +1,35 @@
 {
-  "generated_at": "2026-12-15T03:02:11.203Z",
-  "count": 43,
-  "total_open": 43,
+  "generated_at": "2026-12-16T02:44:58.213Z",
+  "count": 42,
+  "total_open": 42,
   "sources_ok": 54,
   "sources_failed": 29,
   "jobs": [
+    {
+      "id": "agg:weworkremotely:oasis-marketing-solutions-healthcare-sales-specialist",
+      "hub": "business",
+      "title": "Healthcare Sales Specialist",
+      "company": "Oasis Marketing Solutions",
+      "company_id": "agg:weworkremotely",
+      "priority": false,
+      "category": "Other",
+      "segment": "We Work Remotely",
+      "level": "Mid",
+      "location": "Anywhere in the World, Texas, 🇺🇸 United States of America",
+      "work_arrangement": "remote",
+      "offshore_eligible": true,
+      "offshore_scope": "worldwide",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Headquarters: Pearland, TX URL: https://oasismarketingsolutions.com/ Oasis Marketing Solutions is a nationwide call center with 17 years of strong client relationships.",
+      "description": "Headquarters: Pearland, TX\n\nURL: https://oasismarketingsolutions.com/\n\nOasis Marketing Solutions is a nationwide call center with 17 years of strong client relationships. Our sales team is growing, and we're looking for friendly, motivated people to join us!\n\nYou will call seniors, explain a service that helps them manage their medications and connect interested individuals with our healthcare partner.\n\nWe're looking for people who enjoy talking to others, helping people and making sales.\n\nJob Responsibilities\n• Make outbound calls and build trust with seniors.\n• Explain the program and its benefits.\n• Answer questions, overcome objections and close sales.\n• Meet daily sales and quality goals.\n\nWhat We're Looking For\n• Previous phone sales or telemarketing experience.\n• Friendly, patient and confident on the phone.\n• Dependable, motivated and comfortable using a computer.\n• Strong sales and communication skills.\n\nUse your sales skills to help seniors connect with valuable healthcare services.\n\nIf you enjoy talking to people and know how to close a sale, we want to hear from you!\n\nAccepting resumes through Friday 12/25.\n\nTo apply: https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
+      "source": "We Work Remotely",
+      "posted_at": "2026-12-15T16:00:29.000Z",
+      "scraped_at": "2026-12-16T02:44:56.666Z",
+      "status": "open"
+    },
     {
       "id": "agg:weworkremotely:dropbox-product-support-representative-dbx-agent-cloud",
       "hub": "business",
@@ -27,7 +52,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-product-support-representative-dbx-agent-cloud?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-13T18:31:50.000Z",
-      "scraped_at": "2026-12-15T03:02:09.614Z",
+      "scraped_at": "2026-12-16T02:44:56.667Z",
       "status": "open"
     },
     {
@@ -52,7 +77,7 @@
       "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
       "source": "Remotive",
       "posted_at": "2026-12-11T20:18:13.000Z",
-      "scraped_at": "2026-12-15T03:02:10.122Z",
+      "scraped_at": "2026-12-16T02:44:57.195Z",
       "status": "open"
     },
     {
@@ -77,7 +102,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-11T18:34:25.000Z",
-      "scraped_at": "2026-12-15T03:02:09.614Z",
+      "scraped_at": "2026-12-16T02:44:56.667Z",
       "status": "open"
     },
     {
@@ -102,7 +127,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-09T18:34:35.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -127,7 +152,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T16:52:07.000Z",
-      "scraped_at": "2026-12-15T03:02:09.614Z",
+      "scraped_at": "2026-12-16T02:44:56.667Z",
       "status": "open"
     },
     {
@@ -152,7 +177,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T06:03:31.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -177,7 +202,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-licensing-specialist-i?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-05T18:31:09.000Z",
-      "scraped_at": "2026-12-15T03:02:09.614Z",
+      "scraped_at": "2026-12-16T02:44:56.667Z",
       "status": "open"
     },
     {
@@ -202,7 +227,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T18:31:27.000Z",
-      "scraped_at": "2026-12-15T03:02:09.614Z",
+      "scraped_at": "2026-12-16T02:44:56.667Z",
       "status": "open"
     },
     {
@@ -227,7 +252,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-technical-chief-of-staff-to-the-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T06:00:48.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -252,7 +277,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant-hawaii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T18:33:27.000Z",
-      "scraped_at": "2026-12-15T03:02:09.614Z",
+      "scraped_at": "2026-12-16T02:44:56.667Z",
       "status": "open"
     },
     {
@@ -277,7 +302,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tailscale-global-benefits-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T06:03:27.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -302,7 +327,7 @@
       "apply_url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
       "source": "Remotive",
       "posted_at": "2026-12-02T20:02:27.000Z",
-      "scraped_at": "2026-12-15T03:02:10.122Z",
+      "scraped_at": "2026-12-16T02:44:57.195Z",
       "status": "open"
     },
     {
@@ -327,7 +352,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-internal-controls-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:33:21.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -352,7 +377,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/stripe-indirect-tax-systems-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:31:49.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -377,7 +402,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T23:44:56.000Z",
-      "scraped_at": "2026-12-15T03:02:09.613Z",
+      "scraped_at": "2026-12-16T02:44:56.666Z",
       "status": "open"
     },
     {
@@ -402,7 +427,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:47:17.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -427,32 +452,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:01:00.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:affirm-client-success-specialist-ii",
-      "hub": "business",
-      "title": "Client Success Specialist II",
-      "company": "Affirm",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "worldwide",
-      "employment_type": "full-time",
-      "comp_min": 112500,
-      "comp_max": 137500,
-      "summary": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs…",
-      "description": "Headquarters: Remote US\n\nAt Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.\n\nAbout the Revenue Team:\n\nThe Revenue team drives Affirm’s top-line growth through strategic partnerships, pricing, and go-to-market execution. We acquire, retain, and expand merchant relationships across eCommerce, in-store, telesales, and the Affirm app. The team leads onboarding, relationship management, and performance optimization to help partners succeed. We deliver value-added solutions, drive adoption, and support long-term business growth by connecting merchants and consumers through Affirm’s products.\n\nAbout the Role:\n\nWe are seeking a dynamic and experienced Client Success Specialist II (CSM) to join our team. The ideal candidate will have 3-5 years of proven client experience, preferably in the financial technology sector. The CSM will be instrumental in maintaining client relationships, ensuring satisfaction, and fostering revenue growth.\n\nWhat You’ll Do:\n\n- Deliver a proactive client management strategy to encourage growth & retention with our merchant partners\n\n- Identify upsell and cross-sell opportunities to enhance client value and devise strategies to capitalize on them\n\n- Provide prompt and effective support to address client needs and inquiries.\n\n- Conduct regular performance reviews and gather client feedback\n\n- Collaborate with internal teams to resolve client issues and requests promptly.\n\n- Stay abreast of industry trends and market developments to anticipate client needs.\n\n- Collaborate cross-functionally to execute strategies to support clients.\n\n- Ensure alignment between client goals and internal priorities and deliverables.\n\n- Demonstrate resourcefulness and flexibility in navigating changing environments.\n\n- Maintain a thorough understanding of company products and services to provide accurate information and support to clients.\n\nWhat We Look For:\n\n- Bachelor's degree with at least 3-5 years of account management experience, preferably in the financial technology industry.\n\n- Excellent written and verbal communication skills.\n\n- Strong interpersonal skills and ability to build rapport with clients and stakeholders.\n\n- Self-motivated, proactive, and able to work independently or as part of a team.\n\n- Comfortable in fast-paced, high-pressure environments managing multiple priorities.\n\n- Proficiency in CRM software (e.g., Salesforce) and Microsoft Office suite.\n\n- Knowledge of marketing technologies and and e-commerce preferred\n\nPay Grade - F\n\nEquity Grade - 3\n\nEmployees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, which includes the annual base pay and the sales incentive target.\n\nBase pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.)\n\nUSA On Target Earnings (CA, WA, NY, NJ, CT) per year: $112,500 - $137,500\n\nUSA On Target Earnings (all other U.S. states) per year: $100,000 - $125,000\n\nPlease note that visa sponsorship is not available for this position.\n\n#LI-Remote\n\nRemote-first with flexibility built in\nAffirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience.\n\nBenefits designed for you\nOur benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights:\n\n- Health coverage at no cost: We cover 100% of premiums for employees and their dependents.\n\n- Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you.\n\n- Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to.\n\n- Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount.\n\nWe’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help.\n\nFor positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law.\n\nBy clicking \"Submit Application,\" you acknowledge that you have read Affirm's Global Candidate Privacy Notice and consent to the use of your personal information as described.\n\nTo apply: https://weworkremotely.com/remote-jobs/affirm-client-success-specialist-ii?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/affirm-client-success-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-12-01T06:03:26.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -477,7 +477,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-collections-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T06:01:40.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -502,7 +502,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-30T18:33:25.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -527,7 +527,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T21:08:27.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -552,7 +552,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elevenlabs-technical-customer-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T19:20:41.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -577,7 +577,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/qr-8-ltd-eu-economic-and-financial-policy-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T12:35:30.000Z",
-      "scraped_at": "2026-12-15T03:02:09.614Z",
+      "scraped_at": "2026-12-16T02:44:56.667Z",
       "status": "open"
     },
     {
@@ -602,7 +602,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-contract-management-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T06:02:42.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -627,7 +627,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-bilingual-spanish?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T06:01:37.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -652,7 +652,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:33:00.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -677,7 +677,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-inpatient-coding-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:32:22.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -702,7 +702,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T18:31:23.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -727,7 +727,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-chief-of-staff-director-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T06:01:48.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -752,7 +752,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:56.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -777,7 +777,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elation-health-technical-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:03.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -802,7 +802,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/umaez-llc-customer-support-resolution-outbound-retention-specialist-voice?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T17:00:23.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -827,7 +827,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/jobgether-email-crm-marketing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T15:46:33.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -852,7 +852,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T06:02:33.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.670Z",
       "status": "open"
     },
     {
@@ -877,7 +877,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:32:33.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -902,7 +902,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:31:39.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -927,32 +927,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/sezzle-customer-service-agent?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T18:32:06.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:mercury-customer-support-specialist-risk",
-      "hub": "business",
-      "title": "Customer Support Specialist - Risk",
-      "company": "Mercury",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Customer Support",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "worldwide",
-      "employment_type": "full-time",
-      "comp_min": 58900,
-      "comp_max": 71600,
-      "summary": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States Mercury is building a complete finance stack for startups.",
-      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States\n\nMercury is building a complete finance stack for startups. Since launching in 2019, we’ve grown to over 450,000 startups and small businesses around the world. As we continue to grow, ensuring a seamless, empathetic, and efficient customer experience, especially in areas touching risk and compliance, is more important than ever.\n\nAs a Customer Support Specialist - Risk, you’ll be part of a team dedicated to managing customer interactions and operational tasks across key risk-related workstreams. You’ll collaborate with multiple Risk teams at Mercury, including AML, Fraud, ODD, Onboarding, Sanctions, and Risk UX, to provide clear, thoughtful, and accurate support to customers impacted by risk-related decisions or processes.\n\nYour work is operational in nature, focused on handling inbound customer communications, managing requests efficiently, and ensuring that our customers have an excellent experience even in sensitive or complex situations.\n\nThis is a fincrime-oriented, CX-first operational support role that connects the customer experience to Mercury’s internal risk infrastructure.\n\nWhat You’ll Do\n\n- Serve as the first point of contact for customers impacted by risk actions (e.g., account restrictions, closures, or other reviews)\n\n- Manage inbound email inquiries related to:\n\n- Account restrictions or closures initiated by Risk\n\n- Legal, physical, or residential address updates\n\n- Check disbursement or reissuance requests\n\n- Business structure changes (e.g., incorporation status, beneficial ownership updates, DBA or legal name changes, EIN corrections)\n\n- Collaborate with internal Risk teams (AML, Fraud, Sanctions, Onboarding, ODD, Risk UX, etc.) to ensure smooth process handoffs and accurate communication\n\n- Act as the primary internal point of contact for Risk teams when updates or process changes may impact Customer Support workflows\n\n- Likewise, act as the first point of escalation for Customer Support when questions or issues arise related to Risk\n\n- Stay up-to-date on process and procedural changes within Mercury’s Risk organization to ensure accurate, efficient support\n\n- Advocate for the customer by connecting customer feedback and experience patterns to product and process improvement opportunities within Risk\n\n- Work operationally day-to-day, prioritizing accuracy, empathy, and timeliness in all communications\n\nWhat You’ll Bring\n\n- 2+ years of experience in a customer operations team, ideally within fintech or banking*\n\n- Strong understanding of how AML and risk functions operate within financial institutions, and how they intersect with customer experience\n\n- Foundational understanding of what “risk” means in a fintech context, and how Risk teams work together to mitigate and manage it\n\n- Ability to clearly explain complex topics to customers with empathy and precision\n\n- Excellent English reading and writing skills; highly comfortable handling written communications in a sensitive context\n\n- Strong organizational skills with the ability to manage multiple operational workstreams and priorities\n\n- Self-motivated and comfortable working both independently and collaboratively\n\n- Deep familiarity with the internal structure and remit of Mercury’s Risk teams, or an ability to learn them quickly\n\n- A mindset that centers on the customer experience first, even when supporting risk or compliance-driven processes\n\n*While we've received approvals from the OCC and FDIC, Mercury today is a fintech company, not an FDIC-insured bank. Banking services provided through Choice Financial Group and Column N.A., Members FDIC.\n\nMercury values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\n\n#LI-RP1\nTotal Rewards\nThe total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.\n\nOur salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.\n\nOur target new hire base salary ranges for this role are the following:\n\nUS employees in New York City, Los Angeles, Seattle, or the San Francisco Bay Area:\n$58,900—$71,600 USD\n\nUS employees outside of New York City, Los Angeles, Seattle, or the San Francisco Bay Area:\n$53,100—$64,400 USD\n\nTo apply: https://weworkremotely.com/remote-jobs/mercury-customer-support-specialist-risk?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/mercury-customer-support-specialist-risk?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-20T06:01:14.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.670Z",
       "status": "open"
     },
     {
@@ -977,7 +952,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-bilingual-spanish-speaking-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:10.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -1002,7 +977,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T06:01:57.000Z",
-      "scraped_at": "2026-12-15T03:02:09.615Z",
+      "scraped_at": "2026-12-16T02:44:56.668Z",
       "status": "open"
     },
     {
@@ -1027,7 +1002,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/prospex-crm-business-development-specialist-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-16T16:21:25.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.670Z",
       "status": "open"
     },
     {
@@ -1052,7 +1027,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-10-28T15:26:29.000Z",
-      "scraped_at": "2026-12-15T03:02:09.616Z",
+      "scraped_at": "2026-12-16T02:44:56.669Z",
       "status": "open"
     },
     {
@@ -1077,7 +1052,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2025-11-11T00:58:24.000Z",
-      "scraped_at": "2026-12-15T03:02:09.613Z",
+      "scraped_at": "2026-12-16T02:44:56.667Z",
       "status": "open"
     }
   ]
