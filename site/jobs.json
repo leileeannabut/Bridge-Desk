@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T02:44:58.213Z",
-  "count": 42,
-  "total_open": 42,
+  "generated_at": "2026-12-16T17:42:55.238Z",
+  "count": 40,
+  "total_open": 40,
   "sources_ok": 54,
   "sources_failed": 29,
   "jobs": [
@@ -27,32 +27,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-15T16:00:29.000Z",
-      "scraped_at": "2026-12-16T02:44:56.666Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:dropbox-product-support-representative-dbx-agent-cloud",
-      "hub": "business",
-      "title": "Product Support Representative - DBX Agent Cloud",
-      "company": "Dropbox",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World, 🇲🇽 Mexico",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "worldwide",
-      "employment_type": "full-time",
-      "comp_min": 63800,
-      "comp_max": 86300,
-      "summary": "Headquarters: Remote - Canada: Select locations; Remote - Mexico City, Mexico; Remote - US: Select locations Role Description As a Product Support Representative for object storage…",
-      "description": "Headquarters: Remote - Canada: Select locations; Remote - Mexico City, Mexico; Remote - US: Select locations\n\nRole Description\n\nAs a Product Support Representative for object storage products within Dropbox CXS, you will help customers use the product successfully and get timely, clear answers when they need support. Tigris provides globally distributed, S3-compatible object storage for developer applications and AI workloads. You will support customers and platform partners with product questions, common configuration issues, and initial troubleshooting.\n\nYou will clarify what the customer is trying to do, assess the impact of the issue, and use documentation and established troubleshooting steps to resolve familiar problems. When an issue needs deeper investigation, you will gather useful evidence, route it to Support Engineering, and keep the customer informed of ownership and next steps.\n\nWorking with experienced engineers and customer-facing teams, you will grow your technical knowledge and turn recurring questions into clearer guidance. You will help build a consistent support experience while preserving the technical collaboration object storage products customers value.\n\nResponsibilities\n\n- Respond to customer and partner inquiries through assigned support channels, clarify the request and its impact, and prioritize work using documented customer commitments and escalation guidelines.\n\n- Resolve common product, console, and configuration questions using approved documentation and runbooks. Guide customers through familiar tasks involving buckets and objects, credentials and access, and upload or download setup.\n\n- Perform structured initial troubleshooting by gathering error messages, request identifiers, timestamps, relevant configuration, and reproduction steps. Use approved diagnostic tools and handle customer data and credentials appropriately.\n\n- Escalate unfamiliar, persistent, or high-impact issues to Support Engineering with a clear summary of customer impact, evidence, and steps already taken. Promptly flag suspected incidents and follow the established incident process.\n\n- Maintain accurate case records and clear customer updates. Follow up on assigned actions, confirm the next owner during handoffs, and verify that the customer has a resolution or an agreed path forward.\n\n- Document recurring questions, validated resolutions, and gaps in self-service guidance. Share feedback with Support Engineering and Product to improve support resources and product usability.\n\n- Build working knowledge of Dropbox object storage products and its support processes, seek feedback, and contribute practical improvements to response quality, triage, and team knowledge sharing.\n\nRequirements\n\n- Proven 3+ years of experience in a customer-facing support role, with examples of resolving product questions or technical problems and following through on customer needs.\n\n- Clear written and verbal communication, including the ability to ask useful questions, explain technical steps, and adapt guidance for different levels of customer experience.\n\n- A methodical approach to troubleshooting: gather relevant information, follow documented steps, distinguish observations from assumptions, and recognize when specialist help is needed.\n\n- Basic familiarity with web applications, cloud services, or APIs, including the ability to interpret error messages and learn how configuration and permissions affect product behavior.\n\n- Ability to organize a support queue, maintain accurate records, and prioritize competing requests based on customer impact and established guidance.\n\n- Good judgment in handling customer information, access credentials, and diagnostic materials, using approved tools and escalating sensitive situations appropriately.\n\n- Demonstrated willingness to learn an evolving technical product, use feedback, and collaborate with teammates and engineering partners.\n\nPreferred Qualifications\n\n- Familiarity with Amazon S3 or another object storage service, including buckets, objects, credentials, and basic upload and download workflows.\n\n- Experience gathering API or application diagnostic information, such as HTTP status codes, request identifiers, browser network details, or logs.\n\n- Experience using support case-management tools, knowledge bases, and customer communication channels in a technical support environment.\n\n- Experience supporting developers, business customers, or platform partners and preparing clear technical escalations.\n\n- Experience improving support documentation, identifying recurring issues, or using approved automation and AI tools with independent verification of outputs.\n\nDurable Skills\n\nAI fluency means using these tools to amplify human judgment, not replace it. We believe people with these skills will thrive as work and technology continue to evolve:\n\n- Awareness: Understand yourself and others.\n\n- Judgment: Evaluate information and make decisions in complex situations.\n\n- Adaptability: Learn, adjust, and stay effective through change.\n\n- Connection: Communicate, collaborate, and build trust.\n\nTo learn more about why these skills matter and what the data shows about thriving through change, read this blog post from our Chief People Officer, Melanie Rosenwasser.\n\nCompensation\nCanada Pay Range\n$63,800—$86,300 CAD\n\nUS Zone 1\n\nThis role is not available in Zone 1\n\nUS Zone 2\n$76,900—$104,100 USD\n\nUS Zone 3\n$68,300—$92,500 USD\n\nTo apply: https://weworkremotely.com/remote-jobs/dropbox-product-support-representative-dbx-agent-cloud?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/dropbox-product-support-representative-dbx-agent-cloud?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-12-13T18:31:50.000Z",
-      "scraped_at": "2026-12-16T02:44:56.667Z",
+      "scraped_at": "2026-12-16T17:42:53.435Z",
       "status": "open"
     },
     {
@@ -77,7 +52,7 @@
       "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
       "source": "Remotive",
       "posted_at": "2026-12-11T20:18:13.000Z",
-      "scraped_at": "2026-12-16T02:44:57.195Z",
+      "scraped_at": "2026-12-16T17:42:53.940Z",
       "status": "open"
     },
     {
@@ -102,7 +77,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-11T18:34:25.000Z",
-      "scraped_at": "2026-12-16T02:44:56.667Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -127,7 +102,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-09T18:34:35.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -152,7 +127,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T16:52:07.000Z",
-      "scraped_at": "2026-12-16T02:44:56.667Z",
+      "scraped_at": "2026-12-16T17:42:53.435Z",
       "status": "open"
     },
     {
@@ -177,7 +152,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T06:03:31.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -202,7 +177,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-licensing-specialist-i?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-05T18:31:09.000Z",
-      "scraped_at": "2026-12-16T02:44:56.667Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -227,7 +202,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T18:31:27.000Z",
-      "scraped_at": "2026-12-16T02:44:56.667Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -252,7 +227,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-technical-chief-of-staff-to-the-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T06:00:48.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -277,7 +252,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant-hawaii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T18:33:27.000Z",
-      "scraped_at": "2026-12-16T02:44:56.667Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -302,7 +277,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tailscale-global-benefits-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T06:03:27.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -327,7 +302,7 @@
       "apply_url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
       "source": "Remotive",
       "posted_at": "2026-12-02T20:02:27.000Z",
-      "scraped_at": "2026-12-16T02:44:57.195Z",
+      "scraped_at": "2026-12-16T17:42:53.940Z",
       "status": "open"
     },
     {
@@ -352,7 +327,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-internal-controls-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:33:21.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -377,7 +352,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/stripe-indirect-tax-systems-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:31:49.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -402,7 +377,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T23:44:56.000Z",
-      "scraped_at": "2026-12-16T02:44:56.666Z",
+      "scraped_at": "2026-12-16T17:42:53.435Z",
       "status": "open"
     },
     {
@@ -415,7 +390,7 @@
       "category": "Other",
       "segment": "We Work Remotely",
       "level": "Mid",
-      "location": "Anywhere in the World, Delaware, 🇦🇷 Argentina, 🇧🇴 Bolivia (Plurinational State of), 🇧🇿 Belize, 🇨🇱 Chile, 🇨🇴 Colombia, 🇨🇷 Costa Rica, 🇪🇨 Ecuador, 🇬🇫 French Guiana, 🇬🇹 Guatemala, 🇬🇾 Guyana, 🇭🇳 Honduras, 🇲🇽 Mexico, 🇳🇮 Nicaragua, 🇵🇦 Panama, 🇵🇪 Peru, 🇵🇾 Paraguay, 🇸🇷 Suriname, 🇸🇻 El Salvador, and 🇺🇾 Uruguay",
+      "location": "Anywhere in the World, Delaware, 🇦🇷 Argentina, 🇧🇴 Bolivia (Plurinational State of), 🇧🇿 Belize, 🇨🇱 Chile, 🇨🇴 Colombia, 🇨🇷 Costa Rica, 🇪🇨 Ecuador, 🇬🇫 French Guiana, 🇬🇹 Guatemala, 🇬🇾 Guyana, 🇭🇳 Honduras, 🇲🇽 Mexico, 🇳🇮 Nicaragua, 🇵🇦 Panama, 🇵🇪 Peru, 🇵🇭 Philippines, 🇵🇾 Paraguay, 🇸🇷 Suriname, 🇸🇻 El Salvador, and 🇺🇾 Uruguay",
       "work_arrangement": "remote",
       "offshore_eligible": true,
       "offshore_scope": "worldwide",
@@ -423,11 +398,11 @@
       "comp_min": null,
       "comp_max": null,
       "summary": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Monday, December 14 at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin…",
-      "description": "Headquarters: Dover, DE\n\nURL: https://meowtel.com\n\nSubmissions close on Monday, December 14 at 9pm PT\n\nCommunity Specialist (Support & Social Media)\n\nFull-Time Contract | Remote, Latin America\n\nAbout Us\n\nWe are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life!\n\nWe're looking for a self-motivated, organized, and pawsitive Community Specialist to join our Community Team. This role combines sitter support, community operations, and social media engagement to help us deliver an exceptional experience to our growing community of cat lovers.\n\nWe're a small, dedicated team with a do-er mentality, but most importantly, we love cats!\n\nAbout the Work\n\nAt Meowtel, our sitter community is at the heart of everything we do. From welcoming new sitters to celebrating their achievements, we're committed to building meaningful relationships and creating an experience that helps our community thrive. Everything we do contributes to a larger goal: making Meowtel the safest, most trusted, and best-known platform for cat care. Whether we're supporting sitters, educating cat parents, or sharing helpful resources, we want our work to contribute to the safety and well-being of the entire community, especially the cats in our care.\n\nAs a Community Specialist, you'll play a hands-on role in supporting our sitters, keeping everyday Community operations running smoothly, and collaborating with our Marketing Team to support social media engagement and community initiatives.\n\nThis is a dynamic role for someone who enjoys connecting with people, solving problems, and balancing a variety of responsibilities. One day you might be helping a sitter navigate their account, and the next you could be coordinating a community campaign, engaging with cat lovers on social media, or helping prepare content for an upcoming initiative.\n\nBecause Meowtel serves cat parents and sitters across the United States, we're particularly interested in candidates who can provide coverage during weekends and U.S. holidays.\n\nWe're a remote-first team that collaborates through Slack, Zoom, Google Meet, and other digital tools. We value kindness, initiative, collaboration, and a genuine love for cats.\n\nWhat You'll Do Here\n\nSitter Support & Community Operations\n\n-\nBuild positive relationships with our sitter community by providing friendly, thoughtful, and timely support through email and other platform communication channels.\n\n-\nAssist with daily Community Team workflows, including routine account inquiries, sitter communications, Meowtel Store orders, rewards, and fulfillment.\n\n-\nAssist with basic reporting, data tracking, and identifying trends in sitter feedback, operational activity, and community engagement.\n\n-\nSupport Community programs, sitter recognition, and surprise-and-delight initiatives that celebrate our sitters and strengthen engagement.\n\n-\nUse available resources, tools, and internal documentation to research questions, troubleshoot challenges, and identify potential solutions, recognizing when additional guidance or escalation is needed.\n\n-\nHelp maintain continuity of Community operations during weekends, U.S. holidays, and periods when other team members are unavailable.\n\nSocial Media & Community Engagement\n\n-\nSupport day-to-day social media activity across platforms such as Instagram, TikTok, YouTube, Reddit, and Facebook, following established brand guidelines and content plans.\n\n-\nMonitor social media comments and messages, provide thoughtful and engaging responses to routine inquiries, and escalate concerns when appropriate.\n\n-\nReshare approved user-generated content, engage with community posts, and help maintain an active and welcoming social media presence.\n\n-\nSupport engagement with creators, brand partners, and relevant community accounts.\n\n-\nAssist with scheduling and publishing approved social media content.\n\n-\nHelp create simple graphics, Instagram Stories, and other basic creative assets as needed, using established brand templates, authentic photography, original illustrations, and approved brand assets.\n\n-\nHelp identify sitter stories, community highlights, and other opportunities to celebrate the people and cats who make Meowtel special.\n\n-\nAssist with tracking social media engagement, organizing community feedback, and compiling basic performance metrics for the Marketing Team.\n\nTeam Collaboration & Special Projects\n\n-\nWork closely with our Community and Marketing teams to support campaigns, programs, and everyday initiatives.\n\n-\nAssist with administrative tasks related to creator partnerships, user-generated content, educational resources, and community outreach.\n\n-\nHelp organize information, maintain documentation, and identify opportunities to improve recurring workflows.\n\n-\nProvide operational support across Community and social media activities, including coverage during team absences and special initiatives.\n\n-\nCollaborate with teammates to help bring new projects and ideas to life.\n\nThis list is not exhaustive and may evolve as Meowtel grows. As part of a small, collaborative team, you'll have opportunities to contribute to a variety of initiatives and develop new skills along the way.\n\nAbout You\n\nWe're looking for someone with at least one year of relevant experience who enjoys helping people, is resourceful, and has an appreciation for social media and online communities.\n\nOur ideal candidate will:\n\n-\nHave excellent written and verbal communication skills in English, with a warm, empathetic, and professional approach.\n\n-\nHave experience in customer service, community support, social media, virtual assistance, or a related field.\n\n-\nBe a resourceful, solutions-oriented problem solver who knows how to research questions, use available tools and information, and take initiative to find solutions.\n\n-\nBe highly organized, detail-oriented, and capable of managing multiple tasks and competing priorities.\n\n-\nHave a good understanding of social media platforms, particularly Instagram, TikTok, YouTube, Reddit, and Facebook.\n\n-\nBe comfortable using Canva or similar tools to create simple, on-brand graphics and social media content.\n\n-\nAppreciate authentic, human-centered communication and content, understanding how genuine interactions and thoughtful storytelling help build trust and meaningful connections.\n\n-\nBe comfortable learning new tools and working with platforms such as Google Workspace, Slack, CRMs, and social media management software.\n\n-\nBe curious and adaptable, with a willingness to use AI and other digital tools to support productivity, organization, research, and everyday workflows while applying sound judgment to their use.\n\n-\nDemonstrate good judgment and know when a situation requires additional guidance or escalation.\n\n-\nTake initiative, welcome feedback, and enjoy working collaboratively in a remote environment.\n\n-\nHave reliable internet access and be comfortable collaborating with a U.S.-based team.\n\n-\nBe available to provide agreed-upon coverage during weekends, U.S. holidays, and off-hours periods.\n\nBonus Points If You:\n\n-\nHave experience supporting a U.S.-based company or online marketplace.\n\n-\nHave managed social media accounts or supported engagement for a brand or online community.\n\n-\nHave experience with Google Sheets, basic data reporting, or tracking community and social media performance metrics.\n\n-\nHave used social media scheduling tools, email marketing platforms, or customer service software.\n\n-\nHave experience with basic video editing or short-form content creation.\n\n-\nAre a cat parent!\n\nContract & Compensation\n\nThis is a remote, full-time independent contractor opportunity for candidates based in Latin America.\n\nThe contract rate for this position is $480 USD paid every other week. You will have the opportunity for regular contract check-ins, which may result in an increase to the contract rate.\n\nHow to Apply\n\nPlease apply by Monday, December 14 at 9pm PT. As part of your submission, you'll:\n\n-\nShare 2 to 3 samples of your work, such as social media posts, Canva graphics, community communications, email or newsletter designs, or short videos.\n\n-\nUpload your resume.\n\n- Record short answers to 4 questions through our partner, Hireflix (about 2 minutes each).\n\nWhat happens next?\n\nWe'll review applications in December, with interviews taking place in January:\n\n-\nApplication review: We'll review your resume, Hireflix responses, and work samples.\n\n-\nFirst interview: A conversation with your future manager and / or a senior teammate.\n\n-\nFinal interview: A brief conversation with our CEO.\n\nOur target start date is February 1, 2027. We'll keep you updated throughout the process so you know where you stand.\n\nWe're an equal opportunity employer and a woman-led company. We encourage candidates from all backgrounds and identities to apply.\n\nWe look forward to reviewing your application!\n\nTo apply: https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "description": "Headquarters: Dover, DE\n\nURL: https://meowtel.com\n\nSubmissions close on Monday, December 14 at 9pm PT\n\nCommunity Specialist (Support & Social Media)\n\nFull-Time Contract | Remote, Latin America & The Philippines\n\nAbout Us\n\nWe are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life!\n\nWe're looking for a self-motivated, organized, and pawsitive Community Specialist to join our Community Team. This role combines sitter support, community operations, and social media engagement to help us deliver an exceptional experience to our growing community of cat lovers.\n\nWe're a small, dedicated team with a do-er mentality, but most importantly, we love cats!\n\nAbout the Work\n\nAt Meowtel, our sitter community is at the heart of everything we do. From welcoming new sitters to celebrating their achievements, we're committed to building meaningful relationships and creating an experience that helps our community thrive. Everything we do contributes to a larger goal: making Meowtel the safest, most trusted, and best-known platform for cat care. Whether we're supporting sitters, educating cat parents, or sharing helpful resources, we want our work to contribute to the safety and well-being of the entire community, especially the cats in our care.\n\nAs a Community Specialist, you'll play a hands-on role in supporting our sitters, keeping everyday Community operations running smoothly, and collaborating with our Marketing Team to support social media engagement and community initiatives.\n\nThis is a dynamic role for someone who enjoys connecting with people, solving problems, and balancing a variety of responsibilities. One day you might be helping a sitter navigate their account, and the next you could be coordinating a community campaign, engaging with cat lovers on social media, or helping prepare content for an upcoming initiative.\n\nBecause Meowtel serves cat parents and sitters across the United States, we're particularly interested in candidates who can provide coverage during weekends and U.S. holidays.\n\nWe're a remote-first team that collaborates through Slack, Zoom, Google Meet, and other digital tools. We value kindness, initiative, collaboration, and a genuine love for cats.\n\nWhat You'll Do Here\n\nSitter Support & Community Operations\n\n-\nBuild positive relationships with our sitter community by providing friendly, thoughtful, and timely support through email and other platform communication channels.\n\n-\nAssist with daily Community Team workflows, including routine account inquiries, sitter communications, Meowtel Store orders, rewards, and fulfillment.\n\n-\nAssist with basic reporting, data tracking, and identifying trends in sitter feedback, operational activity, and community engagement.\n\n-\nSupport Community programs, sitter recognition, and surprise-and-delight initiatives that celebrate our sitters and strengthen engagement.\n\n-\nUse available resources, tools, and internal documentation to research questions, troubleshoot challenges, and identify potential solutions, recognizing when additional guidance or escalation is needed.\n\n-\nHelp maintain continuity of Community operations during weekends, U.S. holidays, and periods when other team members are unavailable.\n\nSocial Media & Community Engagement\n\n-\nSupport day-to-day social media activity across platforms such as Instagram, TikTok, YouTube, Reddit, and Facebook, following established brand guidelines and content plans.\n\n-\nMonitor social media comments and messages, provide thoughtful and engaging responses to routine inquiries, and escalate concerns when appropriate.\n\n-\nReshare approved user-generated content, engage with community posts, and help maintain an active and welcoming social media presence.\n\n-\nSupport engagement with creators, brand partners, and relevant community accounts.\n\n-\nAssist with scheduling and publishing approved social media content.\n\n-\nHelp create simple graphics, Instagram Stories, and other basic creative assets as needed, using established brand templates, authentic photography, original illustrations, and approved brand assets.\n\n-\nHelp identify sitter stories, community highlights, and other opportunities to celebrate the people and cats who make Meowtel special.\n\n-\nAssist with tracking social media engagement, organizing community feedback, and compiling basic performance metrics for the Marketing Team.\n\nTeam Collaboration & Special Projects\n\n-\nWork closely with our Community and Marketing teams to support campaigns, programs, and everyday initiatives.\n\n-\nAssist with administrative tasks related to creator partnerships, user-generated content, educational resources, and community outreach.\n\n-\nHelp organize information, maintain documentation, and identify opportunities to improve recurring workflows.\n\n-\nProvide operational support across Community and social media activities, including coverage during team absences and special initiatives.\n\n-\nCollaborate with teammates to help bring new projects and ideas to life.\n\nThis list is not exhaustive and may evolve as Meowtel grows. As part of a small, collaborative team, you'll have opportunities to contribute to a variety of initiatives and develop new skills along the way.\n\nAbout You\n\nWe're looking for someone with at least one year of relevant experience who enjoys helping people, is resourceful, and has an appreciation for social media and online communities.\n\nOur ideal candidate will:\n\n-\nHave excellent written and verbal communication skills in English, with a warm, empathetic, and professional approach.\n\n-\nHave experience in customer service, community support, social media, virtual assistance, or a related field.\n\n-\nBe a resourceful, solutions-oriented problem solver who knows how to research questions, use available tools and information, and take initiative to find solutions.\n\n-\nBe highly organized, detail-oriented, and capable of managing multiple tasks and competing priorities.\n\n-\nHave a good understanding of social media platforms, particularly Instagram, TikTok, YouTube, Reddit, and Facebook.\n\n-\nBe comfortable using Canva or similar tools to create simple, on-brand graphics and social media content.\n\n-\nAppreciate authentic, human-centered communication and content, understanding how genuine interactions and thoughtful storytelling help build trust and meaningful connections.\n\n-\nBe comfortable learning new tools and working with platforms such as Google Workspace, Slack, CRMs, and social media management software.\n\n-\nBe curious and adaptable, with a willingness to use AI and other digital tools to support productivity, organization, research, and everyday workflows while applying sound judgment to their use.\n\n-\nDemonstrate good judgment and know when a situation requires additional guidance or escalation.\n\n-\nTake initiative, welcome feedback, and enjoy working collaboratively in a remote environment.\n\n-\nHave reliable internet access and be comfortable collaborating with a U.S.-based team.\n\n-\nBe available to provide agreed-upon coverage during weekends, U.S. holidays, and off-hours periods.\n\nBonus Points If You:\n\n-\nHave experience supporting a U.S.-based company or online marketplace.\n\n-\nHave managed social media accounts or supported engagement for a brand or online community.\n\n-\nHave experience with Google Sheets, basic data reporting, or tracking community and social media performance metrics.\n\n-\nHave used social media scheduling tools, email marketing platforms, or customer service software.\n\n-\nHave experience with basic video editing or short-form content creation.\n\n-\nAre a cat parent!\n\nContract & Compensation\n\nThis is a remote, full-time independent contractor opportunity for candidates based in Latin America.\n\nThe contract rate for this position is $480 USD paid every other week. You will have the opportunity for regular contract check-ins, which may result in an increase to the contract rate.\n\nHow to Apply\n\nPlease apply by Monday, December 29th at 9pm PT. As part of your submission, you'll:\n\n-\nShare 2 to 3 samples of your work, such as social media posts, Canva graphics, community communications, email or newsletter designs, or short videos.\n\n-\nUpload your resume.\n\n- Record short answers to 4 questions through our partner, Hireflix (about 2 minutes each).\n\nWhat happens next?\n\nWe'll review applications in December, with interviews taking place in January:\n\n-\nApplication review: We'll review your resume, Hireflix responses, and work samples.\n\n-\nFirst interview: A conversation with your future manager and / or a senior teammate.\n\n-\nFinal interview: A brief conversation with our CEO.\n\nOur target start date is February 1, 2027. We'll keep you updated throughout the process so you know where you stand.\n\nWe're an equal opportunity employer and a woman-led company. We encourage candidates from all backgrounds and identities to apply.\n\nWe look forward to reviewing your application!\n\nTo apply: https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:47:17.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -452,7 +427,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:01:00.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -477,7 +452,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-collections-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T06:01:40.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -502,7 +477,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-30T18:33:25.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -527,7 +502,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T21:08:27.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -552,7 +527,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elevenlabs-technical-customer-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T19:20:41.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -577,7 +552,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/qr-8-ltd-eu-economic-and-financial-policy-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T12:35:30.000Z",
-      "scraped_at": "2026-12-16T02:44:56.667Z",
+      "scraped_at": "2026-12-16T17:42:53.435Z",
       "status": "open"
     },
     {
@@ -602,7 +577,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-contract-management-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T06:02:42.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -627,7 +602,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-bilingual-spanish?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T06:01:37.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -652,7 +627,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:33:00.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -677,7 +652,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-inpatient-coding-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:32:22.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -702,7 +677,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T18:31:23.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -727,7 +702,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-chief-of-staff-director-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T06:01:48.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -752,7 +727,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:56.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.436Z",
       "status": "open"
     },
     {
@@ -777,7 +752,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elation-health-technical-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T18:31:03.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.438Z",
       "status": "open"
     },
     {
@@ -802,7 +777,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/umaez-llc-customer-support-resolution-outbound-retention-specialist-voice?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T17:00:23.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.438Z",
       "status": "open"
     },
     {
@@ -827,7 +802,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/jobgether-email-crm-marketing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T15:46:33.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.438Z",
       "status": "open"
     },
     {
@@ -852,7 +827,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T06:02:33.000Z",
-      "scraped_at": "2026-12-16T02:44:56.670Z",
+      "scraped_at": "2026-12-16T17:42:53.438Z",
       "status": "open"
     },
     {
@@ -877,7 +852,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:32:33.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -902,7 +877,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:31:39.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -927,7 +902,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/sezzle-customer-service-agent?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T18:32:06.000Z",
-      "scraped_at": "2026-12-16T02:44:56.670Z",
+      "scraped_at": "2026-12-16T17:42:53.438Z",
       "status": "open"
     },
     {
@@ -952,7 +927,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-bilingual-spanish-speaking-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:10.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -977,32 +952,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T06:01:57.000Z",
-      "scraped_at": "2026-12-16T02:44:56.668Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:prospex-crm-business-development-specialist-1",
-      "hub": "business",
-      "title": "Business Development Specialist",
-      "company": "Prospex CRM",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "worldwide",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: Egypt URL: http://prospexcrm.xyz Read This First If you have not worked in a recruitment agency or sold recruitment services, stop here. This role is not for you.",
-      "description": "Headquarters: Egypt\n\nURL: http://prospexcrm.xyz\n\nRead This First\n\nIf you have not worked in a recruitment agency or sold recruitment services, stop here. This role is not for you.\nWe are hiring a pure hunter. This is not account management. This is not inbound. This is outbound sales, every day.\n\nThe Role\n\nWe are looking for a Business Development Specialist who knows recruitment sales inside out and is comfortable doing what most people avoid: cold calls, cold emails, and LinkedIn outreach at scale.\nYour job is simple and measurable:\n- Start conversations\n\n- Qualify real hiring needs\n\n- Book meetings\n\n- Generate revenue opportunities\n\nWhat You Will Do\n\n- Cold call decision-makers daily (founders, CEOs, HR, Talent leads)\n\n- Run high-volume cold email campaigns\n\n- Prospect and sell via LinkedIn outreach\n\n- Pitch recruitment services clearly, confidently, and without hesitation\n\n- Handle objections without panicking\n\n- Book qualified meetings that convert\n\n- Keep CRM clean and updated\n\n- Follow up relentlessly until you get a yes or a clear no\n\nNon-Negotiable Requirements\n\n- Previous experience in a recruitment agency (sales or BD)\n\n- You have sold permanent, contract, RPO, or staffing services before\n\n- Strong cold calling experience\n\n- Proven outbound sales mindset\n\n- Comfortable with rejection and pressure\n\n- Fluent English (spoken and written)\n\n- Self-driven. No hand-holding\n\nNice to Have\n- Experience selling recruitment internationally\n\n- Strong LinkedIn prospecting skills\n\n- Experience with CRM and sales tools\n\nTo apply: https://weworkremotely.com/remote-jobs/prospex-crm-business-development-specialist-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/prospex-crm-business-development-specialist-1?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-16T16:21:25.000Z",
-      "scraped_at": "2026-12-16T02:44:56.670Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -1027,7 +977,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-10-28T15:26:29.000Z",
-      "scraped_at": "2026-12-16T02:44:56.669Z",
+      "scraped_at": "2026-12-16T17:42:53.437Z",
       "status": "open"
     },
     {
@@ -1052,7 +1002,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2025-11-11T00:58:24.000Z",
-      "scraped_at": "2026-12-16T02:44:56.667Z",
+      "scraped_at": "2026-12-16T17:42:53.435Z",
       "status": "open"
     }
   ]
