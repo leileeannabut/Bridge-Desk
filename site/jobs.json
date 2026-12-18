@@ -1,10 +1,35 @@
 {
-  "generated_at": "2026-12-17T13:55:56.865Z",
-  "count": 41,
-  "total_open": 41,
-  "sources_ok": 54,
-  "sources_failed": 29,
+  "generated_at": "2026-12-18T13:33:06.837Z",
+  "count": 40,
+  "total_open": 40,
+  "sources_ok": 53,
+  "sources_failed": 30,
   "jobs": [
+    {
+      "id": "agg:jobicy:169663",
+      "hub": "business",
+      "title": "Client Success Specialist",
+      "company": "Foundry for Good",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Other",
+      "segment": "Jobicy",
+      "level": "Mid",
+      "location": "Philippines",
+      "work_arrangement": "remote",
+      "offshore_eligible": true,
+      "offshore_scope": "philippines",
+      "employment_type": "full-time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Be Part of a Mission-Driven Team At Foundry for Good, we don’t just build businesses—we build businesses that do good.",
+      "description": "Be Part of a Mission-Driven Team\n\nAt Foundry for Good, we don’t just build businesses—we build businesses that do good. Across our family of brands, we support nonprofits, trade associations, and mission-driven organizations with innovative software, impactful marketing strategies, and tools that empower positive change.\n\nHere’s why you’ll love working with us:\n\n-\nStability & Growth: We’re 100% self-funded, with no outside investors or debt, meaning long-term stability and thoughtful growth.\n\n-\nPeople-First Culture: Our 95%+ employee retention rate reflects our commitment to competitive pay, respect, and career development.\n\n-\nGlobal Collaboration: Work with talented team members in the US and the Philippines who share your drive for excellence and impact.\n\n-\nMission-Focused Work: Every role here supports organizations making the world a better place.\n\nIf you’re ready to grow your career while making a difference, we’d love to hear from you!\n\nWatch Our \"Meet the Team\" Video\n\nROLE\n\nWe are seeking a customer-focused and highly organized Customer Support Representative to help Tradewing provide an exceptional experience to organizations and their partners. This role focuses on responding to customer questions, troubleshooting issues, providing clear guidance, and helping customers get the most value from Tradewing’s product and services.\n\nThe ideal candidate is an excellent communicator who enjoys solving problems, learning technology, and helping people. You’ll work closely with customers and internal teams to resolve questions efficiently, identify recurring issues, and contribute to an excellent overall customer experience.\n\nRESPONSIBILITIES\n\n-\nRespond to questions and support requests through email and other communication channels\n\n-\nHelp clients understand and effectively use Tradewing’’s products, features, and resources\n\n-\nTroubleshoot issues and identify appropriate solutions or next steps\n\n-\nCommunicate clearly and professionally; Escalate technical or complex issues to the appropriate internal team when needed\n\n-\nMaintain accurate and detailed records of customer interactions and support requests Identify recurring customer questions or challenges and share insights with internal teams\n\n-\nHelp improve customer support processes, documentation, FAQs, and educational resources\n\n-\nTrack customer support activity and engagement metrics to help inform improvements to the support experience\n\nSETUP\n\n-\nThis is a work-from-home setup\n\n-\nTarget of 42.5 billable hours per week\n\n-\nThis role will primarily work either Australia/New Zealand business hours or US EST hours.\n\nREQUIREMENTS\n\n-\nBased in the Philippines with consistent availability for a long-term role\n\n-\nExceptional English verbal and written communication skills\n\n-\nStrong academic background with an outstanding General Weighted Average\n\n-\nStrong customer service and problem-solving abilities\n\n-\nHighly organized with exceptional attention to detail\n\n-\nComfortable learning and supporting technology-based products\n\nORG OVERVIEW\n\nMeet the Team\n\nWe currently have 100 team members who live in the Philippines who have been fantastic team members and we’re excited to add new team members to this new role!\n\nThere are a few traits unique to our business that individuals should consider before applying.\n\n-\nYou must love the idea of giving back to the community and nonprofits. There are thousands of jobs. If being involved in the success of nonprofits is something you’re truly passionate about, this could be a great role.\n\n-\nYou must be extremely comfortable with change. As a small growing company, decisions can be made over a weekend and fully implemented by early the next week. Whether that’s new systems, new processes, or new approaches, we look for individuals who can adapt and thrive.\n\n-\nYou must believe that the best contributors should get better rewards. As a company, we believe in paying people based on the value they generate at the business.\n\n-\nYou must be willing to disagree and commit. As a growing business, there will be lots of decisions that get made and changes that occur during your time at the company. Some of which you’ll agree with and some you won’t, we strongly believe that the best team members have the ability to disagree and commit (i.e., going with a decision after it has been made regardless of whether or not you agree).\n\n-\nYou must believe the status quo is unacceptable. As a growing company and as individuals, we believe the status quo is unacceptable. Everyone should be relentless in striving to be the best version of themselves and figure out ways to create more value at the company, enhance our client's results, and grow professionally. The question should always be “How can I be better” rather than “How can expectations be adjusted”.\n\nBENEFITS\n\nPaid vacation time\n\n-\n20 days accrued annually\n\n-\nThese paid days off each equate to 8.0 hours of billable time.\n\n-\nExpect to use 5 of the days during the Christmas – New Year’s period.\n\nPaid sick time\n\n-\n5 sick days off annually\n\nPaid life leave*\n\n-\n15 days accrued annually.\n\n-\nOnce per year in December, you can cash out any accrued life leave time. Every 5 days your cash out is worth about $300.\n\n*Life Leave allows team members to use their holidays as it’s meant to be – a break – whilst knowing they’ve got the breathing space to tap into extra leave for the planned and unplanned life moments.\n\nPaid holidays\n\n-\nYou have 7 paid US holidays.\n\nAdditional benefits\n\n-\nBereavement Policy",
+      "apply_url": "https://jobicy.com/jobs/169663-client-success-specialist-3",
+      "source": "Jobicy",
+      "posted_at": "2026-12-17T13:59:40.000Z",
+      "scraped_at": "2026-12-18T13:33:06.227Z",
+      "status": "open"
+    },
     {
       "id": "agg:weworkremotely:volga-partners-chinese-language-labor-payroll-hr-compliance-specialist-sme-ai-ev",
       "hub": "business",
@@ -27,7 +52,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-chinese-language-labor-payroll-hr-compliance-specialist-sme-ai-evaluator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-17T09:00:07.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -52,7 +77,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-17T00:32:23.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -77,7 +102,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-15T16:00:29.000Z",
-      "scraped_at": "2026-12-17T13:55:55.390Z",
+      "scraped_at": "2026-12-18T13:33:05.132Z",
       "status": "open"
     },
     {
@@ -102,7 +127,7 @@
       "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
       "source": "Remotive",
       "posted_at": "2026-12-11T20:18:13.000Z",
-      "scraped_at": "2026-12-17T13:55:55.900Z",
+      "scraped_at": "2026-12-18T13:33:05.589Z",
       "status": "open"
     },
     {
@@ -127,7 +152,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-11T18:34:25.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -152,7 +177,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-09T18:34:35.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -177,7 +202,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T16:52:07.000Z",
-      "scraped_at": "2026-12-17T13:55:55.390Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -202,7 +227,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T06:03:31.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.135Z",
       "status": "open"
     },
     {
@@ -227,7 +252,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-licensing-specialist-i?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-05T18:31:09.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -252,7 +277,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T18:31:27.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -277,7 +302,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-technical-chief-of-staff-to-the-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T06:00:48.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -302,7 +327,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant-hawaii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T18:33:27.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -327,7 +352,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tailscale-global-benefits-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T06:03:27.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -352,7 +377,7 @@
       "apply_url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
       "source": "Remotive",
       "posted_at": "2026-12-02T20:02:27.000Z",
-      "scraped_at": "2026-12-17T13:55:55.901Z",
+      "scraped_at": "2026-12-18T13:33:05.589Z",
       "status": "open"
     },
     {
@@ -377,7 +402,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-internal-controls-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:33:21.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -402,7 +427,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/stripe-indirect-tax-systems-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:31:49.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -427,7 +452,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T23:44:56.000Z",
-      "scraped_at": "2026-12-17T13:55:55.390Z",
+      "scraped_at": "2026-12-18T13:33:05.132Z",
       "status": "open"
     },
     {
@@ -447,12 +472,12 @@
       "employment_type": "full-time",
       "comp_min": null,
       "comp_max": null,
-      "summary": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Monday, December 14 at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, Latin…",
-      "description": "Headquarters: Dover, DE\n\nURL: https://meowtel.com\n\nSubmissions close on Monday, December 14 at 9pm PT\n\nCommunity Specialist (Support & Social Media)\n\nFull-Time Contract | Remote, Latin America & The Philippines\n\nAbout Us\n\nWe are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life!\n\nWe're looking for a self-motivated, organized, and pawsitive Community Specialist to join our Community Team. This role combines sitter support, community operations, and social media engagement to help us deliver an exceptional experience to our growing community of cat lovers.\n\nWe're a small, dedicated team with a do-er mentality, but most importantly, we love cats!\n\nAbout the Work\n\nAt Meowtel, our sitter community is at the heart of everything we do. From welcoming new sitters to celebrating their achievements, we're committed to building meaningful relationships and creating an experience that helps our community thrive. Everything we do contributes to a larger goal: making Meowtel the safest, most trusted, and best-known platform for cat care. Whether we're supporting sitters, educating cat parents, or sharing helpful resources, we want our work to contribute to the safety and well-being of the entire community, especially the cats in our care.\n\nAs a Community Specialist, you'll play a hands-on role in supporting our sitters, keeping everyday Community operations running smoothly, and collaborating with our Marketing Team to support social media engagement and community initiatives.\n\nThis is a dynamic role for someone who enjoys connecting with people, solving problems, and balancing a variety of responsibilities. One day you might be helping a sitter navigate their account, and the next you could be coordinating a community campaign, engaging with cat lovers on social media, or helping prepare content for an upcoming initiative.\n\nBecause Meowtel serves cat parents and sitters across the United States, we're particularly interested in candidates who can provide coverage during weekends and U.S. holidays.\n\nWe're a remote-first team that collaborates through Slack, Zoom, Google Meet, and other digital tools. We value kindness, initiative, collaboration, and a genuine love for cats.\n\nWhat You'll Do Here\n\nSitter Support & Community Operations\n\n-\nBuild positive relationships with our sitter community by providing friendly, thoughtful, and timely support through email and other platform communication channels.\n\n-\nAssist with daily Community Team workflows, including routine account inquiries, sitter communications, Meowtel Store orders, rewards, and fulfillment.\n\n-\nAssist with basic reporting, data tracking, and identifying trends in sitter feedback, operational activity, and community engagement.\n\n-\nSupport Community programs, sitter recognition, and surprise-and-delight initiatives that celebrate our sitters and strengthen engagement.\n\n-\nUse available resources, tools, and internal documentation to research questions, troubleshoot challenges, and identify potential solutions, recognizing when additional guidance or escalation is needed.\n\n-\nHelp maintain continuity of Community operations during weekends, U.S. holidays, and periods when other team members are unavailable.\n\nSocial Media & Community Engagement\n\n-\nSupport day-to-day social media activity across platforms such as Instagram, TikTok, YouTube, Reddit, and Facebook, following established brand guidelines and content plans.\n\n-\nMonitor social media comments and messages, provide thoughtful and engaging responses to routine inquiries, and escalate concerns when appropriate.\n\n-\nReshare approved user-generated content, engage with community posts, and help maintain an active and welcoming social media presence.\n\n-\nSupport engagement with creators, brand partners, and relevant community accounts.\n\n-\nAssist with scheduling and publishing approved social media content.\n\n-\nHelp create simple graphics, Instagram Stories, and other basic creative assets as needed, using established brand templates, authentic photography, original illustrations, and approved brand assets.\n\n-\nHelp identify sitter stories, community highlights, and other opportunities to celebrate the people and cats who make Meowtel special.\n\n-\nAssist with tracking social media engagement, organizing community feedback, and compiling basic performance metrics for the Marketing Team.\n\nTeam Collaboration & Special Projects\n\n-\nWork closely with our Community and Marketing teams to support campaigns, programs, and everyday initiatives.\n\n-\nAssist with administrative tasks related to creator partnerships, user-generated content, educational resources, and community outreach.\n\n-\nHelp organize information, maintain documentation, and identify opportunities to improve recurring workflows.\n\n-\nProvide operational support across Community and social media activities, including coverage during team absences and special initiatives.\n\n-\nCollaborate with teammates to help bring new projects and ideas to life.\n\nThis list is not exhaustive and may evolve as Meowtel grows. As part of a small, collaborative team, you'll have opportunities to contribute to a variety of initiatives and develop new skills along the way.\n\nAbout You\n\nWe're looking for someone with at least one year of relevant experience who enjoys helping people, is resourceful, and has an appreciation for social media and online communities.\n\nOur ideal candidate will:\n\n-\nHave excellent written and verbal communication skills in English, with a warm, empathetic, and professional approach.\n\n-\nHave experience in customer service, community support, social media, virtual assistance, or a related field.\n\n-\nBe a resourceful, solutions-oriented problem solver who knows how to research questions, use available tools and information, and take initiative to find solutions.\n\n-\nBe highly organized, detail-oriented, and capable of managing multiple tasks and competing priorities.\n\n-\nHave a good understanding of social media platforms, particularly Instagram, TikTok, YouTube, Reddit, and Facebook.\n\n-\nBe comfortable using Canva or similar tools to create simple, on-brand graphics and social media content.\n\n-\nAppreciate authentic, human-centered communication and content, understanding how genuine interactions and thoughtful storytelling help build trust and meaningful connections.\n\n-\nBe comfortable learning new tools and working with platforms such as Google Workspace, Slack, CRMs, and social media management software.\n\n-\nBe curious and adaptable, with a willingness to use AI and other digital tools to support productivity, organization, research, and everyday workflows while applying sound judgment to their use.\n\n-\nDemonstrate good judgment and know when a situation requires additional guidance or escalation.\n\n-\nTake initiative, welcome feedback, and enjoy working collaboratively in a remote environment.\n\n-\nHave reliable internet access and be comfortable collaborating with a U.S.-based team.\n\n-\nBe available to provide agreed-upon coverage during weekends, U.S. holidays, and off-hours periods.\n\nBonus Points If You:\n\n-\nHave experience supporting a U.S.-based company or online marketplace.\n\n-\nHave managed social media accounts or supported engagement for a brand or online community.\n\n-\nHave experience with Google Sheets, basic data reporting, or tracking community and social media performance metrics.\n\n-\nHave used social media scheduling tools, email marketing platforms, or customer service software.\n\n-\nHave experience with basic video editing or short-form content creation.\n\n-\nAre a cat parent!\n\nContract & Compensation\n\nThis is a remote, full-time independent contractor opportunity for candidates based in Latin America.\n\nThe contract rate for this position is $480 USD paid every other week. You will have the opportunity for regular contract check-ins, which may result in an increase to the contract rate.\n\nHow to Apply\n\nPlease apply by Tuesday, December 29th at 9pm PT. As part of your submission, you'll:\n\n-\nShare 2 to 3 samples of your work, such as social media posts, Canva graphics, community communications, email or newsletter designs, or short videos.\n\n-\nUpload your resume.\n\n- Record short answers to 4 questions through our partner, Hireflix (about 2 minutes each).\n\nWhat happens next?\n\nWe'll review applications in December, with interviews taking place in January:\n\n-\nApplication review: We'll review your resume, Hireflix responses, and work samples.\n\n-\nFirst interview: A conversation with your future manager and / or a senior teammate.\n\n-\nFinal interview: A brief conversation with our CEO.\n\nOur target start date is February 1, 2027. We'll keep you updated throughout the process so you know where you stand.\n\nWe're an equal opportunity employer and a woman-led company. We encourage candidates from all backgrounds and identities to apply.\n\nWe look forward to reviewing your application! For more information, click here.\n\nTo apply: https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
+      "summary": "Headquarters: Dover, DE URL: https://meowtel.com Submissions close on Tuesday, December 29th at 9pm PT Community Specialist (Support & Social Media) Full-Time Contract | Remote, La…",
+      "description": "Headquarters: Dover, DE\n\nURL: https://meowtel.com\n\nSubmissions close on Tuesday, December 29th at 9pm PT\n\nCommunity Specialist (Support & Social Media)\n\nFull-Time Contract | Remote, Latin America & The Philippines\n\nAbout Us\n\nWe are Meowtel.com, the #1 cat-sitting app in the U.S., and we're on a mission to help every cat and cat parent live their best life!\n\nWe're looking for a self-motivated, organized, and pawsitive Community Specialist to join our Community Team. This role combines sitter support, community operations, and social media engagement to help us deliver an exceptional experience to our growing community of cat lovers.\n\nWe're a small, dedicated team with a do-er mentality, but most importantly, we love cats!\n\nAbout the Work\n\nAt Meowtel, our sitter community is at the heart of everything we do. From welcoming new sitters to celebrating their achievements, we're committed to building meaningful relationships and creating an experience that helps our community thrive. Everything we do contributes to a larger goal: making Meowtel the safest, most trusted, and best-known platform for cat care. Whether we're supporting sitters, educating cat parents, or sharing helpful resources, we want our work to contribute to the safety and well-being of the entire community, especially the cats in our care.\n\nAs a Community Specialist, you'll play a hands-on role in supporting our sitters, keeping everyday Community operations running smoothly, and collaborating with our Marketing Team to support social media engagement and community initiatives.\n\nThis is a dynamic role for someone who enjoys connecting with people, solving problems, and balancing a variety of responsibilities. One day you might be helping a sitter navigate their account, and the next you could be coordinating a community campaign, engaging with cat lovers on social media, or helping prepare content for an upcoming initiative.\n\nBecause Meowtel serves cat parents and sitters across the United States, we're particularly interested in candidates who can provide coverage during weekends and U.S. holidays.\n\nWe're a remote-first team that collaborates through Slack, Zoom, Google Meet, and other digital tools. We value kindness, initiative, collaboration, and a genuine love for cats.\n\nWhat You'll Do Here\n\nSitter Support & Community Operations\n\n-\nBuild positive relationships with our sitter community by providing friendly, thoughtful, and timely support through email and other platform communication channels.\n\n-\nAssist with daily Community Team workflows, including routine account inquiries, sitter communications, Meowtel Store orders, rewards, and fulfillment.\n\n-\nAssist with basic reporting, data tracking, and identifying trends in sitter feedback, operational activity, and community engagement.\n\n-\nSupport Community programs, sitter recognition, and surprise-and-delight initiatives that celebrate our sitters and strengthen engagement.\n\n-\nUse available resources, tools, and internal documentation to research questions, troubleshoot challenges, and identify potential solutions, recognizing when additional guidance or escalation is needed.\n\n-\nHelp maintain continuity of Community operations during weekends, U.S. holidays, and periods when other team members are unavailable.\n\nSocial Media & Community Engagement\n\n-\nSupport day-to-day social media activity across platforms such as Instagram, TikTok, YouTube, Reddit, and Facebook, following established brand guidelines and content plans.\n\n-\nMonitor social media comments and messages, provide thoughtful and engaging responses to routine inquiries, and escalate concerns when appropriate.\n\n-\nReshare approved user-generated content, engage with community posts, and help maintain an active and welcoming social media presence.\n\n-\nSupport engagement with creators, brand partners, and relevant community accounts.\n\n-\nAssist with scheduling and publishing approved social media content.\n\n-\nHelp create simple graphics, Instagram Stories, and other basic creative assets as needed, using established brand templates, authentic photography, original illustrations, and approved brand assets.\n\n-\nHelp identify sitter stories, community highlights, and other opportunities to celebrate the people and cats who make Meowtel special.\n\n-\nAssist with tracking social media engagement, organizing community feedback, and compiling basic performance metrics for the Marketing Team.\n\nTeam Collaboration & Special Projects\n\n-\nWork closely with our Community and Marketing teams to support campaigns, programs, and everyday initiatives.\n\n-\nAssist with administrative tasks related to creator partnerships, user-generated content, educational resources, and community outreach.\n\n-\nHelp organize information, maintain documentation, and identify opportunities to improve recurring workflows.\n\n-\nProvide operational support across Community and social media activities, including coverage during team absences and special initiatives.\n\n-\nCollaborate with teammates to help bring new projects and ideas to life.\n\nThis list is not exhaustive and may evolve as Meowtel grows. As part of a small, collaborative team, you'll have opportunities to contribute to a variety of initiatives and develop new skills along the way.\n\nAbout You\n\nWe're looking for someone with at least one year of relevant experience who enjoys helping people, is resourceful, and has an appreciation for social media and online communities.\n\nOur ideal candidate will:\n\n-\nHave excellent written and verbal communication skills in English, with a warm, empathetic, and professional approach.\n\n-\nHave experience in customer service, community support, social media, virtual assistance, or a related field.\n\n-\nBe a resourceful, solutions-oriented problem solver who knows how to research questions, use available tools and information, and take initiative to find solutions.\n\n-\nBe highly organized, detail-oriented, and capable of managing multiple tasks and competing priorities.\n\n-\nHave a good understanding of social media platforms, particularly Instagram, TikTok, YouTube, Reddit, and Facebook.\n\n-\nBe comfortable using Canva or similar tools to create simple, on-brand graphics and social media content.\n\n-\nAppreciate authentic, human-centered communication and content, understanding how genuine interactions and thoughtful storytelling help build trust and meaningful connections.\n\n-\nBe comfortable learning new tools and working with platforms such as Google Workspace, Slack, CRMs, and social media management software.\n\n-\nBe curious and adaptable, with a willingness to use AI and other digital tools to support productivity, organization, research, and everyday workflows while applying sound judgment to their use.\n\n-\nDemonstrate good judgment and know when a situation requires additional guidance or escalation.\n\n-\nTake initiative, welcome feedback, and enjoy working collaboratively in a remote environment.\n\n-\nHave reliable internet access and be comfortable collaborating with a U.S.-based team.\n\n-\nBe available to provide agreed-upon coverage during weekends, U.S. holidays, and off-hours periods.\n\nBonus Points If You:\n\n-\nHave experience supporting a U.S.-based company or online marketplace.\n\n-\nHave managed social media accounts or supported engagement for a brand or online community.\n\n-\nHave experience with Google Sheets, basic data reporting, or tracking community and social media performance metrics.\n\n-\nHave used social media scheduling tools, email marketing platforms, or customer service software.\n\n-\nHave experience with basic video editing or short-form content creation.\n\n-\nAre a cat parent!\n\nContract & Compensation\n\nThis is a remote, full-time independent contractor opportunity for candidates based in Latin America.\n\nThe contract rate for this position is $480 USD paid every other week. You will have the opportunity for regular contract check-ins, which may result in an increase to the contract rate.\n\nHow to Apply\n\nPlease apply by Tuesday, December 29th at 9pm PT. As part of your submission, you'll:\n\n-\nShare 2 to 3 samples of your work, such as social media posts, Canva graphics, community communications, email or newsletter designs, or short videos.\n\n-\nUpload your resume.\n\n- Record short answers to 4 questions through our partner, Hireflix (about 2 minutes each).\n\nWhat happens next?\n\nWe'll review applications in December, with interviews taking place in January:\n\n-\nApplication review: We'll review your resume, Hireflix responses, and work samples.\n\n-\nFirst interview: A conversation with your future manager and / or a senior teammate.\n\n-\nFinal interview: A brief conversation with our CEO.\n\nOur target start date is February 1, 2027. We'll keep you updated throughout the process so you know where you stand.\n\nWe're an equal opportunity employer and a woman-led company. We encourage candidates from all backgrounds and identities to apply.\n\nWe look forward to reviewing your application! For more information, click here.\n\nTo apply: https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
       "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:47:17.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -477,7 +502,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:01:00.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.135Z",
       "status": "open"
     },
     {
@@ -502,32 +527,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-collections-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T06:01:40.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:gitlab-candidate-experience-specialist-contractor-emea",
-      "hub": "business",
-      "title": "Candidate Experience Specialist, Contractor (EMEA)",
-      "company": "GitLab",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World, 🇵🇱 Poland and 🇬🇧 United Kingdom of Great Britain and Northern Ireland",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "worldwide",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: Remote Ireland; Remote, Poland; Remote, United Kingdom GitLab is the intelligent orchestration platform for DevSecOps.",
-      "description": "Headquarters: Remote Ireland; Remote, Poland; Remote, United Kingdom\n\nGitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. More than 50 million registered users and more than 50% of the Fortune 100* trust GitLab to ship better, more secure software faster.\n\nThe same principles built into our products are reflected in how our team works: we embrace AI as a core productivity multiplier, with all team members expected to incorporate AI into their daily workflows to drive efficiency, innovation, and impact. GitLab is where careers accelerate, innovation flourishes, and every voice is valued. Our high-performance culture is driven by our values and continuous knowledge exchange, enabling our team members to reach their full potential while collaborating with industry leaders to solve complex problems. Co-create the future with us as we build technology that transforms how the world develops software.\n\n*Fortune 500® is a registered trademark of Fortune Media IP Limited, used under license. Claim based on GitLab data. Fortune 100 refers to the top 20% ranked companies in the 2025 Fortune 500 list, published in June 2025. Fortune and Fortune Media IP Limited are not affiliated with, and do not endorse products or services of GitLab.\n\nAn overview of this role\n\nAs a Candidate Experience Specialist, you'll shape how candidates experience GitLab from first touch through offer and handoff to our People Operations team. You'll be a key partner to Recruiters, hiring managers, and recruiting leadership, helping them execute hiring plans, coordinate interviews, and maintain accurate, transparent processes in our applicant tracking system and GitLab repositories. You'll act as a brand ambassador who embodies our values in every interaction, ensuring candidates receive timely, thoughtful communication and a consistent, high quality experience across a high volume of roles. You’ll focus on building strong relationships with hiring teams, improving and standardizing coordination workflows, and supporting GitLab's goal of hiring a qualified, diverse, and motivated team in our all-remote, global environment.\n\nWhat You’ll Do\n\n- Collaborate with Recruiters, hiring teams, and Recruiting leadership to understand and execute the hiring plan for each job requisition.\n\n- Coordinate with Recruiters to maintain accurate, up-to-date hiring process information in the applicant tracking system and GitLab repositories.\n\n- Manage candidate scheduling and act as the Recruiting Coordinator to organize interviews and keep hiring processes running smoothly.\n\n- Ensure candidates receive timely, thoughtful, and engaging communication at each stage of the hiring process.\n\n- Help manage candidate traffic for all roles, monitoring pipelines and flagging issues or bottlenecks to the recruiting team.\n\n- Create and stage employment contracts for candidates receiving offers on behalf of hiring managers and Recruiters.\n\n- Partner with People Operations to create a seamless handoff for new team members joining GitLab.\n\n- Promote GitLab's values, culture, and all-remote approach in every interaction, acting as a brand ambassador for potential team members.\n\nWhat You’ll Bring\n\n- Experience supporting end to end hiring processes in partnership with recruiters and hiring managers, ideally in a fast paced or high volume environment.\n\n- Skill using an applicant tracking system to schedule, track, and move candidates through interview stages; Greenhouse experience is beneficial but not required.\n\n- Proficiency with Google Workspace, scheduling tools, and a willingness to learn and use additional tools.\n\n- Ability to communicate clearly and professionally in writing and verbally with candidates and internal stakeholders at all levels, including executives.\n\n- Demonstrated strength in organization, time management, and prioritization, with a consistent focus on meeting deadlines and maintaining attention to detail.\n\n- Ability to build collaborative relationships with team members across time zones and functions while maintaining a high level of confidentiality.\n\n- Interest in learning about talent acquisition and contributing to an inclusive hiring process that attracts a qualified, diverse, and motivated team.\n\n- Alignment with GitLab's values and comfort working in an all remote, asynchronous environment, including flexibility in your working hours to support candidates and hiring teams across multiple time zones, with openness to transferable experience from related coordination or operations roles.\n\n#LI-CM1\n\nAbout the team\n\nThe Candidate Experience team partners with Recruiters, hiring managers, and People Operations to run a smooth, consistent, and inclusive hiring process across GitLab's all-remote, global organization. You'll join a collaborative group that coordinates interview logistics, manages candidate flow in our applicant tracking system, and supports offer and onboarding handoffs so candidates and hiring teams have a clear, organized experience at every stage. The team works asynchronously across time zones, using GitLab and shared documentation to stay aligned while handling high-volume hiring. Our focus is on refining processes, maintaining accurate data, and acting as brand ambassadors for GitLab's values in every candidate interaction.\nHow GitLab Supports Full-Time Employees\n\n- Benefits to support your health, finances, and well-being\n\n- Flexible Paid Time Off\n\n- Team Member Resource Groups\n\n- Equity Compensation & Employee Stock Purchase Plan\n\n- Growth and Development Fund\n\n- Parental Leave\n\nPlease note that we welcome interest from candidates with varying levels of experience; many successful candidates do not meet every single requirement. Additionally, studies have shown that people from underrepresented groups are less likely to apply to a job unless they meet every single qualification. If you're excited about this role, please apply and allow our recruiters to assess your application.\n\nCountry Hiring Guidelines: GitLab hires new team members in countries around the world. All of our roles are remote, however some roles may carry specific location-based eligibility requirements. Our Talent Acquisition team can help answer any questions about location after starting the recruiting process.\n\nPrivacy Policy: Please review our Recruitment Privacy Policy. Your privacy is important to us.\n\nGitLab is proud to be an equal opportunity workplace and is an affirmative action employer. GitLab’s policies and practices relating to recruitment, employment, career development and advancement, promotion, and retirement are based solely on merit, regardless of race, color, religion, ancestry, sex (including pregnancy, lactation, sexual orientation, gender identity, or gender expression), national origin, age, citizenship, marital status, mental or physical disability, genetic information (including family medical history), discharge status from the military, protected veteran status (which includes disabled veterans, recently separated veterans, active duty wartime or campaign badge veterans, and Armed Forces service medal veterans), or any other basis protected by law. GitLab will not tolerate discrimination or harassment based on any of these characteristics. See also GitLab’s EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know during the recruiting process.\n\nTo apply: https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-emea?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-30T18:33:25.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -552,7 +552,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T21:08:27.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -577,7 +577,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elevenlabs-technical-customer-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T19:20:41.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -602,7 +602,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/qr-8-ltd-eu-economic-and-financial-policy-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T12:35:30.000Z",
-      "scraped_at": "2026-12-17T13:55:55.390Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -627,7 +627,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-contract-management-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T06:02:42.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -652,7 +652,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-bilingual-spanish?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-26T06:01:37.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -677,7 +677,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:33:00.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -702,7 +702,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-inpatient-coding-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:32:22.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.133Z",
       "status": "open"
     },
     {
@@ -727,7 +727,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T18:31:23.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -752,32 +752,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-chief-of-staff-director-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T06:01:48.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:mercury-executive-assistant",
-      "hub": "business",
-      "title": "Executive Assistant",
-      "company": "Mercury",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Executive Assistant",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "worldwide",
-      "employment_type": "full-time",
-      "comp_min": 108500,
-      "comp_max": 135600,
-      "summary": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States At Mercury, we’re building financial products that help businesses operate and grow.Deli…",
-      "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within United States\n\nAt Mercury, we’re building financial products that help businesses operate and grow.Delivering that work requires strong coordination across Product, Engineering and Design, along with thoughtful executive support that helps our leaders remain focused on the company’s highest priorities.\n\nWe’re looking for an Executive Assistant to support three senior leaders across our Product and Development organization. You will serve as a trusted partner, managing complex priorities, strengthening operating rhythms and helping work move effectively across teams.\n\nAI fluency will be an important part of this role. We’re looking for someone who uses AI thoughtfully to reduce administrative work, improve preparation and create more capacity for strategic executive partnership.\n\nThis role is well suited for someone who is highly organized, and always looking for ways to improve how work gets done.\n\nWhat You’ll Do\n\n- Manage complex calendars and scheduling for three senior leaders across multiple teams and time zones.\n\n- Help executives prioritize their time based on business goals, team needs and changing priorities.\n\n- Anticipate day-to-day needs and ensure leaders are prepared for meetings, decisions and key company moments.\n\n- Support leadership meetings, quarterly and annual planning cycles, business reviews and other operating rhythms.\n\n- Coordinate agendas, pre-reads, meeting materials, action items and follow-up.\n\n- Plan team onsites and offsites.\n\n- Serve as a connector across Product, Engineering, Design and other cross-functional partners.\n\n- Use AI and automation to streamline scheduling, meeting preparation, documentation, travel planning and other repeatable work.\n\n- Document and share effective workflows, automations and best practices with the broader EA team.\n\n- Apply sound judgment when using AI, particularly when working with confidential or sensitive information.\n\n- Partner with the EA team to provide reliable coverage and continuity during absences and leave.\n\nWhat You’ll Bring\n\n- Experience supporting multiple VP- or C-suite-level executives, ideally within a high-growth technology company.\n\n- Strong calendar management, prioritization and organizational skills.\n\n- Excellent judgment and the ability to make thoughtful decisions with limited direction.\n\n- A proactive approach and the ability to anticipate needs before they become urgent.\n\n- Clear, professional communication and confidence working with senior leaders.\n\n- The ability to manage competing priorities in a fast-moving and sometimes ambiguous environment.\n\n- Hands-on experience using AI tools to improve productivity, organization and decision support.\n\n- Curiosity about emerging technology and a willingness to test and refine new ways of working.\n\n- Strong judgment regarding privacy, accuracy and the appropriate use of AI-generated work.\n\n- An interest in learning how Product, Engineering and Design teams operate.\n\n- Strong attention to detail, empathy and a sense of humor.\n\nMercury values diversity & belonging and is proud to be an Equal Employment Opportunity employer. All individuals seeking employment at Mercury are considered without regard to race, color, religion, national origin, age, sex, marital status, ancestry, physical or mental disability, veteran status, gender identity, sexual orientation, or any other legally protected characteristic. We are committed to providing reasonable accommodations throughout the recruitment process for applicants with disabilities or special needs. If you need assistance, or an accommodation, please let your recruiter know once you are contacted about a role.\n\n#LI-JH1\nTotal Rewards\nThe total rewards package at Mercury includes base salary, equity (stock options/RSUs), and benefits.\n\nOur salary and equity ranges are highly competitive within the SaaS and fintech industry and are updated regularly using the most reliable compensation survey data for our industry. New hire offers are made based on a candidate’s experience, expertise, geographic location, and internal pay equity relative to peers.\n\nOur target new hire base salary ranges for this role are the following:\n\nUS employees in New York City, Los Angeles, Seattle, or the San Francisco Bay Area:\n$108,500—$135,600 USD\n\nUS employees outside of New York City, Los Angeles, Seattle, or the San Francisco Bay Area:\n$97,600—$122,000 USD\n\nTo apply: https://weworkremotely.com/remote-jobs/mercury-executive-assistant?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/mercury-executive-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-23T18:31:56.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -802,7 +777,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/umaez-llc-customer-support-resolution-outbound-retention-specialist-voice?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T17:00:23.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.135Z",
       "status": "open"
     },
     {
@@ -827,7 +802,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/jobgether-email-crm-marketing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T15:46:33.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.135Z",
       "status": "open"
     },
     {
@@ -852,7 +827,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T06:02:33.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.135Z",
       "status": "open"
     },
     {
@@ -877,7 +852,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:32:33.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -902,7 +877,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:31:39.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -927,7 +902,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/sezzle-customer-service-agent?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T18:32:06.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.135Z",
       "status": "open"
     },
     {
@@ -952,7 +927,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-bilingual-spanish-speaking-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:10.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -977,7 +952,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-19T06:01:57.000Z",
-      "scraped_at": "2026-12-17T13:55:55.391Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -1002,7 +977,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-10-28T15:26:29.000Z",
-      "scraped_at": "2026-12-17T13:55:55.392Z",
+      "scraped_at": "2026-12-18T13:33:05.134Z",
       "status": "open"
     },
     {
@@ -1027,7 +1002,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2025-11-11T00:58:24.000Z",
-      "scraped_at": "2026-12-17T13:55:55.390Z",
+      "scraped_at": "2026-12-18T13:33:05.132Z",
       "status": "open"
     }
   ]
