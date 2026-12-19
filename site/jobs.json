@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T13:33:06.837Z",
-  "count": 40,
-  "total_open": 40,
-  "sources_ok": 53,
-  "sources_failed": 30,
+  "generated_at": "2026-12-19T12:54:06.258Z",
+  "count": 38,
+  "total_open": 38,
+  "sources_ok": 54,
+  "sources_failed": 29,
   "jobs": [
     {
       "id": "agg:jobicy:169663",
@@ -27,7 +27,7 @@
       "apply_url": "https://jobicy.com/jobs/169663-client-success-specialist-3",
       "source": "Jobicy",
       "posted_at": "2026-12-17T13:59:40.000Z",
-      "scraped_at": "2026-12-18T13:33:06.227Z",
+      "scraped_at": "2026-12-19T12:54:05.890Z",
       "status": "open"
     },
     {
@@ -52,7 +52,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/volga-partners-chinese-language-labor-payroll-hr-compliance-specialist-sme-ai-evaluator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-17T09:00:07.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -77,7 +77,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/working-solutions-intuit-turbotax-customer-support-representative-us-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-17T00:32:23.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -102,7 +102,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/oasis-marketing-solutions-healthcare-sales-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-15T16:00:29.000Z",
-      "scraped_at": "2026-12-18T13:33:05.132Z",
+      "scraped_at": "2026-12-19T12:54:04.827Z",
       "status": "open"
     },
     {
@@ -127,7 +127,7 @@
       "apply_url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
       "source": "Remotive",
       "posted_at": "2026-12-11T20:18:13.000Z",
-      "scraped_at": "2026-12-18T13:33:05.589Z",
+      "scraped_at": "2026-12-19T12:54:05.282Z",
       "status": "open"
     },
     {
@@ -152,7 +152,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-client-success-support-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-11T18:34:25.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.828Z",
       "status": "open"
     },
     {
@@ -177,7 +177,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/smartsheet-technical-support-specialist-ii-12-month-ftc?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-09T18:34:35.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -202,7 +202,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/alina-telehealth-hr-compliance-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T16:52:07.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.828Z",
       "status": "open"
     },
     {
@@ -227,7 +227,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-associate-regulatory-reporting-data-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-08T06:03:31.000Z",
-      "scraped_at": "2026-12-18T13:33:05.135Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -252,7 +252,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-licensing-specialist-i?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-05T18:31:09.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.828Z",
       "status": "open"
     },
     {
@@ -277,7 +277,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-prime-operations-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T18:31:27.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.828Z",
       "status": "open"
     },
     {
@@ -302,7 +302,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-technical-chief-of-staff-to-the-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-04T06:00:48.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -327,7 +327,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant-hawaii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T18:33:27.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.828Z",
       "status": "open"
     },
     {
@@ -352,7 +352,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tailscale-global-benefits-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-03T06:03:27.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.828Z",
       "status": "open"
     },
     {
@@ -377,7 +377,7 @@
       "apply_url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
       "source": "Remotive",
       "posted_at": "2026-12-02T20:02:27.000Z",
-      "scraped_at": "2026-12-18T13:33:05.589Z",
+      "scraped_at": "2026-12-19T12:54:05.282Z",
       "status": "open"
     },
     {
@@ -402,7 +402,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-internal-controls-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:33:21.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.828Z",
       "status": "open"
     },
     {
@@ -427,7 +427,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/stripe-indirect-tax-systems-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-02T18:31:49.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.828Z",
       "status": "open"
     },
     {
@@ -452,7 +452,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T23:44:56.000Z",
-      "scraped_at": "2026-12-18T13:33:05.132Z",
+      "scraped_at": "2026-12-19T12:54:04.827Z",
       "status": "open"
     },
     {
@@ -477,7 +477,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/meowtel-community-specialist-support-social-media-remote?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:47:17.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -502,7 +502,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/anovia-project-coordinator?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T19:01:00.000Z",
-      "scraped_at": "2026-12-18T13:33:05.135Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -527,7 +527,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/upstart-senior-collections-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-12-01T06:01:40.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -552,7 +552,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-29T21:08:27.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -577,7 +577,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/elevenlabs-technical-customer-support-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T19:20:41.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -602,7 +602,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/qr-8-ltd-eu-economic-and-financial-policy-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T12:35:30.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.828Z",
       "status": "open"
     },
     {
@@ -627,32 +627,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-contract-management-specialist-ii?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-27T06:02:42.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:cadence-health-outbound-patient-enrollment-specialist-bilingual-spanish",
-      "hub": "business",
-      "title": "Outbound Patient Enrollment Specialist (Bilingual - Spanish)",
-      "company": "Cadence Health",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "worldwide",
-      "employment_type": "full-time",
-      "comp_min": 23000,
-      "comp_max": 24000,
-      "summary": "Headquarters: Remote Cadence is the clinical AI company automating the treatment of chronic disease.",
-      "description": "Headquarters: Remote\n\nCadence is the clinical AI company automating the treatment of chronic disease. Its Clinical Intelligence takes on the routine, high-volume work of chronic care – monitoring patients, surfacing risks, and coordinating action – so clinicians can focus on the decisions that require them. Grounded in partnerships with more than 20 leading health systems, deep EMR integrations, dedicated medical group, and experience serving a population of more than 100,000 patients, the system learns from real-world care delivery, improving as it scales. Cadence has been recognized by TIME as one of the Top 100 HealthTech Companies and by LinkedIn as a Top Startup (#4, 2025).\n\nThe Role\n\nWe're hiring a bilingual Outbound Patient Enrollment Specialist to conduct outbound outreach to patients referred to Cadence by partner physicians. You will own the outbound patient enrollment conversation from first contact through completed enrollment. This is a high volume, phone based role that requires clear communication and high attention to detail.\n\nSchedule: Standard working hours are Monday through Friday 9:30 AM to 6:00 PM on Eastern, Central, Mountain, or Pacific Time.\n\nWhat You'll Do\n\n- Clearly communicate program details, benefits, expected outcomes, patient responsibilities, and the value to patients.\n\n- Facilitate virtual patient enrollments and schedule follow-up appointments with the Cadence Care team.\n\n- Build strong rapport and trust with patients, nurturing lasting relationships based on mutual respect and understanding.\n\n- Follow established scripts to meet quality assurance standards, while adapting your communication to connect authentically with patients.\n\n- Maintain a balance between delivering high-quality patient interactions and achieving productivity targets.\n\nThese responsibilities are intended to describe the general nature and level of work being performed by personnel assigned to this job classification. They are not to be construed as an exhaustive list of job duties performed by personnel in this classification. Other job related duties may be assigned by management.\n\nWhat You Need\n\n- Fluency in both English and Spanish is required.\n\n- 0-2 years of sales or customer service experience.\n\n- Prior experience conducting high-volume outbound or inbound calls is preferred.\n\n- Strong communication and problem-solving skills, with the ability to address concerns and provide patients with the information needed to support informed decisions.\n\n- Ability to maintain strict patient confidentiality in accordance with HIPAA and Cadence standards.\n\n- Experience with AI tools (such as Claude and Google Gemini).\n\nCompensation\n\nThe anticipated compensation range for this role is $23-$24/hr, which is based on role scope, level, and location. In addition to base compensation, this role is eligible for incentive compensation as part of the overall total rewards package with an OTE of $67K-$70K. This position is remote and based in the United States. Actual compensation will be determined based on factors including experience, skills, internal equity, and applicable law.\nBenefits & Perks\n\n- Competitive pay & equity*\n\n- Fully remote\n\n- Comprehensive health coverage: Medical, dental & vision\n\n- Paid time off\n\n- 401k plan + matching\n\n- Paid parental leave\n\n- Home office stipend\n\n*benefit offerings may vary depending on job profile, job level and worker type\n\nCadence is committed to equal opportunity and fairness regardless of race, color, religion, sex, gender identity, sexual orientation, nation of origin, ancestry, age, physical or mental disability, country of citizenship, medical condition, marital or domestic partner status, family status, family care status, military or veteran status or any other basis protected by local, state or federal laws.\n\nA notice to Cadence applicants: Our Talent team only directs candidates to apply through our official careers page at https://www.cadence.care/our-team. Cadence will never refer you to external websites, ask for payment or personal information, or conduct interviews via messaging apps. We receive all applications through our website and anyone suggesting otherwise is not with Cadence.\n\nIf you require a reasonable accommodation during the hiring process, please contact people@cadencerpm.com\n\nCandidate Privacy Notice & SMS Terms\n\nWhen you apply for a position with Cadence, we may collect and process personal information related to your application and candidacy, including your name, contact information, resume/CV, work history, education, qualifications, interview notes, job preferences, compensation expectations, availability, and any other information you choose to provide during the application process.\n\nWe use this information to evaluate your qualifications, communicate with you about your application, schedule interviews, provide updates on your candidacy, maintain recruiting records, and consider you for current or future opportunities.\n\nWe may share candidate information with internal hiring teams and trusted service providers that support our recruiting process, including our Applicant Tracking System, Greenhouse, and our text messaging platform, Grayscale by Paylocity, as applicable. These service providers process information on our behalf and in accordance with our instructions.\n\nWe retain candidate information for as long as necessary to support our recruiting process, comply with legal obligations, resolve disputes, and maintain appropriate business records.\n\nSMS/Text Messaging Communications\n\nIf you provide your mobile phone number and consent to receive text messages, Cadence may contact you by SMS for recruiting-related purposes. These messages may include application status updates, interview scheduling and confirmations, reminders, follow-ups, and offer-related communications.\n\nWe do not use recruiting SMS messages for marketing purposes. We do not sell, rent, or share your mobile phone number, SMS opt-in data, or SMS consent with third parties or affiliates for marketing or promotional purposes. Text messaging originator opt-in data and consent will not be shared with any third parties, except with service providers that help us deliver recruiting-related SMS communications.\n\nBy opting in to receive SMS messages from Cadence, you agree to receive recruiting-related text messages. Message frequency may vary. Message and data rates may applyYou may opt out of SMS messages at any time by replying STOP, STOPALL, OPTOUT, CANCEL, END, QUIT, UNSUBSCRIBE, or REVOKE. After you opt out, we may send one final message confirming that you have been unsubscribed. No further recruiting SMS messages will be sent unless you opt in again.\n\nTo opt back in, reply START, UNSTOP, or YES. For help, reply HELP or contact us at TAHealth@cadencerpm.com.\n\nCarriers are not liable for delayed or undelivered messages. For questions about this notice or how we handle candidate information, please contact us at TAHealth@cadencerpm.com.\n\nTo apply: https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-bilingual-spanish?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-outbound-patient-enrollment-specialist-bilingual-spanish?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-26T06:01:37.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -677,7 +652,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-aus?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:33:00.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -702,7 +677,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/clover-health-inpatient-coding-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-25T18:32:22.000Z",
-      "scraped_at": "2026-12-18T13:33:05.133Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -727,7 +702,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/gitlab-candidate-experience-specialist-contractor-amer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T18:31:23.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -752,7 +727,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/affirm-chief-of-staff-director-product?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-24T06:01:48.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -777,7 +752,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/umaez-llc-customer-support-resolution-outbound-retention-specialist-voice?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T17:00:23.000Z",
-      "scraped_at": "2026-12-18T13:33:05.135Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -802,7 +777,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/jobgether-email-crm-marketing-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-23T15:46:33.000Z",
-      "scraped_at": "2026-12-18T13:33:05.135Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -827,7 +802,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/tines-paralegal?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-22T06:02:33.000Z",
-      "scraped_at": "2026-12-18T13:33:05.135Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -852,7 +827,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/coinbase-chief-of-staff-cto?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:32:33.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -877,7 +852,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-21T18:31:39.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -902,7 +877,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/sezzle-customer-service-agent?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T18:32:06.000Z",
-      "scraped_at": "2026-12-18T13:33:05.135Z",
+      "scraped_at": "2026-12-19T12:54:04.831Z",
       "status": "open"
     },
     {
@@ -927,32 +902,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/cadence-health-bilingual-spanish-speaking-medical-assistant?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-11-20T06:01:10.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:reddit-community-manager-french-speaking-12-month-contract",
-      "hub": "business",
-      "title": "Community Manager – French Speaking (12-Month Contract)",
-      "company": "Reddit",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Community Manager",
-      "segment": "We Work Remotely",
-      "level": "Mid",
-      "location": "Anywhere in the World",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "worldwide",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: Remote - Ireland Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on…",
-      "description": "Headquarters: Remote - Ireland\n\nReddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the internet’s largest sources of information. For more information, visit www.redditinc.com.\n\nWe are searching for a strategic community management and operations expert to join the International Community team and help grow Reddit outside of the US. As an integral part of the International Growth team, this role plays a key role in helping Reddit realize its mission: bringing community and belonging to everyone in the world.\n\nThis contract engagement is open to candidates based in the UK or Ireland.\n\nAs the Community Manager, you will be at the forefront of jumpstarting and fostering local communities. You will be an expert of the French market, proficient in English and French, and focused on proactive initiatives to build bridges with local volunteer moderators and innovate, iterate, refine, and scale our international consumer playbook. The insights derived from your relationships and experiments will help accelerate our growth in the market.\n\nWhat you will do:\n\n- Gain a deep understanding of the market to identify user and local moderator challenges, and market opportunities.\n\n- Iterate, innovate, and scale the consumer growth playbook by recognizing new opportunities, suggesting bold ideas and programs, and persuading internal teams to align on new plans.\n\n- Build strategic plans to cultivate, recruit, educate, and grow a local community of moderators (i.e., volunteers who develop, maintain, and shape the culture of local communities). Implement a conversion funnel designed to onboard power users and external creators, transforming them into active moderators.\n\n- Communicate quantitative and qualitative insights to optimize and improve the international consumer growth playbook.\n\n- Be obsessive about achieving aggressive goals and outcomes.\n\n- Analyze quantitative and qualitative data, set KPIs, and execute impactful community initiatives: leverage data to uncover community and moderator insights that will influence the direction of the local team in the market.\n\n- Work cross-functionally with Product, Community, Engineering, Marketing, Safety, and BD teams.\n\nWhat We Can Expect From You:\n\n- 5+ years of community development, project management, growth, operations, or product consulting experience with a track record of community-led projects that have driven business impact.\n\n- Deep knowledge and understanding of French culture, including current events, politics, customs, traditions, language, topics of interest, and taboos.\n\n- Nuanced comprehension of the digital landscape and the cultural intricacies inherent within it, including awareness of internet culture specific to France and an appreciation for the diverse cultural facets shaping contemporary French society.\n\n- Succinct and persuasive communicator: able to collaborate effectively across internal teams, local users, moderators, partners, content creators, influencers, etc.\n\n- Results-obsessed: demonstrates outstanding execution and high attention to detail.\n\n- Deep interest in developing and driving projects, framing issues and seeking solutions, testing hypotheses, and iterating on process improvements.\n\n- Proficiency in French & English.\n\nIn select roles and locations, the interviews will be recorded, transcribed and summarized by artificial intelligence (AI). You will have the opportunity to opt out of recording, transcription and summarization prior to any scheduled interviews.\n\nDuring the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors.\n\nReddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.\n\nTo apply: https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/reddit-community-manager-french-speaking-12-month-contract?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
-      "source": "We Work Remotely",
-      "posted_at": "2026-11-19T06:01:57.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.829Z",
       "status": "open"
     },
     {
@@ -977,7 +927,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/flag-theory-customer-onboarding-specialist-for-company-incorporations-full-time-3?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-customer-support-jobs",
       "source": "We Work Remotely",
       "posted_at": "2026-10-28T15:26:29.000Z",
-      "scraped_at": "2026-12-18T13:33:05.134Z",
+      "scraped_at": "2026-12-19T12:54:04.830Z",
       "status": "open"
     },
     {
@@ -1002,7 +952,7 @@
       "apply_url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=all-other-remote-jobs",
       "source": "We Work Remotely",
       "posted_at": "2025-11-11T00:58:24.000Z",
-      "scraped_at": "2026-12-18T13:33:05.132Z",
+      "scraped_at": "2026-12-19T12:54:04.827Z",
       "status": "open"
     }
   ]
