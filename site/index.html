@@ -18,14 +18,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --cream:#FAF6EF; --cream-deep:#F2EBDD; --paper:#FFFFFF;
-  --tan:#C7A587; --tan-deep:#A6825F;
-  --sky:#7FB2C9; --sky-deep:#4F8DA6;
-  --sage:#8FBC94; --sage-deep:#5E9A69;
-  --gold:#E8B84B; --gold-deep:#C99A2E;
-  --ink:#3E362C; --ink-soft:#6B6153; --ink-dim:#948A7A;
-  --line:rgba(62,54,44,.12);
-  --shadow: 0 8px 30px rgba(62,54,44,.08);
+  --cream:#FFFCF0; --cream-deep:#F6F3FF; --paper:#FFFFFF;
+  --tan:#C9BFF0; --tan-deep:#8A5A00;
+  --sky:#4A6BFF; --sky-deep:#2545D3;
+  --sage:#B8A5FF; --sage-deep:#5B3FC4;
+  --gold:#F5B915; --gold-deep:#B98100;
+  --ink:#16214F; --ink-soft:#434D74; --ink-dim:#5F6890;
+  --line:#E2DCF7;
+  --shadow: 0 8px 30px rgba(15,27,77,.08);
   --head:'Fraunces',serif; --body:'Inter',sans-serif;
   --radius:16px;
 }
@@ -77,9 +77,9 @@ header{
   padding:12px 22px; border-radius:12px; text-decoration:none; transition:transform .15s ease, box-shadow .15s ease;
 }
 .btn:hover{transform:translateY(-1px);}
-.btn-primary{background:var(--sky-deep); color:#fff; box-shadow:0 6px 18px rgba(79,141,166,.35);}
-.btn-primary:hover{box-shadow:0 10px 22px rgba(79,141,166,.4);}
-.btn-secondary{background:var(--sage-deep); color:#fff; box-shadow:0 6px 18px rgba(94,154,105,.3);}
+.btn-primary{background:var(--sky-deep); color:#fff; box-shadow:0 6px 18px rgba(37,69,211,.35);}
+.btn-primary:hover{box-shadow:0 10px 22px rgba(37,69,211,.4);}
+.btn-secondary{background:var(--sage-deep); color:#fff; box-shadow:0 6px 18px rgba(91,63,196,.3);}
 .btn-ghost{background:var(--paper); color:var(--ink); border:1px solid var(--line);}
 .btn-gold{background:var(--gold-deep); color:#fff; box-shadow:0 6px 18px rgba(201,154,46,.35);}
 .btn-sm{padding:9px 16px; font-size:13.5px; border-radius:10px;}
@@ -144,10 +144,10 @@ section{padding:56px 0;}
 .card.tone-sage ul li::before{color:var(--sage-deep);}
 .card.tone-gold ul li::before{color:var(--gold-deep);}
 .card.tone-tan ul li::before{color:var(--tan-deep);}
-.icon-sky{background:rgba(127,178,201,.18); color:var(--sky-deep);}
-.icon-sage{background:rgba(143,188,148,.2); color:var(--sage-deep);}
+.icon-sky{background:rgba(37,69,211,.18); color:var(--sky-deep);}
+.icon-sage{background:rgba(91,63,196,.2); color:var(--sage-deep);}
 .icon-gold{background:rgba(232,184,75,.22); color:var(--gold-deep);}
-.icon-tan{background:rgba(199,165,135,.25); color:var(--tan-deep);}
+.icon-tan{background:rgba(201,191,240,.25); color:var(--tan-deep);}
 .card.coming-soon{opacity:.85;}
 .card.coming-soon::after{
   content:"Coming soon"; position:absolute; top:20px; right:20px; font-size:11.5px; font-weight:700;
@@ -205,7 +205,7 @@ section{padding:56px 0;}
   letter-spacing:.03em; padding:3px 8px; border-radius:999px;
 }
 .job-status-tag.viewed{background:var(--cream-deep); color:var(--ink-dim);}
-.job-status-tag.applied{background:rgba(143,188,148,.22); color:var(--sage-deep);}
+.job-status-tag.applied{background:rgba(91,63,196,.22); color:var(--sage-deep);}
 .job{position:relative;}
 .job-clear-history{
   display:block; margin:18px auto 0; background:none; border:none; color:var(--ink-dim);
@@ -219,7 +219,7 @@ footer{border-top:1px solid var(--line); padding:40px 0; margin-top:40px;}
 
 /* ---------- modal ---------- */
 .overlay{
-  position:fixed; inset:0; background:rgba(62,54,44,.45); display:none; align-items:flex-start;
+  position:fixed; inset:0; background:rgba(15,27,77,.5); display:none; align-items:flex-start;
   justify-content:center; z-index:100; padding:40px 16px; overflow-y:auto;
 }
 .overlay.open{display:flex;}
@@ -252,13 +252,13 @@ footer{border-top:1px solid var(--line); padding:40px 0; margin-top:40px;}
 .dna-bar{display:flex; gap:4px;}
 .dna-bar span{flex:1; height:7px; border-radius:4px; background:var(--line);}
 .dna-bar span.fill-1{background:var(--sage-deep);}
-.dna-bar span.fill-2{background:#8FBC94;}
+.dna-bar span.fill-2{background:#B8A5FF;}
 .dna-bar span.fill-3{background:var(--gold);}
 .dna-bar span.fill-4{background:var(--tan-deep);}
 .dna-bar span.fill-5{background:#B3453C;}
 .dna-insight{
   display:flex; gap:12px; margin-top:16px; padding:14px 16px; border-radius:12px;
-  background:rgba(127,178,201,.12); border:1px solid rgba(127,178,201,.3);
+  background:rgba(37,69,211,.12); border:1px solid rgba(37,69,211,.3);
 }
 .dna-insight .icon{font-size:18px; line-height:1;}
 .dna-insight strong{display:block; font-size:13.5px; margin-bottom:4px;}
@@ -298,7 +298,7 @@ footer{border-top:1px solid var(--line); padding:40px 0; margin-top:40px;}
 .checkbox-pill input{width:auto;}
 .form-msg{font-size:14px; padding:12px 14px; border-radius:10px; margin-top:14px; display:none;}
 .form-msg.show{display:block;}
-.form-msg.ok{background:rgba(143,188,148,.18); color:var(--sage-deep);}
+.form-msg.ok{background:rgba(91,63,196,.18); color:var(--sage-deep);}
 .form-msg.err{background:rgba(210,110,90,.14); color:#a4432f;}
 .payment-box{
   margin-top:18px; padding:18px; border-radius:12px; background:var(--cream-deep); border:1px solid var(--line);
@@ -324,6 +324,50 @@ footer{border-top:1px solid var(--line); padding:40px 0; margin-top:40px;}
 .star-input span.filled{color:var(--gold-deep);}
 .star-input-row{display:flex; align-items:center; gap:14px;}
 .star-input-label{font-size:13px; color:var(--ink-dim);}
+
+/* ---------- Bootcamp palette: navy header, gold primary buttons, gradient headline ---------- */
+header{background:linear-gradient(180deg,#0f1b4d 0%,#111f57 100%);border-bottom:3px solid var(--gold);}
+header .brand{color:#fff;}
+header .brand small{color:#c9d0f5;}
+header .nav-links a{color:#e8edff;}
+header .nav-links a:hover{color:#ffd24d;}
+header .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.3);}
+.btn-primary{background:linear-gradient(180deg,#f7c02e 0%,#f0b20d 100%);color:#0f1b4d;box-shadow:0 6px 18px rgba(185,129,0,.3);}
+.btn-primary:hover{box-shadow:0 10px 22px rgba(185,129,0,.4);}
+.btn-secondary{background:var(--sky-deep);color:#fff;box-shadow:0 6px 18px rgba(37,69,211,.3);}
+.btn-gold{background:linear-gradient(180deg,#f7c02e 0%,#f0b20d 100%);color:#0f1b4d;}
+.btn-ghost{color:var(--sky-deep);border-color:#b9c6ff;}
+.hero h1{background:linear-gradient(100deg,#5b3fc4 0%,#2545d3 45%,#182a7a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;}
+h2,h3{color:#182a7a;}
+.pool-banner{background:linear-gradient(160deg,#0f1b4d 0%,#142469 58%,#1a2e84 100%);}
+.pool-banner h2{color:#fff;}
+.pool-banner .btn-ghost{background:linear-gradient(180deg,#f7c02e 0%,#f0b20d 100%);color:#0f1b4d;}
+/* Full width: content spans the page with a comfortable side margin */
+.wrap:not([style*="max-width"]){max-width:none;padding-left:clamp(16px,4vw,96px);padding-right:clamp(16px,4vw,96px);}
+.clock-wrap{padding:0 clamp(16px,4vw,96px);}
+.clock-card{max-width:none;}
+@media (min-width:1500px){.job-list{grid-template-columns:repeat(6,1fr);}}
+footer{background:#0f1b4d;color:#c9d0f5;border-top:3px solid var(--gold);margin-top:40px;}
+footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .footer-row a:hover{color:#fff;}
+@media (max-width:860px){
+  .nav{flex-wrap:wrap;row-gap:10px;padding:12px 0;}
+  .nav-links{order:3;flex:1 1 100%;flex-wrap:wrap;justify-content:center;gap:8px 18px;padding:8px 0 2px;border-top:1px solid rgba(255,255,255,.14);}
+  .nav-links::-webkit-scrollbar{display:none;}
+}
+.hero-paths{gap:18px;}
+.path{display:flex;align-items:center;gap:14px;text-align:left;text-decoration:none;min-width:min(100%,320px);padding:18px 22px;border-radius:18px;transition:transform .15s ease,box-shadow .15s ease;}
+.path:hover{transform:translateY(-2px);}
+.path b{display:block;font-family:var(--head);font-size:22px;line-height:1.15;}
+.path small{display:block;font-size:13.5px;margin-top:3px;}
+.path-ico{font-size:26px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none;}
+.path-go{margin-left:auto;font-size:22px;font-weight:700;}
+.path-emp{background:linear-gradient(180deg,#f7c02e 0%,#f0b20d 100%);color:#0f1b4d;box-shadow:0 10px 26px rgba(185,129,0,.3);}
+.path-emp .path-ico{background:rgba(255,255,255,.45);}
+.path-emp small{color:#3d4a78;}
+.path-tal{background:linear-gradient(160deg,#0f1b4d 0%,#1a2e84 100%);color:#fff;box-shadow:0 10px 26px rgba(15,27,77,.3);}
+.path-tal .path-ico{background:rgba(255,255,255,.12);}
+.path-tal small{color:#c9d0f5;}
+@media (max-width:520px){.path{min-width:100%;}}
 </style>
 </head>
 <body>
@@ -332,16 +376,16 @@ footer{border-top:1px solid var(--line); padding:40px 0; margin-top:40px;}
   <div class="wrap nav">
     <div class="brand">
       <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true">
-        <path d="M2 20 Q9 6 17 20" fill="none" stroke="#8FBC94" stroke-width="3" stroke-linecap="round"/>
-        <path d="M17 20 Q25 6 32 20" fill="none" stroke="#7FB2C9" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="17" cy="20" r="3" fill="#E8B84B"/>
-        <rect x="0" y="19" width="34" height="2.4" rx="1.2" fill="#C7A587"/>
+        <path d="M2 20 Q9 6 17 20" fill="none" stroke="#B8A5FF" stroke-width="3" stroke-linecap="round"/>
+        <path d="M17 20 Q25 6 32 20" fill="none" stroke="#4A6BFF" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="17" cy="20" r="3" fill="#F5B915"/>
+        <rect x="0" y="19" width="34" height="2.4" rx="1.2" fill="#FFD24D"/>
       </svg>
       <span>BridgeDesk</span>
     </div>
     <nav class="nav-links">
       <a href="#employers">For Employers</a>
-      <a href="#assistants">For Assistants</a>
+      <a href="#assistants">For Talent</a>
       <a href="#jobs">Job Board</a>
       <a href="#pool">Join Our Pool</a>
       <a href="#partners">Partners</a>
@@ -356,19 +400,19 @@ footer{border-top:1px solid var(--line); padding:40px 0; margin-top:40px;}
 <section class="hero wrap">
   <span class="badge">
     <svg class="bridge-anim" width="44" height="18" viewBox="0 0 44 18" aria-hidden="true">
-      <path d="M2 15 Q12 3 22 15" fill="none" stroke="#8FBC94" stroke-width="2" stroke-linecap="round"/>
-      <path d="M22 15 Q32 3 42 15" fill="none" stroke="#7FB2C9" stroke-width="2" stroke-linecap="round"/>
-      <circle cx="2" cy="15" r="2.2" fill="#5E9A69"/>
-      <circle cx="42" cy="15" r="2.2" fill="#4F8DA6"/>
-      <circle class="bridge-pulse" r="2.6" fill="#E8B84B"/>
+      <path d="M2 15 Q12 3 22 15" fill="none" stroke="#B8A5FF" stroke-width="2" stroke-linecap="round"/>
+      <path d="M22 15 Q32 3 42 15" fill="none" stroke="#4A6BFF" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="2" cy="15" r="2.2" fill="#5B3FC4"/>
+      <circle cx="42" cy="15" r="2.2" fill="#2545D3"/>
+      <circle class="bridge-pulse" r="2.6" fill="#F5B915"/>
     </svg>
     the bridge between two teams
   </span>
   <h1>Where Global Ambition Meets Infinite Talent.</h1>
   <p class="lede">More than a headhunter — BridgeDesk is a borderless career and hiring engine. Built for speed, precision, and zero recurring markups, our platform unites visionaries and top-tier professionals worldwide through a seamless direct-matching experience.</p>
-  <div class="hero-ctas">
-    <a href="#employers" class="btn btn-primary">I'm Hiring</a>
-    <a href="#assistants" class="btn btn-secondary">I'm Looking for Work</a>
+  <div class="hero-ctas hero-paths">
+    <a href="#employers" class="path path-emp"><span class="path-ico">💼</span><span><b>For Employers</b><small>I'm hiring: one assistant or a full team</small></span><span class="path-go">→</span></a>
+    <a href="#assistants" class="path path-tal"><span class="path-ico">🌟</span><span><b>For Talent</b><small>I'm looking for work, jobs and the VA Bootcamp</small></span><span class="path-go">→</span></a>
   </div>
   <div class="dots">
     <span style="background:var(--tan)"></span>
@@ -428,7 +472,7 @@ footer{border-top:1px solid var(--line); padding:40px 0; margin-top:40px;}
 <section id="assistants" style="background:var(--cream-deep);">
   <div class="wrap">
     <div class="section-head">
-      <h2>For Assistants</h2>
+      <h2>For Talent</h2>
       <p>Real roles at real startups worldwide — already open to hiring globally.</p>
     </div>
     <div class="row">
@@ -443,16 +487,16 @@ footer{border-top:1px solid var(--line); padding:40px 0; margin-top:40px;}
         </ul>
         <a href="#jobs" class="btn btn-gold">Browse the Job Board</a>
       </div>
-      <div class="card tone-tan coming-soon">
+      <div class="card tone-tan">
         <div class="icon icon-tan">🎓</div>
-        <h3>Training</h3>
-        <p class="desc">Short courses to help you stand out — client communication, international business etiquette, tools EAs use daily.</p>
+        <h3>VA Bootcamp</h3>
+        <p class="desc">The Virtual Circle's Multi-Niche Virtual Assistant Full Suite Bootcamp: guided training across legal, medical and executive work, with lessons, simulators and certificates.</p>
         <ul>
           <li>Built for VA/EA/PA/Legal Assistant work</li>
           <li>Self-paced, made for global time zones</li>
           <li>Certificate on completion</li>
         </ul>
-        <button class="btn btn-ghost" disabled>Coming Soon</button>
+        <a href="https://thevirtualcirclelms.thevirtualcircle.workers.dev/" target="_blank" rel="noopener" class="btn btn-primary">Start the VA Bootcamp</a>
       </div>
     </div>
   </div>
@@ -703,11 +747,11 @@ footer{border-top:1px solid var(--line); padding:40px 0; margin-top:40px;}
 
 <script>
 const CATEGORY_COLORS = {
-  'Virtual Assistant': { bg:'rgba(232,184,75,.22)', fg:'#C99A2E' },
-  'Executive Assistant': { bg:'rgba(127,178,201,.18)', fg:'#4F8DA6' },
-  'Personal Assistant': { bg:'rgba(199,165,135,.25)', fg:'#A6825F' },
-  'Legal Assistant': { bg:'rgba(143,188,148,.2)', fg:'#5E9A69' },
-  'Other': { bg:'rgba(62,54,44,.08)', fg:'#6B6153' },
+  'Virtual Assistant': { bg:'rgba(232,184,75,.22)', fg:'#8A5A00' },
+  'Executive Assistant': { bg:'rgba(37,69,211,.18)', fg:'#2545D3' },
+  'Personal Assistant': { bg:'rgba(201,191,240,.25)', fg:'#182A7A' },
+  'Legal Assistant': { bg:'rgba(91,63,196,.2)', fg:'#5B3FC4' },
+  'Other': { bg:'rgba(15,27,77,.08)', fg:'#6B6153' },
 };
 
 let ALL_JOBS = [];
