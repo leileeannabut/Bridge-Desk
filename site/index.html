@@ -351,9 +351,23 @@ footer{background:#0f1b4d;color:#c9d0f5;border-top:3px solid var(--gold);margin-
 footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .footer-row a:hover{color:#fff;}
 @media (max-width:860px){
   .nav{flex-wrap:wrap;row-gap:10px;padding:12px 0;}
-  .nav-links{order:3;flex:1 1 100%;gap:18px;overflow-x:auto;white-space:nowrap;padding:8px 0 2px;border-top:1px solid rgba(255,255,255,.14);scrollbar-width:none;}
+  .nav-links{order:3;flex:1 1 100%;flex-wrap:wrap;justify-content:center;gap:8px 18px;padding:8px 0 2px;border-top:1px solid rgba(255,255,255,.14);}
   .nav-links::-webkit-scrollbar{display:none;}
 }
+.hero-paths{gap:18px;}
+.path{display:flex;align-items:center;gap:14px;text-align:left;text-decoration:none;min-width:min(100%,320px);padding:18px 22px;border-radius:18px;transition:transform .15s ease,box-shadow .15s ease;}
+.path:hover{transform:translateY(-2px);}
+.path b{display:block;font-family:var(--head);font-size:22px;line-height:1.15;}
+.path small{display:block;font-size:13.5px;margin-top:3px;}
+.path-ico{font-size:26px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;flex:none;}
+.path-go{margin-left:auto;font-size:22px;font-weight:700;}
+.path-emp{background:linear-gradient(180deg,#f7c02e 0%,#f0b20d 100%);color:#0f1b4d;box-shadow:0 10px 26px rgba(185,129,0,.3);}
+.path-emp .path-ico{background:rgba(255,255,255,.45);}
+.path-emp small{color:#3d4a78;}
+.path-tal{background:linear-gradient(160deg,#0f1b4d 0%,#1a2e84 100%);color:#fff;box-shadow:0 10px 26px rgba(15,27,77,.3);}
+.path-tal .path-ico{background:rgba(255,255,255,.12);}
+.path-tal small{color:#c9d0f5;}
+@media (max-width:520px){.path{min-width:100%;}}
 </style>
 </head>
 <body>
@@ -371,7 +385,7 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
     </div>
     <nav class="nav-links">
       <a href="#employers">For Employers</a>
-      <a href="#assistants">For Assistants</a>
+      <a href="#assistants">For Talent</a>
       <a href="#jobs">Job Board</a>
       <a href="#pool">Join Our Pool</a>
       <a href="#partners">Partners</a>
@@ -396,9 +410,9 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
   </span>
   <h1>Where Global Ambition Meets Infinite Talent.</h1>
   <p class="lede">More than a headhunter — BridgeDesk is a borderless career and hiring engine. Built for speed, precision, and zero recurring markups, our platform unites visionaries and top-tier professionals worldwide through a seamless direct-matching experience.</p>
-  <div class="hero-ctas">
-    <a href="#employers" class="btn btn-primary">I'm Hiring</a>
-    <a href="#assistants" class="btn btn-secondary">I'm Looking for Work</a>
+  <div class="hero-ctas hero-paths">
+    <a href="#employers" class="path path-emp"><span class="path-ico">💼</span><span><b>For Employers</b><small>I'm hiring: one assistant or a full team</small></span><span class="path-go">→</span></a>
+    <a href="#assistants" class="path path-tal"><span class="path-ico">🌟</span><span><b>For Talent</b><small>I'm looking for work, jobs and the VA Bootcamp</small></span><span class="path-go">→</span></a>
   </div>
   <div class="dots">
     <span style="background:var(--tan)"></span>
@@ -458,7 +472,7 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
 <section id="assistants" style="background:var(--cream-deep);">
   <div class="wrap">
     <div class="section-head">
-      <h2>For Assistants</h2>
+      <h2>For Talent</h2>
       <p>Real roles at real startups worldwide — already open to hiring globally.</p>
     </div>
     <div class="row">
