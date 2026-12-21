@@ -4,6 +4,10 @@
   "compatibility_date": "2026-08-01",
   "main": "worker.js",
 
+  // Keep variables set in the Cloudflare dashboard (RESEND_FROM, SITE_URL...).
+  // Without this, every deploy deletes them.
+  "keep_vars": true,
+
   "assets": {
     // Serve ONLY the site folder. Pointing at "." would sweep in node_modules
     // and publish your .git directory.
@@ -17,8 +21,7 @@
     "run_worker_first": ["/api/*"]
   },
 
-  // Applications, pool candidates, employer requests, matches, and click
-  // tracking. All five tables live in this one database — see schema.sql.
+  // Everything lives in this one database — see schema.sql.
   "d1_databases": [
     {
       "binding": "DB",

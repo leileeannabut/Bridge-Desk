@@ -1,13 +1,12 @@
 -- BridgeDesk — D1 schema
 -- ---------------------------------------------------------------------------
--- One database, five tables. This is the whole backend: job applications,
--- the general talent pool, employer requests (single-hire and Hire-a-Team),
--- the admin-visible match scores between the two, and a click-tracking log
--- for the job board.
+-- One database. Job applications, the talent pool, employer requests and
+-- matches, plus the job board itself, its sources, and trainee accounts.
 --
--- HOW TO RUN — Cloudflare dashboard:
---   Storage & Databases -> D1 -> your database -> Console -> paste -> Run
--- Safe to run more than once (every statement is IF NOT EXISTS).
+-- HOW TO RUN — from the project folder:
+--   node scripts/migrate.mjs            checks the live database, changes nothing
+--   node scripts/migrate.mjs --apply    backs up, then upgrades it
+-- Safe to run more than once. Nothing here drops or rewrites existing data.
 -- ---------------------------------------------------------------------------
 
 -- A candidate applying to one specific scraped job listing.
@@ -131,3 +130,184 @@ create table if not exists job_leads (
 );
 create index if not exists idx_job_leads_status on job_leads(lead_status);
 create index if not exists idx_job_leads_posted on job_leads(posted_at);
+
+-- ===========================================================================
+-- TABLES worker.js ALREADY USED BUT THIS FILE NEVER CREATED
+-- If your live database already has them, these lines do nothing.
+-- ===========================================================================
+create table if not exists job_interactions (
+  id          integer primary key autoincrement,
+  visitor_id  text not null,
+  job_id      text not null,
+  job_title   text,
+  company     text,
+  type        text not null,                 -- viewed / applied
+  created_at  text not null default (datetime('now'))
+);
+
+create table if not exists testimonials (
+  id                    integer primary key autoincrement,
+  ref                   text unique,
+  name                  text not null,
+  email                 text,
+  role                  text,                -- candidate / employer
+  company_or_title      text,
+  rating                integer not null,
+  quote                 text,
+  improvement_feedback  text,                -- internal, never shown publicly
+  status                text not null default 'pending',  -- pending / approved / featured / rejected
+  created_at            text default (datetime('now'))
+);
+
+create table if not exists outreach_contacts (
+  id          integer primary key autoincrement,
+  ref         text,
+  company     text not null,
+  email       text not null unique,
+  status      text not null default 'pending',  -- pending / sent / failed / unsubscribed
+  sent_at     text,
+  created_at  text default (datetime('now'))
+);
+
+create table if not exists outreach_unsubscribes (
+  email       text primary key,
+  created_at  text default (datetime('now'))
+);
+
+-- ===========================================================================
+-- JOBS, SOURCES AND TRAINEES
+-- ===========================================================================
+
+-- Where jobs come from. Turning a source off in the admin console hides its
+-- jobs straight away; nothing is deleted.
+create table if not exists job_sources (
+  source_key   text primary key,             -- himalayas / weworkremotely / jobicy / companies ...
+  label        text not null,
+  credit_url   text,                         -- where the "via ..." credit links to
+  enabled      integer not null default 1,
+  last_run_at  text,
+  last_status  text,                         -- ok / partial / failed
+  last_error   text,
+  last_kept    integer
+);
+
+-- One row per source per scrape, so a source going quiet is visible.
+create table if not exists scrape_runs (
+  id          integer primary key autoincrement,
+  source_key  text not null,
+  run_at      text not null,
+  status      text not null,                 -- ok / partial / failed
+  found       integer not null default 0,    -- postings read
+  kept        integer not null default 0,    -- postings that passed the filters
+  error       text
+);
+create index if not exists idx_scrape_runs_source on scrape_runs(source_key, run_at);
+
+-- Every job on the board. Filled by run.js through jobs.sql.
+create table if not exists jobs (
+  job_id           text primary key,         -- stable id from run.js
+  source_key       text not null,
+  source_label     text not null,            -- the credit shown on the card
+  source_rank      integer not null default 5,  -- lower wins when two sources list one job
+  company_id       text,
+  title            text not null,
+  company          text not null,
+  category         text not null,
+  role_group       text not null,
+  hub              text,
+  segment          text,
+  level            text,
+  location         text,
+  offshore_scope   text,
+  employment_type  text,
+  comp_min         integer,                  -- annual USD only, otherwise null
+  comp_max         integer,
+  pay_text         text,                     -- pay as advertised, e.g. "USD 5-6.50 / hour"
+  summary          text,
+  description      text,
+  apply_url        text not null,
+  apply_mode       text not null default 'external',  -- external / bridgedesk
+  dedupe_key       text not null,
+  posted_at        text,
+  expires_at       text,
+  first_seen_at    text not null,
+  last_seen_at     text not null,
+  status           text not null default 'open',      -- open / closed
+  closed_at        text
+);
+create index if not exists idx_jobs_open on jobs(status, posted_at);
+create index if not exists idx_jobs_group on jobs(status, role_group, posted_at);
+create index if not exists idx_jobs_dedupe on jobs(dedupe_key);
+
+-- A trainee account. Created the first time someone opens an emailed link.
+create table if not exists trainees (
+  id                 integer primary key autoincrement,
+  email              text not null unique collate nocase,
+  name               text,
+  pool_candidate_id  integer references pool_candidates(id),  -- set when the email matches
+  preferred_groups   text not null default '[]',              -- JSON list of role groups
+  skills             text,                                    -- comma-separated
+  years_experience   text,
+  timezone_overlap   text,
+  status             text not null default 'active',          -- active / blocked
+  matched_at         text,                                    -- null means matches need a refresh
+  created_at         text not null default (datetime('now')),
+  last_login_at      text
+);
+
+-- Sign-in links and sessions. Only a hash is stored, so a copy of this table
+-- cannot be used to sign in as anyone.
+create table if not exists trainee_login_tokens (
+  token_hash  text primary key,
+  email       text not null collate nocase,
+  ip_hash     text,
+  created_at  text not null,
+  expires_at  text not null,
+  used_at     text
+);
+create index if not exists idx_login_tokens_email on trainee_login_tokens(email, created_at);
+create index if not exists idx_login_tokens_ip on trainee_login_tokens(ip_hash, created_at);
+
+create table if not exists trainee_sessions (
+  token_hash  text primary key,
+  trainee_id  integer not null references trainees(id),
+  created_at  text not null,
+  expires_at  text not null
+);
+create index if not exists idx_trainee_sessions_trainee on trainee_sessions(trainee_id);
+
+-- A trainee's tracker. Title, company and link are copied in, so the record
+-- still reads properly after the job closes.
+create table if not exists saved_jobs (
+  id          integer primary key autoincrement,
+  trainee_id  integer not null references trainees(id),
+  job_id      text not null,
+  job_title   text not null,
+  company     text,
+  apply_url   text,
+  stage       text not null default 'saved'
+                check (stage in ('saved','applied','interview','hired','rejected')),
+  notes       text,
+  applied_at  text,
+  created_at  text not null,
+  updated_at  text not null,
+  unique (trainee_id, job_id)
+);
+
+-- Jobs suggested to a trainee, with the reasons spelled out.
+create table if not exists trainee_matches (
+  trainee_id  integer not null references trainees(id),
+  job_id      text not null,
+  score       integer not null,              -- 0-100
+  rationale   text,
+  dismissed   integer not null default 0,
+  created_at  text not null,
+  primary key (trainee_id, job_id)
+);
+
+insert into job_sources (source_key, label, credit_url) values
+  ('companies', 'Company career pages', null),
+  ('himalayas', 'Himalayas', 'https://himalayas.app'),
+  ('weworkremotely', 'We Work Remotely', 'https://weworkremotely.com'),
+  ('jobicy', 'Jobicy', 'https://jobicy.com')
+on conflict(source_key) do nothing;

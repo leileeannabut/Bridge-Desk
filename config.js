@@ -57,7 +57,7 @@ export const COMPANIES = [
     id: "automattic", name: "Automattic", hub: "business",
     careersUrl: "https://automattic.com/work-with-us/", website: "https://automattic.com",
     state: "Remote (US)", segment: "Web Publishing / WordPress.com",
-    verified: false, method: null, atsSlug: null, active: true,
+    verified: true, method: "greenhouse", atsSlug: "automatticcareers", active: true,
   },
   {
     id: "doist", name: "Doist", hub: "business",
@@ -69,13 +69,13 @@ export const COMPANIES = [
     id: "buffer", name: "Buffer", hub: "business",
     careersUrl: "https://buffer.com/journey", website: "https://buffer.com",
     state: "Remote (US)", segment: "Social Media Management SaaS",
-    verified: false, method: null, atsSlug: null, active: true,
+    verified: true, method: "ashby", atsSlug: "buffer", active: true,
   },
   {
     id: "notion", name: "Notion", hub: "business",
     careersUrl: "https://www.notion.com/careers", website: "https://www.notion.com",
     state: "San Francisco, CA", segment: "Workspace / Productivity SaaS",
-    verified: false, method: null, atsSlug: null, active: true,
+    verified: true, method: "ashby", atsSlug: "notion", active: true,
   },
   {
     id: "linear", name: "Linear", hub: "business",
@@ -123,7 +123,7 @@ export const COMPANIES = [
     id: "airtable", name: "Airtable", hub: "business",
     careersUrl: "https://airtable.com/careers", website: "https://airtable.com",
     state: "San Francisco, CA", segment: "No-Code Database SaaS",
-    verified: false, method: null, atsSlug: null, active: true,
+    verified: true, method: "greenhouse", atsSlug: "airtable", active: true,
   },
   {
     id: "carta", name: "Carta", hub: "business",
@@ -141,7 +141,7 @@ export const COMPANIES = [
     id: "ramp", name: "Ramp", hub: "business",
     careersUrl: "https://ramp.com/careers", website: "https://ramp.com",
     state: "New York, NY", segment: "Corporate Card & Spend Management",
-    verified: false, method: null, atsSlug: null, active: true,
+    verified: true, method: "ashby", atsSlug: "ramp", active: true,
   },
   {
     id: "rippling", name: "Rippling", hub: "business",

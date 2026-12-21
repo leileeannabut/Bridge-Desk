@@ -71,6 +71,34 @@ const SIGNATURES = [
     },
   },
   {
+    method: 'ashby',
+    test: (html, finalUrl) => {
+      const m = html.match(/jobs\.ashbyhq\.com\/([a-z0-9_.%-]+)/i) || finalUrl.match(/ashbyhq\.com\/([a-z0-9_.%-]+)/i);
+      return m ? { slug: m[1] } : null;
+    },
+    verify: async (slug) => {
+      const url = `https://api.ashbyhq.com/posting-api/job-board/${slug}`;
+      const r = await get(url);
+      if (!r.ok) return null;
+      const body = await r.json().catch(() => null);
+      return Array.isArray(body?.jobs) ? { count: body.jobs.length, url } : null;
+    },
+  },
+  {
+    method: 'workable',
+    test: (html, finalUrl) => {
+      const m = html.match(/apply\.workable\.com\/(?!api\/)([a-z0-9_-]+)/i) || finalUrl.match(/apply\.workable\.com\/([a-z0-9_-]+)/i);
+      return m ? { slug: m[1] } : null;
+    },
+    verify: async (slug) => {
+      const url = `https://apply.workable.com/api/v1/widget/accounts/${slug}`;
+      const r = await get(url);
+      if (!r.ok) return null;
+      const body = await r.json().catch(() => null);
+      return Array.isArray(body?.jobs) ? { count: body.jobs.length, url } : null;
+    },
+  },
+  {
     method: 'workday',
     test: (html, finalUrl) => {
       const m =
@@ -222,7 +250,7 @@ const unresolved = results.filter((r) => !r.method);
 
 console.log('\n' + '-'.repeat(64));
 console.log(`resolved   ${resolved.length}/${results.length}`);
-for (const m of ['greenhouse', 'lever', 'workday', 'dom']) {
+for (const m of ['greenhouse', 'lever', 'ashby', 'workable', 'workday', 'dom']) {
   const n = resolved.filter((r) => r.method === m).length;
   if (n) console.log(`  ${m.padEnd(11)} ${n}`);
 }

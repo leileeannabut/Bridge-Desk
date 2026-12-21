@@ -368,6 +368,14 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
 .path-tal .path-ico{background:rgba(255,255,255,.12);}
 .path-tal small{color:#c9d0f5;}
 @media (max-width:520px){.path{min-width:100%;}}
+.job-search{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:18px;}
+.job-search input,.job-search select{padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--paper);font:inherit;font-size:14.5px;color:var(--ink);}
+.job-search input{flex:1 1 260px;max-width:420px;}
+.job-pay{font-weight:600;color:var(--ink);}
+.job-source{font-size:12.5px;color:var(--ink-dim);}
+.job-source a{color:var(--sky-deep);}
+.job-actions{display:grid;gap:8px;margin-top:auto;}
+.job-title{background:none;border:0;padding:0;text-align:left;font-family:inherit;color:inherit;display:block;}
 </style>
 </head>
 <body>
@@ -388,6 +396,7 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
       <a href="#assistants">For Talent</a>
       <a href="#jobs">Job Board</a>
       <a href="#pool">Join Our Pool</a>
+      <a href="trainee.html">My Jobs</a>
       <a href="#partners">Partners</a>
     </nav>
     <div style="display:flex;gap:10px;align-items:center;">
@@ -479,9 +488,9 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
       <div class="card tone-gold">
         <div class="icon icon-gold">📋</div>
         <h3>Apply to a Role</h3>
-        <p class="desc">Browse live openings scraped daily from startups worldwide, and apply directly — no middleman fees to you, ever.</p>
+        <p class="desc">Browse live openings collected daily from job boards and startups, and apply directly — no middleman fees to you, ever.</p>
         <ul>
-          <li>Virtual, Executive, Personal &amp; Legal Assistant roles</li>
+          <li>Admin, executive, legal, support, sales, recruitment and training roles</li>
           <li>Filtered for remote-friendly, globally-open postings</li>
           <li>Updated every day</li>
         </ul>
@@ -521,6 +530,10 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
     <div class="section-head">
       <h2>Open Roles</h2>
       <p id="jobs-updated">Loading listings…</p>
+    </div>
+    <div class="job-search">
+      <input type="search" id="job-q" placeholder="Search job title or company" aria-label="Search job title or company">
+      <select id="job-source" aria-label="Source"><option value="">All sources</option></select>
     </div>
     <div class="filters" id="filters"></div>
     <div class="job-tabs" id="job-tabs"></div>
@@ -633,7 +646,7 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
       </div>
     </div>
 
-    <button class="btn btn-gold" style="width:100%; margin-top:18px;" onclick="applyFromDetail()">Apply for this role</button>
+    <div class="job-actions" id="detail-actions" style="margin-top:18px;"></div>
   </div>
 </div>
 
@@ -755,11 +768,12 @@ const CATEGORY_COLORS = {
 };
 
 let ALL_JOBS = [];
+let GROUPS = [];               // role groups, in display order
+let SAVED = null;              // job id -> stage when signed in, null when not
 let ACTIVE_FILTER = 'All';
 let ACTIVE_TAB = 1;            // 1-based; resets to 1 on filter/reload
 let VIEWING_HISTORY = false;
-const TAB_SIZE = 10;
-const MAX_TABS = 10;           // 10 tabs × 10 jobs matches the 100-job cap run.js writes
+const TAB_SIZE = 20;
 
 /* ---------- anonymous visitor id + local viewed/applied history ----------
    There's no candidate login on this site, so "previously interacted" jobs
@@ -806,7 +820,8 @@ let HISTORY = loadHistory();
 function trackInteraction(job, type) {
   const existing = HISTORY[job.id];
   if (existing?.status === 'applied' && type === 'viewed') return;
-  HISTORY[job.id] = { job, status: type, at: new Date().toISOString() };
+  const { description, ...slim } = job;          // keep browser storage small
+  HISTORY[job.id] = { job: slim, status: type, at: new Date().toISOString() };
   saveHistory();
   renderTabs();
 
@@ -857,25 +872,59 @@ async function syncHistoryFromBackend() {
 
 async function loadJobs() {
   try {
-    const res = await fetch('jobs.json', { cache: 'no-store' });
-    const data = await res.json();
-    // run.js already caps the published feed at 100, freshest first — this
-    // slice is a defensive backstop so the 10-tabs-of-10 layout holds even
-    // against a stale or hand-edited jobs.json.
-    ALL_JOBS = (data.jobs || []).filter(j => j.status !== 'closed').slice(0, 100);
+    // The database holds every source. jobs.json is the fallback, for when the
+    // database has not been filled yet or cannot be reached.
+    let data = null;
+    try {
+      const res = await fetch('/api/jobs');
+      if (res.ok) data = await res.json();
+    } catch { /* fall through to jobs.json */ }
+    if (!data?.jobs?.length) data = await (await fetch('jobs.json', { cache: 'no-store' })).json();
+
+    ALL_JOBS = (data.jobs || []).filter(j => j.status !== 'closed');
+    GROUPS = data.groups || [];
     const updated = data.generated_at ? new Date(data.generated_at).toLocaleDateString(undefined, { month:'long', day:'numeric', year:'numeric' }) : null;
-    document.getElementById('jobs-updated').textContent = updated
-      ? `${ALL_JOBS.length} open roles — last updated ${updated}`
-      : `${ALL_JOBS.length} open roles`;
+    document.getElementById('jobs-updated').textContent = `${ALL_JOBS.length} open roles` + (updated ? `, last updated ${updated}` : '');
+    const sources = [...new Set(ALL_JOBS.map(sourceName))].sort();
+    document.getElementById('job-source').innerHTML = '<option value="">All sources</option>' +
+      sources.map(s => `<option value="${escapeHtml(s)}">${escapeHtml(s)}</option>`).join('');
     renderFilters();
     ACTIVE_TAB = 1;
     VIEWING_HISTORY = false;
     renderTabs();
     renderJobs();
+    loadSaved();
   } catch (e) {
     document.getElementById('jobs-updated').textContent = 'Listings are temporarily unavailable.';
     document.getElementById('job-list').innerHTML = '<div class="job-empty">Check back shortly.</div>';
   }
+}
+
+const groupName = j => j.role_group || j.category || 'Other';
+const isBoardJob = j => j.apply_mode === 'external' || String(j.id).startsWith('agg:');
+const sourceName = j => isBoardJob(j) ? (j.source_label || j.source || 'Job board') : 'Company career pages';
+const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
+
+/** Which jobs a signed-in trainee has saved. Signed-out visitors get null. */
+async function loadSaved() {
+  try {
+    const res = await fetch('/api/me/saved');
+    if (!res.ok) return;
+    SAVED = Object.fromEntries((await res.json()).saved.map(s => [s.job_id, s.stage]));
+    renderJobs();
+  } catch { /* saving is a bonus, never blocks the board */ }
+}
+
+async function saveJob(id, stage) {
+  if (!SAVED) { location.href = 'trainee.html'; return; }
+  const res = await fetch('/api/me/saved', {
+    method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ job_id: id, stage }),
+  });
+  if (res.status === 401) { location.href = 'trainee.html'; return; }
+  if (!res.ok) { alert((await res.json()).error || 'That job could not be saved.'); return; }
+  SAVED[id] = stage || SAVED[id] || 'saved';
+  renderJobs();
+  if (currentDetailJob?.id === id) renderDetailActions(currentDetailJob);
 }
 
 /* Only ever shows testimonials an admin has approved — the API itself never
@@ -903,10 +952,11 @@ async function loadTestimonials() {
 }
 
 function renderFilters() {
-  const cats = ['All', ...new Set(ALL_JOBS.map(j => j.category || 'Other'))];
-  const el = document.getElementById('filters');
-  el.innerHTML = cats.map(c =>
-    `<button class="chip ${c === ACTIVE_FILTER ? 'active' : ''}" onclick="setFilter('${c.replace(/'/g,"\\'")}')">${c}</button>`
+  const present = new Set(ALL_JOBS.map(groupName));
+  const cats = ['All', ...GROUPS.filter(g => present.has(g)), ...[...present].filter(g => !GROUPS.includes(g) && g !== 'Other')];
+  if (present.has('Other')) cats.push('Other');
+  document.getElementById('filters').innerHTML = cats.map(c =>
+    `<button class="chip ${c === ACTIVE_FILTER ? 'active' : ''}" data-filter="${escapeHtml(c)}">${escapeHtml(c)}</button>`
   ).join('');
 }
 
@@ -920,22 +970,29 @@ function setFilter(cat) {
 }
 
 function currentFilteredList() {
-  return ACTIVE_FILTER === 'All' ? ALL_JOBS : ALL_JOBS.filter(j => (j.category || 'Other') === ACTIVE_FILTER);
+  const words = document.getElementById('job-q').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const source = document.getElementById('job-source').value;
+  return ALL_JOBS.filter(j => {
+    if (ACTIVE_FILTER !== 'All' && groupName(j) !== ACTIVE_FILTER) return false;
+    if (source && sourceName(j) !== source) return false;
+    const hay = `${j.title} ${j.company}`.toLowerCase();
+    return words.every(w => hay.includes(w));
+  });
 }
 
-/** 1–10 page tabs over the current filtered pool, plus a pinned "Previously
-    Viewed" tab. Tab count tracks the filtered list, capped at 10 — with the
-    100-job feed cap that's never more than 10 tabs of 10. */
+/** Page buttons around the current page, plus the pinned "Previously Viewed" tab. */
 function renderTabs() {
   const el = document.getElementById('job-tabs');
-  const list = currentFilteredList();
-  const tabCount = list.length ? Math.min(MAX_TABS, Math.ceil(list.length / TAB_SIZE)) : 0;
+  const tabCount = Math.ceil(currentFilteredList().length / TAB_SIZE);
   if (ACTIVE_TAB > tabCount) ACTIVE_TAB = Math.max(1, tabCount);
-
-  const numberTabs = Array.from({ length: tabCount }, (_, i) => {
-    const n = i + 1;
-    return `<button class="job-tab ${!VIEWING_HISTORY && n === ACTIVE_TAB ? 'active' : ''}" onclick="goToTab(${n})">${n}</button>`;
-  }).join('');
+  const pages = [];
+  for (let n = 1; n <= tabCount; n++) {
+    if (n === 1 || n === tabCount || Math.abs(n - ACTIVE_TAB) <= 2) pages.push(n);
+    else if (pages[pages.length - 1] !== '…') pages.push('…');
+  }
+  const numberTabs = pages.map(n => n === '…' ? '<span aria-hidden="true">…</span>' :
+    `<button class="job-tab ${!VIEWING_HISTORY && n === ACTIVE_TAB ? 'active' : ''}" onclick="goToTab(${n})" aria-label="Page ${n}">${n}</button>`
+  ).join('');
 
   const historyCount = Object.keys(HISTORY).length;
   const historyTab = `
@@ -978,22 +1035,69 @@ function renderJobs() {
   el.innerHTML = page.map(j => jobCardHtml(j, HISTORY[j.id]?.status)).join('');
 }
 
+/* Cards carry only the job's id. The job itself is looked up on click, so text
+   from a job posting never ends up inside a script. */
+const findJob = id => ALL_JOBS.find(j => j.id === id) || HISTORY[id]?.job;
+
+function sourceCredit(j) {
+  const url = safeUrl(j.apply_url);
+  if (!isBoardJob(j)) return '';
+  const name = escapeHtml(sourceName(j));
+  return `<span class="job-source">via ${url ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${name}</a>` : name}</span>`;
+}
+
+/* Board jobs open the board's own page, which their terms require. Company
+   jobs use BridgeDesk's own application form. */
+function applyButton(j, cls) {
+  const url = safeUrl(j.apply_url);
+  if (isBoardJob(j)) return url
+    ? `<a class="btn ${cls}" href="${escapeHtml(url)}" target="_blank" rel="noopener" data-act="visit">Apply on ${escapeHtml(sourceName(j))}</a>`
+    : '';
+  return `<button class="btn ${cls}" data-act="apply">Apply</button>`;
+}
+
+function saveButton(j, cls = '') {
+  const stage = SAVED?.[j.id];
+  return stage
+    ? `<a class="btn btn-ghost ${cls}" href="trainee.html">${stage === 'saved' ? 'Saved' : 'In My Jobs: ' + stage}</a>`
+    : `<button class="btn btn-ghost ${cls}" data-act="save">Save</button>`;
+}
+
 function jobCardHtml(j, status) {
   const c = CATEGORY_COLORS[j.category] || CATEGORY_COLORS.Other;
-  const badge = status ? `<span class="job-status-tag ${status}">${status === 'applied' ? 'Applied' : 'Viewed'}</span>` : '';
+  const badge = status ? `<span class="job-status-tag ${status === 'applied' ? 'applied' : 'viewed'}">${status === 'applied' ? 'Applied' : 'Viewed'}</span>` : '';
   return `
-    <div class="job">
+    <div class="job" data-id="${escapeHtml(j.id)}">
       ${badge}
       <div class="job-main">
-        <span class="job-tag" style="background:${c.bg};color:${c.fg};">${escapeHtml(j.category || 'Other')}</span>
-        <div class="job-title" onclick='openDetailModal(${JSON.stringify(j).replace(/'/g,"&#39;")})'>${escapeHtml(j.title)}</div>
+        <span class="job-tag" style="background:${c.bg};color:${c.fg};">${escapeHtml(groupName(j))}</span>
+        <button class="job-title" data-act="open">${escapeHtml(j.title)}</button>
         <div class="job-meta">
           <span>${escapeHtml(j.company)}</span>
           <span>${escapeHtml(j.location || 'Remote')}</span>
+          ${j.pay_text ? `<span class="job-pay">${escapeHtml(j.pay_text)}</span>` : ''}
+          ${sourceCredit(j)}
         </div>
       </div>
-      <button class="btn btn-primary btn-sm" onclick='openApplyModal(${JSON.stringify(j).replace(/'/g,"&#39;")})'>Apply</button>
+      <div class="job-actions">${applyButton(j, 'btn-primary btn-sm')}${saveButton(j, 'btn-sm')}</div>
     </div>`;
+}
+
+function onJobAction(e) {
+  const el = e.target.closest('[data-act]');
+  const id = el?.closest('[data-id]')?.dataset.id;
+  const job = id && findJob(id);
+  if (!job) return;
+  if (el.dataset.act === 'open') openDetailModal(job);
+  if (el.dataset.act === 'apply') { closeModal('detail-overlay'); openApplyModal(job); }
+  if (el.dataset.act === 'save') saveJob(job.id);
+  if (el.dataset.act === 'visit') { trackInteraction(job, 'viewed'); if (!VIEWING_HISTORY) renderJobs(); }
+}
+document.getElementById('job-list').addEventListener('click', onJobAction);
+document.getElementById('detail-actions').addEventListener('click', onJobAction);
+document.getElementById('filters').addEventListener('click', e => { const c = e.target.closest('[data-filter]'); if (c) setFilter(c.dataset.filter); });
+for (const [id, ev] of [['job-q', 'input'], ['job-source', 'change']]) {
+  document.getElementById(id).addEventListener(ev, () => { ACTIVE_TAB = 1; VIEWING_HISTORY = false; renderTabs(); renderJobs(); });
 }
 
 function escapeHtml(s) {
@@ -1025,26 +1129,38 @@ const DNA_DIMENSIONS = [
   { key: 'communication_load', label: 'Communication Load', low: 'Independent', high: 'Collaborative' },
 ];
 
-function openDetailModal(job) {
+function renderDetailActions(job) {
+  const el = document.getElementById('detail-actions');
+  el.dataset.id = job.id;
+  el.innerHTML = applyButton(job, 'btn-gold') + saveButton(job);
+}
+
+async function openDetailModal(job) {
   currentDetailJob = job;
+  renderDetailActions(job);
   const c = CATEGORY_COLORS[job.category] || CATEGORY_COLORS.Other;
   const cat = document.getElementById('detail-category');
-  cat.textContent = job.category || 'Other';
+  cat.textContent = groupName(job);
   cat.style.background = c.bg; cat.style.color = c.fg;
   document.getElementById('detail-title').textContent = job.title;
-  document.getElementById('detail-meta').textContent = `${job.company} • ${job.location || 'Remote'}`;
-  document.getElementById('detail-description').textContent = job.description || job.summary || 'No description was captured for this posting — see the original listing for full details.';
+  document.getElementById('detail-meta').innerHTML =
+    [job.company, job.location || 'Remote', job.pay_text].filter(Boolean).map(escapeHtml).join(' • ') + (isBoardJob(job) ? '<br>' + sourceCredit(job) : '');
+  const descEl = document.getElementById('detail-description');
+  const NO_DESC = 'No description was captured for this posting. See the original listing for full details.';
+  descEl.textContent = job.description || 'Loading the description…';
   document.getElementById('detail-overlay').classList.add('open');
   trackInteraction(job, 'viewed');
   if (!VIEWING_HISTORY) renderJobs();
 
+  if (!job.description) {
+    try {
+      const res = await fetch('/api/job?id=' + encodeURIComponent(job.id));
+      if (res.ok) Object.assign(job, { description: (await res.json()).job.description });
+    } catch { /* shown as missing below */ }
+    if (currentDetailJob !== job) return;       // they opened another job meanwhile
+    descEl.textContent = job.description || job.summary || NO_DESC;
+  }
   fetchRoleDNA(job);
-}
-
-function applyFromDetail() {
-  if (!currentDetailJob) return;
-  closeModal('detail-overlay');
-  openApplyModal(currentDetailJob);
 }
 
 async function fetchRoleDNA(job) {
@@ -1158,7 +1274,7 @@ document.getElementById('apply-form').addEventListener('submit', async (e) => {
     if (!res.ok) throw new Error(data.error || 'Something went wrong.');
     msg.textContent = `Application sent! Reference: ${data.ref}`;
     msg.className = 'form-msg show ok';
-    if (currentApplyJob) { trackInteraction(currentApplyJob, 'applied'); renderJobs(); }
+    if (currentApplyJob) { trackInteraction(currentApplyJob, 'applied'); if (SAVED) saveJob(currentApplyJob.id, 'applied'); renderJobs(); }
     e.target.reset();
   } catch (err) {
     msg.textContent = err.message;

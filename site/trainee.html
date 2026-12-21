@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>My Jobs | BridgeDesk</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#FFFCF0; --cream-deep:#F6F3FF; --paper:#FFFFFF; --navy:#0f1b4d; --heading:#182a7a;
+  --blue:#2545D3; --purple:#5B3FC4; --gold:#F5B915;
+  --ink:#16214F; --ink-soft:#434D74; --ink-dim:#5F6890; --line:#E2DCF7; --red:#A4432F;
+}
+*{box-sizing:border-box;}
+[hidden]{display:none !important;}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 16px/1.5 'Inter',sans-serif;-webkit-font-smoothing:antialiased;}
+h1,h2,h3{font-family:'Fraunces',serif;font-weight:600;color:var(--heading);line-height:1.2;margin:0;}
+h1{font-size:30px;} h2{font-size:22px;}
+p{margin:0;}
+a{color:var(--blue);}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+header{background:var(--navy);border-bottom:3px solid var(--gold);}
+.bar{max-width:920px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;}
+.brand{font:600 20px 'Fraunces',serif;color:#fff;text-decoration:none;}
+.bar nav{display:flex;align-items:center;gap:18px;font-size:14.5px;}
+.bar nav a,.bar nav button{color:#e8edff;background:none;border:0;padding:6px 0;font:inherit;cursor:pointer;text-decoration:none;}
+.bar nav a:hover,.bar nav button:hover{color:#ffd24d;}
+main{max-width:920px;margin:0 auto;padding:36px 20px 72px;}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 18px;border-radius:10px;border:1px solid transparent;font:600 14.5px 'Inter',sans-serif;cursor:pointer;text-decoration:none;}
+.btn-main{background:var(--gold);color:var(--navy);}
+.btn-line{background:var(--paper);border-color:#b9c6ff;color:var(--blue);}
+.btn-text{background:none;color:var(--ink-dim);padding-inline:8px;}
+.btn:disabled{opacity:.55;cursor:default;}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px;}
+#signin{max-width:440px;margin:24px auto;display:grid;gap:18px;}
+#signin p{color:var(--ink-soft);}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:6px;}
+.hint{font-size:13.5px;color:var(--ink-dim);margin-top:5px;}
+input,select,textarea{width:100%;min-height:44px;padding:10px 12px;border:1px solid #cfc7ee;border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;}
+textarea{min-height:68px;resize:vertical;}
+.msg{padding:12px 14px;border-radius:10px;background:var(--cream-deep);font-size:15px;}
+.msg.bad{background:#fbeae5;color:var(--red);}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:22px 0 24px;overflow-x:auto;}
+.tabs button{background:none;border:0;border-bottom:3px solid transparent;padding:12px 14px;font:600 15px 'Inter',sans-serif;color:var(--ink-dim);cursor:pointer;white-space:nowrap;}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--gold);}
+.list{display:grid;gap:14px;}
+.job{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:12px;}
+.job h3{font:600 17px/1.35 'Inter',sans-serif;color:var(--ink);overflow-wrap:anywhere;}
+.top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;}
+.meta{color:var(--ink-soft);font-size:14.5px;margin-top:3px;overflow-wrap:anywhere;}
+.score{font-weight:700;color:var(--purple);white-space:nowrap;font-variant-numeric:tabular-nums;}
+.why{margin:0;padding-left:18px;font-size:14.5px;color:var(--ink-soft);}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center;}
+.track{display:grid;grid-template-columns:180px 1fr;gap:12px;}
+.closed{color:var(--red);font-weight:600;}
+.empty{padding:36px 20px;text-align:center;color:var(--ink-soft);display:grid;gap:14px;justify-items:center;}
+form.profile{display:grid;gap:20px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+fieldset{border:0;padding:0;margin:0;}
+legend{font-weight:600;font-size:14px;padding:0;margin-bottom:8px;}
+.picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 16px;}
+.picks label{display:flex;align-items:center;gap:10px;font-weight:500;font-size:15px;margin:0;min-height:40px;cursor:pointer;}
+.picks input{width:20px;height:20px;min-height:0;flex:none;accent-color:var(--blue);}
+@media (max-width:600px){.two,.track{grid-template-columns:1fr;} main{padding-top:26px;} h1{font-size:26px;} .panel{padding:20px;}}
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="/">BridgeDesk</a>
+    <nav><a href="/#jobs">Browse jobs</a><button id="signout" hidden>Sign out</button></nav>
+  </div>
+</header>
+<main>
+  <p id="loading">Loading…</p>
+
+  <section id="signin" class="panel" hidden>
+    <div><h1>Sign in to My Jobs</h1></div>
+    <p>Save jobs, track your applications and see roles that suit you. We'll email you a link, so there's no password.</p>
+    <div id="signin-msg" class="msg" role="status" hidden></div>
+    <form id="email-form">
+      <label for="email">Email address</label>
+      <input id="email" type="email" autocomplete="email" required>
+      <p class="hint">If you've joined our talent pool, use the same email.</p>
+      <button class="btn btn-main" style="width:100%;margin-top:16px;">Email me a sign-in link</button>
+    </form>
+    <button id="confirm" class="btn btn-main" hidden>Sign in</button>
+  </section>
+
+  <section id="app" hidden>
+    <h1 id="hello">My Jobs</h1>
+    <div class="tabs" role="tablist">
+      <button role="tab" data-tab="matches" id="t-matches" aria-controls="view">Matches</button>
+      <button role="tab" data-tab="saved" id="t-saved" aria-controls="view">My applications</button>
+      <button role="tab" data-tab="profile" id="t-profile" aria-controls="view">Profile</button>
+    </div>
+    <div id="view" role="tabpanel"></div>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, m => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[m]));
+const link = u => /^https?:\/\//i.test(u || '') ? esc(u) : '';
+const STAGES = { saved:'Saved', applied:'Applied', interview:'Interview', hired:'Hired', rejected:'Not selected' };
+let me = null, tab = 'matches';
+
+async function api(path, body) {
+  const res = await fetch(path, body ? { method:'POST', headers:{ 'content-type':'application/json' }, body: JSON.stringify(body) } : { cache:'no-store' });
+  const data = await res.json().catch(() => ({}));
+  if (res.status === 401 && me) { me = null; showSignIn('You have been signed out. Please sign in again.'); }
+  if (!res.ok) throw Object.assign(new Error(data.error || 'Something went wrong. Please try again.'), { status: res.status });
+  return data;
+}
+
+/* ---------- sign-in ---------- */
+function note(text, bad) { $('signin-msg').textContent = text; $('signin-msg').className = 'msg' + (bad ? ' bad' : ''); $('signin-msg').hidden = !text; }
+function showSignIn(text, bad) {
+  $('loading').hidden = true; $('app').hidden = true; $('signout').hidden = true; $('signin').hidden = false;
+  $('confirm').hidden = true; $('email-form').hidden = false;
+  note(text || '', bad);
+}
+
+$('email-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = e.target.querySelector('button'); btn.disabled = true;
+  try {
+    await api('/api/auth/request', { email: $('email').value });
+    note(`Check ${$('email').value} for your link. It works once and expires in 15 minutes. If it isn't there, look in your spam folder.`);
+    e.target.hidden = true;
+  } catch (err) { note(err.message, true); }
+  btn.disabled = false;
+});
+
+/* The link needs one tap to finish. Some email apps open links in advance to
+   scan them, and that would otherwise use the link up. */
+function confirmLink(token) {
+  showSignIn('Your link is ready.');
+  $('email-form').hidden = true; $('confirm').hidden = false; $('confirm').focus();
+  $('confirm').onclick = async () => {
+    $('confirm').disabled = true;
+    try { await api('/api/auth/verify', { token }); await start(); }
+    catch (err) { showSignIn(err.message, true); }
+    $('confirm').disabled = false;
+  };
+}
+
+$('signout').addEventListener('click', async () => { me = null; await api('/api/auth/logout', {}).catch(() => {}); showSignIn('You are signed out.'); });
+
+async function start() {
+  try { me = await api('/api/me'); }
+  catch (err) { showSignIn(err.status === 401 ? '' : err.message, err.status !== 401); return; }
+  $('loading').hidden = true; $('signin').hidden = true; $('app').hidden = false; $('signout').hidden = false;
+  $('hello').textContent = me.name ? `Hi, ${me.name.split(' ')[0]}` : 'My Jobs';
+  open(me.preferred_groups.length || me.skills ? 'matches' : 'profile');
+}
+
+/* ---------- tabs ---------- */
+document.querySelector('.tabs').addEventListener('click', e => { const t = e.target.closest('[data-tab]'); if (t) open(t.dataset.tab); });
+async function open(name) {
+  tab = name;
+  document.querySelectorAll('[data-tab]').forEach(t => t.setAttribute('aria-selected', t.dataset.tab === name));
+  $('view').setAttribute('aria-labelledby', 't-' + name);
+  if (name === 'profile') return renderProfile();
+  $('view').innerHTML = '<p>Loading…</p>';
+  try {
+    const data = await api(name === 'matches' ? '/api/me/matches' : '/api/me/saved');
+    if (tab === name) name === 'matches' ? renderMatches(data) : renderSaved(data.saved);
+  } catch (err) { if (me) $('view').innerHTML = `<p class="msg bad">${esc(err.message)}</p>`; }
+}
+
+const applyLink = j => !link(j.apply_url) ? '' : j.apply_mode === 'bridgedesk'
+  ? '<a class="btn btn-main" href="/#jobs">Apply on the job board</a>'
+  : `<a class="btn btn-main" href="${link(j.apply_url)}" target="_blank" rel="noopener">Apply on ${esc(j.source_label || 'the original site')}</a>`;
+const credit = j => j.source_label && j.apply_mode !== 'bridgedesk' ? ` · via <a href="${link(j.apply_url)}" target="_blank" rel="noopener">${esc(j.source_label)}</a>` : '';
+
+function renderMatches({ matches, needs_profile }) {
+  if (needs_profile) { $('view').innerHTML = '<div class="panel empty"><p>Choose the roles you want and we\'ll suggest jobs.</p><button class="btn btn-main" data-go="profile">Choose my roles</button></div>'; return; }
+  if (!matches.length) { $('view').innerHTML = '<div class="panel empty"><p>Nothing fits your profile today. New jobs arrive every morning, or you can add more roles.</p><button class="btn btn-line" data-go="profile">Edit my profile</button></div>'; return; }
+  $('view').innerHTML = `<div class="list">${matches.map(j => `
+    <article class="job" data-id="${esc(j.id)}">
+      <div class="top">
+        <div><h3>${esc(j.title)}</h3><p class="meta">${[j.company, j.location, j.pay_text].filter(Boolean).map(esc).join(' · ')}${credit(j)}</p></div>
+        <span class="score">${j.score}% fit</span>
+      </div>
+      <ul class="why">${String(j.rationale || '').split('; ').map(r => `<li>${esc(r.replace(/ \(\+\d+\)$/, ''))}</li>`).join('')}</ul>
+      <div class="actions">
+        ${applyLink(j)}
+        ${j.stage ? `<span class="meta">${STAGES[j.stage]} in My applications</span>` : '<button class="btn btn-line" data-do="save">Save</button><button class="btn btn-line" data-do="applied">I applied</button>'}
+        <button class="btn btn-text" data-do="dismiss">Not for me</button>
+      </div>
+    </article>`).join('')}</div>`;
+}
+
+function renderSaved(rows) {
+  if (!rows.length) { $('view').innerHTML = '<div class="panel empty"><p>Jobs you save appear here, so you can track each application.</p><a class="btn btn-main" href="/#jobs">Browse jobs</a></div>'; return; }
+  $('view').innerHTML = `<div class="list">${rows.map((j, i) => `
+    <article class="job" data-id="${esc(j.job_id)}">
+      <div><h3>${esc(j.job_title)}</h3><p class="meta">${esc(j.company)}${credit(j)}${j.applied_at ? ' · applied ' + new Date(j.applied_at).toLocaleDateString() : ''}${j.job_status === 'closed' ? ' · <span class="closed">No longer open</span>' : ''}</p></div>
+      <div class="track">
+        <div><label for="s${i}">Stage</label><select id="s${i}" data-field="stage">${Object.entries(STAGES).map(([k, v]) => `<option value="${k}"${k === j.stage ? ' selected' : ''}>${v}</option>`).join('')}</select></div>
+        <div><label for="n${i}">Notes</label><textarea id="n${i}" data-field="notes" maxlength="2000">${esc(j.notes)}</textarea></div>
+      </div>
+      <div class="actions">${j.job_status === 'open' ? applyLink(j) : ''}<button class="btn btn-text" data-do="unsave">Remove</button><span class="meta" data-status role="status"></span></div>
+    </article>`).join('')}</div>`;
+}
+
+$('view').addEventListener('click', async e => {
+  const go = e.target.closest('[data-go]'); if (go) return open(go.dataset.go);
+  const btn = e.target.closest('[data-do]'); if (!btn) return;
+  const id = btn.closest('[data-id]').dataset.id, act = btn.dataset.do;
+  if (act === 'unsave' && !confirm('Remove this job and its notes?')) return;
+  btn.disabled = true;
+  try {
+    if (act === 'save') await api('/api/me/saved', { job_id: id });
+    if (act === 'applied') await api('/api/me/saved', { job_id: id, stage: 'applied' });
+    if (act === 'dismiss') await api('/api/me/dismiss', { job_id: id });
+    if (act === 'unsave') await api('/api/me/unsave', { job_id: id });
+    open(tab);
+  } catch (err) { btn.disabled = false; if (me) alert(err.message); }
+});
+
+/* Stage and notes save as soon as they change. */
+$('view').addEventListener('change', async e => {
+  const field = e.target.dataset.field; if (!field) return;
+  const card = e.target.closest('[data-id]'), status = card.querySelector('[data-status]');
+  status.textContent = 'Saving…';
+  try { await api('/api/me/saved', { job_id: card.dataset.id, [field]: e.target.value }); status.textContent = 'Saved'; }
+  catch (err) { status.textContent = err.message; }
+});
+
+function renderProfile() {
+  $('view').innerHTML = `<form class="profile panel">
+    <fieldset><legend>Roles you want</legend><div class="picks">${me.groups.map(g => `<label><input type="checkbox" name="g" value="${esc(g)}"${me.preferred_groups.includes(g) ? ' checked' : ''}>${esc(g)}</label>`).join('')}</div></fieldset>
+    <div><label for="p-skills">Skills and tools</label><input id="p-skills" value="${esc(me.skills)}" placeholder="Clio, QuickBooks, Canva"><p class="hint">Separate each one with a comma. We look for these words in job posts.</p></div>
+    <div class="two">
+      <div><label for="p-name">Name</label><input id="p-name" autocomplete="name" value="${esc(me.name)}"></div>
+      <div><label for="p-years">Years of experience</label><input id="p-years" inputmode="decimal" value="${esc(me.years_experience)}"></div>
+    </div>
+    <div><label for="p-tz">Hours you can work</label><input id="p-tz" value="${esc(me.timezone_overlap)}" placeholder="9am-5pm US Eastern"></div>
+    <div class="actions"><button class="btn btn-main">Save and see my matches</button><span class="meta" role="status"></span></div>
+    <p class="hint">Signed in as ${esc(me.email)}.${me.in_pool ? ' Your talent-pool profile is connected.' : ''}</p>
+  </form>`;
+  $('view').querySelector('form').addEventListener('submit', async e => {
+    e.preventDefault();
+    const status = e.target.querySelector('[role=status]');
+    const next = {
+      preferred_groups: [...e.target.querySelectorAll('[name=g]:checked')].map(c => c.value),
+      skills: $('p-skills').value, name: $('p-name').value, years_experience: $('p-years').value, timezone_overlap: $('p-tz').value,
+    };
+    status.textContent = 'Saving…';
+    try { await api('/api/me', next); Object.assign(me, next); $('hello').textContent = me.name ? `Hi, ${me.name.split(' ')[0]}` : 'My Jobs'; open('matches'); }
+    catch (err) { status.textContent = err.message; }
+  });
+}
+
+const token = location.hash.match(/^#signin=([\w-]+)$/)?.[1];
+if (token) { history.replaceState(null, '', location.pathname); confirmLink(token); } else start();
+</script>
+</body>
+</html>

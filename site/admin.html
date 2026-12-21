@@ -92,6 +92,8 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
       <div class="tab" data-tab="employers" onclick="switchTab('employers')">Employers <span class="count" id="count-employers">–</span></div>
       <div class="tab" data-tab="matches" onclick="switchTab('matches')">Matches <span class="count" id="count-matches">–</span></div>
       <div class="tab" data-tab="jobs" onclick="switchTab('jobs')">Jobs <span class="count" id="count-jobs">–</span></div>
+      <div class="tab" data-tab="sources" onclick="switchTab('sources')">Sources <span class="count" id="count-sources">–</span></div>
+      <div class="tab" data-tab="trainees" onclick="switchTab('trainees')">Trainees <span class="count" id="count-trainees">–</span></div>
       <div class="tab" data-tab="testimonials" onclick="switchTab('testimonials')">Testimonials <span class="count" id="count-testimonials">–</span></div>
     </div>
 
@@ -149,20 +151,30 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
 
     <!-- JOBS -->
     <div class="panel" id="panel-jobs">
-      <p class="note">Every role currently on the live job board — scraped daily from each company's own careers page. "Source" is which ATS it came from (Greenhouse, Lever, Workday, or a direct DOM scrape). Use "View Original Posting" to check a listing directly at the company.</p>
+      <p class="note">Every role currently on the live job board, collected daily from job boards and company career pages. Use "View Original Posting" to check a listing where it was posted.</p>
       <div class="toolbar">
         <input type="text" id="jobs-company-filter" placeholder="Filter by company" oninput="renderJobsTable()">
         <select id="jobs-category-filter" onchange="renderJobsTable()"><option value="">All categories</option></select>
         <select id="jobs-source-filter" onchange="renderJobsTable()">
           <option value="">All sources</option>
-          <option value="greenhouse">Greenhouse</option>
-          <option value="lever">Lever</option>
-          <option value="workday">Workday</option>
-          <option value="dom">DOM scrape</option>
         </select>
         <button class="refresh" onclick="loadJobs()">Refresh</button>
       </div>
       <div id="jobs-table"></div>
+    </div>
+
+    <!-- SOURCES -->
+    <div class="panel" id="panel-sources">
+      <p class="note">Where jobs come from. Turning a source off hides its jobs from the site within five minutes. Nothing is deleted.</p>
+      <div class="toolbar"><button class="refresh" onclick="loadSources()">Refresh</button></div>
+      <div id="sources-table"></div>
+    </div>
+
+    <!-- TRAINEES -->
+    <div class="panel" id="panel-trainees">
+      <p class="note">People who signed in with an emailed link. Blocking signs them out and stops new links. Their records stay.</p>
+      <div class="toolbar"><button class="refresh" onclick="loadTrainees()">Refresh</button></div>
+      <div id="trainees-table"></div>
     </div>
 
     <!-- TESTIMONIALS -->
@@ -225,11 +237,13 @@ function switchTab(name){
   if (name === 'employers') loadEmployers();
   if (name === 'matches') loadMatches();
   if (name === 'jobs') loadJobs();
+  if (name === 'sources') loadSources();
+  if (name === 'trainees') loadTrainees();
   if (name === 'testimonials') loadTestimonialsAdmin();
 }
 
 function loadAll(){
-  loadApplications(); loadPool(); loadEmployers(); loadMatches(); loadJobs(); loadTestimonialsAdmin();
+  loadApplications(); loadPool(); loadEmployers(); loadMatches(); loadJobs(); loadSources(); loadTrainees(); loadTestimonialsAdmin();
 }
 
 /* ---------- APPLICATIONS ---------- */
@@ -364,20 +378,19 @@ async function setMatchStatus(id, status){
 }
 
 /* ---------- JOBS ----------
-   Reads the same public site/jobs.json the job board itself reads — this is
-   a static file, not an admin API, so no auth header or backend change is
-   needed. Filtering (company/category/source) happens client-side against
-   the in-memory feed, same pattern as the public board's own filter chips. */
+   The same public list the job board uses, filtered in the browser. */
 let ALL_ADMIN_JOBS = [];
 async function loadJobs(){
   try {
-    const res = await fetch('jobs.json', { cache: 'no-store' });
-    const data = await res.json();
+    let res = await fetch('/api/jobs');
+    let data = res.ok ? await res.json() : null;
+    if (!data?.jobs?.length) data = await (await fetch('jobs.json', { cache: 'no-store' })).json();
     ALL_ADMIN_JOBS = data.jobs || (Array.isArray(data) ? data : []);
   } catch { ALL_ADMIN_JOBS = []; }
   populateJobsCategoryFilter();
   renderJobsTable();
 }
+const jobSource = (j) => j.source_key === 'companies' ? 'Company career pages' : (j.source_label || j.source || 'Unknown');
 function populateJobsCategoryFilter(){
   const sel = document.getElementById('jobs-category-filter');
   const current = sel.value;
@@ -385,6 +398,12 @@ function populateJobsCategoryFilter(){
   sel.innerHTML = '<option value="">All categories</option>' +
     cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
   if (cats.includes(current)) sel.value = current;
+
+  const src = document.getElementById('jobs-source-filter');
+  const chosen = src.value;
+  const names = [...new Set(ALL_ADMIN_JOBS.map(jobSource))].sort();
+  src.innerHTML = '<option value="">All sources</option>' + names.map(n => `<option value="${esc(n)}">${esc(n)}</option>`).join('');
+  if (names.includes(chosen)) src.value = chosen;
 }
 function renderJobsTable(){
   const companyFilter = document.getElementById('jobs-company-filter').value.trim().toLowerCase();
@@ -394,7 +413,7 @@ function renderJobsTable(){
   let rows = ALL_ADMIN_JOBS;
   if (companyFilter) rows = rows.filter(j => (j.company || '').toLowerCase().includes(companyFilter));
   if (categoryFilter) rows = rows.filter(j => (j.category || 'Other') === categoryFilter);
-  if (sourceFilter) rows = rows.filter(j => (j.source || '') === sourceFilter);
+  if (sourceFilter) rows = rows.filter(j => jobSource(j) === sourceFilter);
 
   document.getElementById('count-jobs').textContent = ALL_ADMIN_JOBS.length;
   const el = document.getElementById('jobs-table');
@@ -408,10 +427,57 @@ function renderJobsTable(){
       <td>${esc(j.company)}${j.segment ? `<br><span style="color:var(--ink-dim)">${esc(j.segment)}</span>` : ''}</td>
       <td>${esc(j.category) || 'Other'}</td>
       <td>${esc(j.location) || '—'}</td>
-      <td><span class="mono">${esc(j.source) || '—'}</span></td>
+      <td><span class="mono">${esc(jobSource(j))}</span></td>
       <td>${fmtDate(j.posted_at || j.scraped_at)}</td>
       <td>${j.apply_url ? `<a class="small" href="${esc(j.apply_url)}" target="_blank" rel="noopener">View Original Posting</a>` : '—'}</td>
     </tr>`).join('')}</tbody></table>`;
+}
+
+/* ---------- SOURCES ---------- */
+async function loadSources(){
+  const el = document.getElementById('sources-table');
+  const res = await fetch('/api/admin/sources', { headers: authHeaders() });
+  const data = await res.json();
+  if (!res.ok) { el.innerHTML = `<div class="empty">${esc(data.error)} Has the database upgrade been run?</div>`; return; }
+  document.getElementById('count-sources').textContent = data.sources.length;
+  el.innerHTML = `<table><thead><tr><th>Source</th><th>Open jobs</th><th>Last run</th><th>Result</th><th>On the site</th></tr></thead><tbody>${data.sources.map(s => `
+    <tr>
+      <td><strong>${esc(s.label)}</strong></td>
+      <td>${s.open_jobs}</td>
+      <td>${s.last_run_at ? new Date(s.last_run_at).toLocaleString() : 'Not yet'}</td>
+      <td>${esc(s.last_status) || '—'}${s.last_error ? `<br><span class="rationale">${esc(s.last_error)}</span>` : ''}</td>
+      <td><label><input type="checkbox" ${s.enabled ? 'checked' : ''} onchange="setSource('${esc(s.source_key)}', this)"> ${s.enabled ? 'On' : 'Off'}</label></td>
+    </tr>`).join('')}</tbody></table>`;
+}
+async function setSource(source_key, box){
+  const res = await fetch('/api/admin/sources', { method:'POST', headers: authHeaders(), body: JSON.stringify({ source_key, enabled: box.checked }) });
+  if (!res.ok) alert('That change was not saved.');
+  loadSources();
+}
+
+/* ---------- TRAINEES ---------- */
+async function loadTrainees(){
+  const el = document.getElementById('trainees-table');
+  const res = await fetch('/api/admin/trainees', { headers: authHeaders() });
+  const data = await res.json();
+  if (!res.ok) { el.innerHTML = `<div class="empty">${esc(data.error)} Has the database upgrade been run?</div>`; return; }
+  document.getElementById('count-trainees').textContent = data.trainees.length;
+  if (!data.trainees.length) { el.innerHTML = '<div class="empty">No trainees have signed in yet.</div>'; return; }
+  const groups = (t) => { try { return JSON.parse(t.preferred_groups).join(', '); } catch { return ''; } };
+  el.innerHTML = `<table><thead><tr><th>Trainee</th><th>Looking for</th><th>Tracked</th><th>Applied</th><th>At interview</th><th>Hired</th><th>Last sign-in</th><th></th></tr></thead><tbody>${data.trainees.map(t => `
+    <tr>
+      <td><strong>${esc(t.name || 'No name yet')}</strong><br><span class="mono">${esc(t.email)}</span>${t.pool_candidate_id ? '<br>In talent pool' : ''}</td>
+      <td>${esc(groups(t)) || '—'}</td>
+      <td>${t.tracked}</td><td>${t.applied || 0}</td><td>${t.interviews || 0}</td><td>${t.hired || 0}</td>
+      <td>${t.last_login_at ? new Date(t.last_login_at).toLocaleString() : '—'}</td>
+      <td><button class="small" onclick="setTrainee(${t.id}, '${t.status === 'blocked' ? 'active' : 'blocked'}')">${t.status === 'blocked' ? 'Unblock' : 'Block'}</button></td>
+    </tr>`).join('')}</tbody></table>`;
+}
+async function setTrainee(id, status){
+  if (status === 'blocked' && !confirm('Block this trainee and sign them out?')) return;
+  const res = await fetch('/api/admin/trainees', { method:'POST', headers: authHeaders(), body: JSON.stringify({ id, status }) });
+  if (!res.ok) alert('That change was not saved.');
+  loadTrainees();
 }
 
 /* ---------- TESTIMONIALS ---------- */

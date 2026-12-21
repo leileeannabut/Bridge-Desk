@@ -2,3 +2,8 @@ node_modules/
 .wrangler/
 .DS_Store
 *.log
+leads.sql
+jobs.sql
+
+# Database backups hold real people's details. This repo is public.
+backups/

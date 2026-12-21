@@ -20,6 +20,8 @@
  *   POST /api/admin/match        compute matches for one employer request (admin)
  *   GET  /api/admin/matches      list matches                      (admin)
  *   POST /api/admin/matches      update a match's status            (admin)
+ *   /api/jobs, /api/auth/*, /api/me/*, /api/admin/sources, /api/admin/trainees
+ *                                see trainees.js
  *   anything else                the static site
  *
  * There is no fee-agreement gate. An employer's confirmation screen hands
@@ -28,6 +30,8 @@
  * still serves normally and API calls that need it return a clear 503 rather
  * than crashing the page.
  */
+
+import { traineeRoutes } from './trainees.js';
 
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8' };
 
@@ -1022,9 +1026,12 @@ Respond with ONLY a JSON object — no markdown fences, no prose outside the JSO
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const { pathname } = new URL(request.url);
     const method = request.method;
+
+    const handled = await traineeRoutes(request, env, ctx, requireAdmin);
+    if (handled) return handled;
 
     if (pathname === '/api/click' && method === 'POST') return recordClick(request, env);
     if (pathname === '/api/history' && method === 'GET') return getHistory(request, env);

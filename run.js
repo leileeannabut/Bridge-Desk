@@ -3,7 +3,8 @@
  * run.js — job scraper
  * ---------------------------------------------------------------------------
  * Pulls open roles from company career pages and writes site/jobs.json beside
- * site/index.html, which the page reads directly. No database.
+ * site/index.html, plus jobs.sql, which the workflow loads into D1. The site
+ * reads D1 first and falls back to jobs.json.
  *
  *   node run.js                          # every company with a known method
  *   node run.js --hub=legal              # one hub
@@ -21,6 +22,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { COMPANIES } from './config.js';
+import { groupOf } from './roles.js';
 
 /* ---- options -------------------------------------------------------------- */
 const args = Object.fromEntries(process.argv.slice(2).map((a) => {
@@ -29,6 +31,7 @@ const args = Object.fromEntries(process.argv.slice(2).map((a) => {
 }));
 
 const OUT = args.out || 'site/jobs.json';
+const RUN_AT = new Date().toISOString();   // one timestamp for the whole run
 const TIMEOUT_MS = 20000;
 const CONCURRENCY = 4;          // polite: four career sites at a time, not 123
 const DELAY_MS = 350;           // between batches
@@ -166,16 +169,21 @@ function parseComp(text) {
  */
 function categorise(title = '') {
   const t = title.toLowerCase();
-  if (/\b(legal assistant|paralegal|legal secretary|contracts? (assistant|coordinator|admin))\b/.test(t)) return 'Legal Assistant';
-  if (/\b(executive assistant|\bea\b|chief of staff|assistant to the (ceo|founder|president|cfo|coo|cto))\b/.test(t)) return 'Executive Assistant';
-  if (/\b(personal assistant|\bpa\b|household|family assistant|lifestyle (assistant|manager))\b/.test(t)) return 'Personal Assistant';
+  if (/\b(legal assistant|paralegal|legal secretary|legal (virtual |intake |admin(istrative)? )?(assistant|specialist|coordinator)|intake (specialist|coordinator)|contracts? (assistant|coordinator|admin))\b/.test(t)) return 'Legal Assistant';
+  if (/\b(executive (virtual )?assistant|\bea\b|chief of staff|assistant to the (ceo|founder|president|cfo|coo|cto))\b/.test(t)) return 'Executive Assistant';
+  if (/\b(personal (virtual )?assistant|\bpa\b|household|family assistant|lifestyle (assistant|manager))\b/.test(t)) return 'Personal Assistant';
   if (/\b(administrative assistant|admin assistant|admin(istrative)? (associate|coordinator|support)|office (assistant|coordinator|manager))\b/.test(t)) return 'Administrative Assistant';
+  if (/\b(recruiter|recruit(ing|ment)|talent acquisition|talent sourc\w*|sourcer)\b/.test(t)) return 'Recruitment';
+  // "AI trainer" work is data labelling, not a training role.
+  if (/\b(trainer|training (assistant|coordinator|specialist|associate|facilitator|manager)|learning (and|&) development|instructional designer|onboarding (specialist|coordinator))\b/.test(t)
+    && !/\b(ai|llm|model|data)\b/.test(t)) return 'Training';
+  if (/\b(sales (support|assistant|coordinator|admin\w*|operations (assistant|coordinator|specialist|associate))|crm (assistant|specialist|coordinator))\b/.test(t)) return 'Sales Support';
   if (/\b(social media (manager|assistant|coordinator|specialist|strategist))\b/.test(t)) return 'Social Media Manager';
   if (/\b(graphic designer|graphic artist|visual designer)\b/.test(t)) return 'Graphic Designer';
   if (/\b(content writer|content creator|copywriter|blog writer)\b/.test(t)) return 'Content Writer';
-  if (/\b(customer (support|service) (assistant|associate|specialist|representative|agent|coordinator)|customer success (assistant|associate))\b/.test(t)) return 'Customer Support';
+  if (/\b(customer (support|service) (assistant|associate|specialist|representative|agent|coordinator)|customer success (assistant|associate|specialist)|(client|member) (services?|support|success|care) (coordinator|specialist|associate|representative))\b/.test(t)) return 'Customer Support';
   if (/\b(data entry (clerk|specialist|assistant|associate|operator))\b/.test(t)) return 'Data Entry Specialist';
-  if (/\b(bookkeeper|bookkeeping (assistant|associate|clerk))\b/.test(t)) return 'Bookkeeping Assistant';
+  if (/\b(bookkeeper|bookkeeping|accounting (assistant|clerk)|accounts (payable|receivable))\b/.test(t)) return 'Bookkeeping Assistant';
   if (/\b(seo (specialist|assistant|associate))\b/.test(t)) return 'SEO Specialist';
   if (/\b(email marketing (assistant|specialist|coordinator))\b/.test(t)) return 'Email Marketing Specialist';
   if (/\b((e-?commerce|amazon) (assistant|specialist|coordinator|virtual assistant))\b/.test(t)) return 'E-commerce Assistant';
@@ -186,7 +194,7 @@ function categorise(title = '') {
   if (/\bproject coordinator\b/.test(t)) return 'Project Coordinator';
   if (/\bpodcast (manager|editor|producer)\b/.test(t)) return 'Podcast Manager';
   if (/\blead generation (specialist|assistant)\b/.test(t)) return 'Lead Generation Specialist';
-  if (/\b(virtual assistant|\bva\b|operations? (assistant|coordinator))\b/.test(t)) return 'Virtual Assistant';
+  if (/\b(virtual ([a-z&\/-]+ ){0,3}(assistant|coordinator)|(?<!,\s)va|operations? (assistant|coordinator))\b/.test(t)) return 'Virtual Assistant';
   return 'Other';
 }
 
@@ -227,8 +235,9 @@ const NICHE_TITLES = /\b(virtual assistant|\bva\b|executive assistant|\bea\b|per
  */
 function isAssistantRole(title = '') {
   const t = title.toLowerCase();
-  if (!NICHE_TITLES.test(t)) return false;
-  const exclude = /\b(account executive|software engineer|(?:senior |staff |principal )?(?:backend|frontend|full[- ]?stack) developer|product designer|ux designer|ui designer|recruiter|recruiting|data scientist|business analyst|financial analyst|product manager)\b/;
+  // Anything categorise() recognises belongs here, so the two cannot drift.
+  if (!NICHE_TITLES.test(t) && categorise(title) === 'Other') return false;
+  const exclude = /\b(account executive|software engineer|(?:senior |staff |principal )?(?:backend|frontend|full[- ]?stack) developer|product designer|ux designer|ui designer|data scientist|business analyst|financial analyst|product manager)\b/;
   if (exclude.test(t)) return false;
   return true;
 }
@@ -346,6 +355,65 @@ function leadsSql(jobs) {
     return `insert into job_leads (${cols.join(', ')}) values (${values.map(sqlValue).join(', ')}) ` +
       `on conflict(job_id) do update set ${update};`;
   }).join('\n') + '\n';
+}
+
+/**
+ * The jobs table, as SQL the workflow loads into D1.
+ *
+ * Closing rules: a company job closes when its company was read successfully
+ * and the job was not there. Board feeds only show recent posts, so a board job
+ * closes at its expiry date, or after 14 days without being seen.
+ */
+function jobsSql(jobs) {
+  const cols = ['job_id', 'source_key', 'source_label', 'source_rank', 'company_id', 'title', 'company', 'category',
+    'role_group', 'hub', 'segment', 'level', 'location', 'offshore_scope', 'employment_type', 'comp_min', 'comp_max',
+    'pay_text', 'summary', 'description', 'apply_url', 'apply_mode', 'dedupe_key', 'posted_at', 'expires_at',
+    'first_seen_at', 'last_seen_at'];
+  const update = cols.filter((c) => c !== 'job_id' && c !== 'first_seen_at')
+    .map((c) => `${c}=excluded.${c}`).join(', ') + ", status='open', closed_at=null";
+  const now = sqlValue(RUN_AT);
+  const lines = jobs.filter((j) => /^https?:\/\//i.test(j.apply_url || '')).map((j) => {
+    const values = [j.id, j.source_key, j.source_label, rankOf(j), j.company_id, j.title, j.company, j.category,
+      j.role_group, j.hub, j.segment, j.level, j.location, j.offshore_scope, j.employment_type, j.comp_min, j.comp_max,
+      j.pay_text, j.summary, String(j.description || '').slice(0, 8000), j.apply_url, j.apply_mode, dedupeKey(j),
+      j.posted_at, j.expires_at, RUN_AT, RUN_AT];
+    return `insert into jobs (${cols.join(', ')}) values (${values.map(sqlValue).join(', ')}) ` +
+      `on conflict(job_id) do update set ${update};`;
+  });
+
+  const close = `update jobs set status='closed', closed_at=${now} where status='open'`;
+  const readOk = okResults.map((r) => sqlValue(r.company.id));
+  for (let i = 0; i < readOk.length; i += 50) {
+    lines.push(`${close} and source_key='companies' and last_seen_at < ${now} and company_id in (${readOk.slice(i, i + 50).join(', ')});`);
+  }
+  lines.push(`${close} and expires_at < ${now};`);
+  lines.push(`${close} and last_seen_at < ${sqlValue(new Date(Date.parse(RUN_AT) - 14 * 864e5).toISOString())};`);
+  // The same job already stored from a lower-ranked source.
+  lines.push(`${close} and exists (select 1 from jobs d where d.dedupe_key = jobs.dedupe_key and d.status='open' ` +
+    `and (d.source_rank < jobs.source_rank or (d.source_rank = jobs.source_rank and d.last_seen_at > jobs.last_seen_at)));`);
+
+  const runs = aggregatorResults.map((r) => ({
+    key: r.key, label: r.label, found: r.found || 0, kept: r.jobs.length,
+    status: !r.ok ? 'failed' : r.warning ? 'partial' : 'ok', error: r.ok ? r.warning : r.reason,
+  }));
+  if (results.length) {
+    runs.push({
+      key: 'companies', label: 'Company career pages',
+      found: okResults.reduce((n, r) => n + (r.found || 0), 0),
+      kept: okResults.reduce((n, r) => n + r.jobs.length, 0),
+      status: !okResults.length ? 'failed' : failed.length ? 'partial' : 'ok',
+      error: failed.length ? `${failed.length} could not be read: ${failed.map((r) => r.company.name).join(', ')}`.slice(0, 500) : null,
+    });
+  }
+  for (const r of runs) {
+    const v = [r.key, r.label, RUN_AT, r.status, r.error, r.kept].map(sqlValue).join(', ');
+    lines.push(`insert into job_sources (source_key, label, last_run_at, last_status, last_error, last_kept) values (${v}) ` +
+      `on conflict(source_key) do update set last_run_at=excluded.last_run_at, last_status=excluded.last_status, ` +
+      `last_error=excluded.last_error, last_kept=excluded.last_kept;`);
+    lines.push(`insert into scrape_runs (source_key, run_at, status, found, kept, error) values (` +
+      [r.key, RUN_AT, r.status, r.found, r.kept, r.error].map(sqlValue).join(', ') + ');');
+  }
+  return lines.join('\n') + '\n';
 }
 
 /* ==========================================================================
@@ -763,6 +831,7 @@ function normalise(raw, company) {
     company_id: company.id,
     priority: company.priority === true,
     category: categorise(raw.title),
+    role_group: groupOf(categorise(raw.title)),
     segment: segmentOf(company),
     level: levelOf(raw.title),
     location: String(raw.location || 'Remote').trim(),
@@ -775,9 +844,14 @@ function normalise(raw, company) {
     summary: summarise(description) || `${raw.title} at ${company.name}.`,
     description,
     apply_url: raw.url,
+    apply_mode: 'bridgedesk',
     source: company.method,
+    source_key: 'companies',
+    source_label: company.name,
+    pay_text: raw.payText || null,
     posted_at: raw.postedAt,
-    scraped_at: new Date().toISOString(),
+    expires_at: raw.expiresAt || null,
+    scraped_at: RUN_AT,
     status: 'open',
   };
 }
@@ -803,7 +877,7 @@ async function scrapeOne(company) {
       .map((j) => ({ ...j, offshoreScope: offshoreScope(j.location, j.description) }))
       .filter((j) => j.offshoreScope);
     const dropped = usable.length - offshore.length;
-    return { company, ok: true, jobs: offshore.map((j) => normalise(j, company)), dropped };
+    return { company, ok: true, jobs: offshore.map((j) => normalise(j, company)), dropped, found: usable.length };
   } catch (err) {
     return { company, ok: false, reason: err.message, jobs: [] };
   }
@@ -890,17 +964,112 @@ async function scrapeWeWorkRemotely() {
   // The assistant-role filter re-checks every title regardless — these are
   // just where it's worth looking, not a substitute for that check.
   const FEEDS = [
+    'https://weworkremotely.com/remote-jobs.rss',
     'https://weworkremotely.com/categories/all-other-remote-jobs.rss',
     'https://weworkremotely.com/categories/remote-management-and-finance-jobs.rss',
     'https://weworkremotely.com/categories/remote-customer-support-jobs.rss',
   ];
-  const jobs = [];
+  const byId = new Map();
+  const errors = [];
   for (const url of FEEDS) {
-    const res = await get(url, { headers: { Accept: 'application/rss+xml, text/xml, */*' } });
-    if (!res.ok) throw new Error('HTTP ' + res.status + ' (' + url + ')');
-    jobs.push(...parseWWRFeed(await res.text()));
+    try {
+      const res = await get(url, { headers: { Accept: 'application/rss+xml, text/xml, */*' } });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      for (const j of parseWWRFeed(await res.text())) byId.set(j.sourceId, j);
+    } catch (err) { errors.push(url.split('/').pop() + ': ' + err.message); }
   }
-  return jobs;
+  return finishFeed([...byId.values()], errors);
+}
+
+/** Some requests failing is partial success. All of them failing is a failure. */
+function finishFeed(jobs, errors) {
+  if (!jobs.length && errors.length) throw new Error(errors.join('; ').slice(0, 300));
+  return Object.assign(jobs, { warning: errors.join('; ').slice(0, 300) || null });
+}
+
+/**
+ * Pay as the board states it. Annual USD also fills comp_min/comp_max; any
+ * other currency or period is kept as text rather than converted, because
+ * "$5 an hour" must never show up as a $5,000 salary.
+ */
+function payOf(min, max, period, currency) {
+  const num = (v) => (typeof v === 'number' && v > 0 ? v : null);
+  const lo = num(min) ?? num(max), hi = num(max) ?? num(min);
+  if (lo == null) return { min: null, max: null, payText: null };
+  const unit = { hourly: 'hour', daily: 'day', weekly: 'week', fortnightly: 'two weeks', monthly: 'month', annual: 'year', yearly: 'year' }[
+    String(period || 'annual').toLowerCase()] || String(period);
+  const cur = currency || 'USD';
+  const n = (v) => v.toLocaleString('en-US', { maximumFractionDigits: 2 });
+  const annualUsd = unit === 'year' && cur === 'USD' && lo >= 1000;
+  return {
+    min: annualUsd ? Math.round(lo) : null,
+    max: annualUsd ? Math.round(hi) : null,
+    payText: `${cur} ${n(lo)}${hi !== lo ? '-' + n(hi) : ''} / ${unit}`,
+  };
+}
+
+const unixIso = (v) => (Number(v) > 0 ? new Date(Number(v) * 1000).toISOString() : null);
+const dateIso = (v) => { const d = v ? new Date(v) : null; return d && !isNaN(d) ? d.toISOString() : null; };
+
+/**
+ * Himalayas — free public API that allows display on your own job board.
+ * Terms: https://himalayas.app/terms#api. Apply must use applicationLink
+ * unchanged, Himalayas is credited, expired jobs come down, and the data is
+ * not passed on as a feed. That is why these jobs go to D1 only and never into
+ * site/jobs.json, which is a public file in a public repository.
+ *
+ * country=PH returns roles open to the Philippines, worldwide ones included.
+ * HIMALAYAS_API_KEY is optional; a free key raises the request limit.
+ */
+const HIMALAYAS_SEARCHES = [
+  'virtual assistant', 'executive assistant', 'personal assistant', 'administrative assistant',
+  'data entry', 'legal assistant', 'paralegal', 'legal intake', 'customer support',
+  'customer service representative', 'bookkeeper', 'social media', 'copywriter', 'content writer',
+  'sales support', 'appointment setter', 'lead generation', 'recruiter', 'recruitment assistant',
+  'training coordinator', 'project coordinator', 'operations assistant',
+];
+const HIMALAYAS_PAGES = 3;      // 20 jobs a page, newest first
+
+async function scrapeHimalayas() {
+  const byId = new Map();
+  const errors = [];
+  const headers = { 'User-Agent': 'BridgeDesk job board', Accept: 'application/json' };
+  if (process.env.HIMALAYAS_API_KEY) headers.Authorization = `Bearer ${process.env.HIMALAYAS_API_KEY}`;
+
+  search: for (const q of HIMALAYAS_SEARCHES) {
+    for (let page = 1; page <= HIMALAYAS_PAGES; page++) {
+      const url = 'https://himalayas.app/jobs/api/search?' +
+        new URLSearchParams({ q, country: 'PH', ai_training: 'hide', sort: 'recent', page });
+      try {
+        const res = await get(url, { headers });
+        // Over the limit: stop here and keep what we have, rather than push on.
+        if (res.status === 429) { errors.push(`request limit reached at "${q}"`); break search; }
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const jobs = (await res.json()).jobs;
+        if (!Array.isArray(jobs)) throw new Error('no jobs array');
+        if (!jobs.length) break;
+        for (const j of jobs) {
+          if (!j.title || !j.companyName || !j.applicationLink || !j.guid) continue;
+          const places = j.locationRestrictions || [];
+          byId.set(j.guid, {
+            sourceId: String(j.guid).replace(/^https?:\/\/himalayas\.app\/companies\//, ''),
+            title: decodeEntities(j.title),
+            company: decodeEntities(j.companyName),
+            location: !places.length ? 'Worldwide' : places.length > 4 && places.includes('Philippines')
+              ? `Philippines + ${places.length - 1} more countries` : places.join(', '),
+            description: toText(j.description || j.excerpt || ''),
+            url: j.applicationLink,
+            employmentType: j.employmentType || null,
+            postedAt: unixIso(j.pubDate),
+            expiresAt: unixIso(j.expiryDate),
+            ...payOf(j.minSalary, j.maxSalary, j.salaryPeriod, j.currency),
+          });
+        }
+      } catch (err) { errors.push(`"${q}": ${err.message}`); break; }
+      await sleep(1000);
+    }
+  }
+  return finishFeed([...byId.values()], errors);
 }
 
 async function scrapeRemotive() {
@@ -928,35 +1097,52 @@ async function scrapeRemotive() {
   return jobs;
 }
 
+/** Jobicy — free API. Terms: credit Jobicy and keep Apply on Jobicy's page.
+ *  geo=philippines also returns its "APAC" and "Anywhere" roles. */
 async function scrapeJobicy() {
-  // "supporting" is Jobicy's own industry slug for customer/admin support
-  // roles — same caveat as WWR: the assistant-role filter is what actually
-  // decides inclusion, this just narrows what gets fetched.
-  const res = await get('https://jobicy.com/api/v2/remote-jobs?count=50&industry=supporting');
-  if (!res.ok) throw new Error('HTTP ' + res.status);
-  const body = await res.json();
-  const jobs = [];
-  for (const j of Array.isArray(body.jobs) ? body.jobs : []) {
-    if (!j.jobTitle || !j.companyName || !j.url) continue;
-    const description = toText(j.jobDescription || j.jobExcerpt || '');
-    jobs.push({
-      sourceId: String(j.id ?? j.url).replace(/[^a-z0-9-]/gi, '').slice(0, 80),
-      title: j.jobTitle,
-      company: j.companyName,
-      location: j.jobGeo || 'Remote',
-      description,
-      url: j.url,
-      postedAt: j.pubDate ? new Date(j.pubDate).toISOString() : null,
-      min: typeof j.salaryMin === 'number' ? j.salaryMin : null,
-      max: typeof j.salaryMax === 'number' ? j.salaryMax : null,
-    });
+  const params = {
+    count: 100, geo: 'philippines',
+    industry: 'admin-support,supporting,copywriting,hr,seller,legal,accounting-finance,marketing,education,business',
+  };
+  const byId = new Map();
+  const errors = [];
+  let cursor = null;
+  for (let page = 0; page < 5; page++) {
+    try {
+      const res = await get('https://jobicy.com/api/jobs?' + new URLSearchParams({ ...params, ...(cursor && { cursor }) }));
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const body = await res.json();
+      if (!Array.isArray(body.jobs)) throw new Error('no jobs array');
+      for (const j of body.jobs) {
+        if (!j.jobTitle || !j.companyName || !j.url) continue;
+        const type = Array.isArray(j.jobType) ? j.jobType[0] : j.jobType;
+        byId.set(String(j.id ?? j.url), {
+          sourceId: String(j.id ?? j.url).replace(/[^a-z0-9-]/gi, '').slice(0, 80),
+          title: decodeEntities(j.jobTitle),
+          company: decodeEntities(j.companyName),
+          location: j.jobGeo || 'Remote',
+          description: toText(j.jobDescription || j.jobExcerpt || ''),
+          url: j.url,
+          employmentType: type || null,
+          postedAt: dateIso(j.pubDate),
+          expiresAt: dateIso(j.expiryDate),
+          ...payOf(j.salaryMin, j.salaryMax, j.salaryPeriod || 'yearly', j.salaryCurrency),
+        });
+      }
+      cursor = body.nextCursor;
+      if (!body.hasMore || !cursor) break;
+    } catch (err) { errors.push(err.message); break; }
+    await sleep(1000);
   }
-  return jobs;
+  return finishFeed([...byId.values()], errors);
 }
 
 const AGGREGATORS = {
+  himalayas: { label: 'Himalayas', fetch: scrapeHimalayas, d1Only: true },
   weworkremotely: { label: 'We Work Remotely', fetch: scrapeWeWorkRemotely },
-  remotive: { label: 'Remotive', fetch: scrapeRemotive },
+  // Off: Remotive's terms forbid using its listings to collect sign-ups, and
+  // the site now has trainee accounts. Remove `off` only with their agreement.
+  remotive: { label: 'Remotive', fetch: scrapeRemotive, off: true },
   jobicy: { label: 'Jobicy', fetch: scrapeJobicy },
 };
 
@@ -973,21 +1159,28 @@ function normaliseAggregatorJob(raw, sourceKey, sourceLabel) {
     company_id: `agg:${sourceKey}`,
     priority: false,
     category,
+    role_group: groupOf(category),
     segment: sourceLabel,
     level: levelOf(raw.title),
     location: String(raw.location || 'Remote').trim(),
     work_arrangement: 'remote',
     offshore_eligible: true,
     offshore_scope: raw.offshoreScope,
-    employment_type: /intern/i.test(raw.title) ? 'contract' : 'full-time',
+    employment_type: raw.employmentType || (/intern/i.test(raw.title) ? 'contract' : 'full-time'),
     comp_min: raw.min ?? null,
     comp_max: raw.max ?? null,
     summary: summarise(raw.description) || `${raw.title} at ${raw.company}.`,
     description: raw.description || '',
+    // The boards' terms require Apply to open their own page, never our form.
     apply_url: raw.url,
+    apply_mode: 'external',
     source: sourceLabel,
+    source_key: sourceKey,
+    source_label: sourceLabel,
+    pay_text: raw.payText || null,
     posted_at: raw.postedAt,
-    scraped_at: new Date().toISOString(),
+    expires_at: raw.expiresAt || null,
+    scraped_at: RUN_AT,
     status: 'open',
   };
 }
@@ -1003,7 +1196,7 @@ async function scrapeAggregator(key) {
       .filter((j) => j.offshoreScope);
     const dropped = usable.length - offshore.length;
     return {
-      key, label: agg.label, ok: true, dropped,
+      key, label: agg.label, ok: true, dropped, found: raw.length, warning: raw.warning || null,
       jobs: offshore.map((j) => normaliseAggregatorJob(j, key, agg.label)),
     };
   } catch (err) {
@@ -1040,14 +1233,14 @@ const okResults = results.filter((r) => r.ok);
 const failed = results.filter((r) => !r.ok && !r.skipped);
 const failedIds0 = new Set(failed.map((r) => r.company.id));
 
-// Aggregator sources (We Work Remotely, Remotive, Jobicy) run once per scrape,
+// Aggregator sources (Himalayas, We Work Remotely, Jobicy) run once per scrape,
 // independent of which company `--hub`/`--only` narrowed to — they aren't
 // config.js companies, so those flags don't apply to them. Skipped entirely
 // under `--only`, since that flag means "debug one specific company's ATS
 // integration," not a general scrape.
 let aggregatorResults = [];
 if (!args.only) {
-  const keys = Object.keys(AGGREGATORS);
+  const keys = Object.keys(AGGREGATORS).filter((k) => !AGGREGATORS[k].off);
   console.log(`\nAggregators: ${keys.length} sources`);
   for (const key of keys) {
     const r = await scrapeAggregator(key);
@@ -1057,6 +1250,7 @@ if (!args.only) {
       ? `  ok    ${label} ${r.jobs.length} role${r.jobs.length === 1 ? '' : 's'}` +
         (r.dropped ? `  (${r.dropped} not assistant-type/not remote offshore)` : '')
       : `  FAIL  ${label} ${r.reason}`);
+    if (r.warning) console.log(`        partial: ${r.warning}`);
     await sleep(DELAY_MS);
   }
   // `--hub=` narrows aggregator jobs same as it narrows companies — each job
@@ -1099,10 +1293,16 @@ const previous = await loadPrevious(OUT);
 // rules do not linger on the board.
 const carried = previous
   .filter((j) => !scrapedIds.has(j.company_id))
+  .filter((j) => !(String(j.company_id).startsWith('agg:') && AGGREGATORS[j.company_id.slice(4)]?.off))
   .map((j) => ({
     ...j,
     work_arrangement: 'remote',
     offshore_eligible: true,
+    // Rows saved before these fields existed still need them.
+    category: categorise(j.title),
+    role_group: groupOf(categorise(j.title)),
+    apply_mode: String(j.company_id).startsWith('agg:') ? 'external' : 'bridgedesk',
+    source_label: j.source_label || (String(j.company_id).startsWith('agg:') ? j.source : j.company),
     offshore_scope: offshoreScope(j.location, j.description, String(j.company_id).startsWith('agg:')),
   }))
   .filter((j) => j.offshore_scope);
@@ -1170,7 +1370,18 @@ const byId = new Map();
 for (const j of all.sort((a, b) => (b.posted_at || '').localeCompare(a.posted_at || ''))) {
   if (!byId.has(j.id)) byId.set(j.id, j);
 }
-const deduped = [...byId.values()];
+
+// One job often appears on several boards. Keep the employer's own posting if
+// there is one, otherwise the best-ranked board.
+const SOURCE_RANK = { companies: 1, himalayas: 2, weworkremotely: 3, jobicy: 4 };
+const rankOf = (j) => SOURCE_RANK[j.source_key] || 5;
+const dedupeKey = (j) => `${j.title}|${j.company}`.toLowerCase().normalize('NFKD').replace(/[^a-z0-9|]+/g, '');
+const byKey = new Map();
+for (const j of byId.values()) {
+  const kept = byKey.get(dedupeKey(j));
+  if (!kept || rankOf(j) < rankOf(kept)) byKey.set(dedupeKey(j), j);
+}
+const deduped = [...byKey.values()].sort((a, b) => (b.posted_at || '').localeCompare(a.posted_at || ''));
 
 // The board shows at most 100 open roles at a time, freshest first (the sort
 // above already ran before deduping). This caps payload size and keeps the
@@ -1184,16 +1395,24 @@ const leads = deduped.filter((j) => leadCategory(j.title));
 await writeFile('leads.sql', leadsSql(leads));
 console.log(`\nwrote leads.sql — ${leads.length} assistant leads`);
 
+// Everything collected this run, for the jobs table. Carried-over rows are left
+// out: D1 already has them, and re-sending them would fake a fresh sighting.
+const freshIds = new Set(fresh.map((j) => j.id));
+const forD1 = deduped.filter((j) => freshIds.has(j.id));
+await writeFile('jobs.sql', jobsSql(forD1));
+console.log(`wrote jobs.sql — ${forD1.length} jobs for the database`);
+
 const MAX_PUBLISHED = 100;
-const published = deduped.slice(0, MAX_PUBLISHED);
-if (deduped.length > MAX_PUBLISHED) {
-  console.log(`\ncapped   ${deduped.length} open roles down to ${MAX_PUBLISHED} for the board`);
+const publishable = deduped.filter((j) => !AGGREGATORS[j.source_key]?.d1Only);
+const published = publishable.slice(0, MAX_PUBLISHED);
+if (publishable.length > MAX_PUBLISHED) {
+  console.log(`\ncapped   ${publishable.length} open roles down to ${MAX_PUBLISHED} for the board`);
 }
 
 const feed = {
   generated_at: new Date().toISOString(),
   count: published.length,
-  total_open: deduped.length,
+  total_open: publishable.length,
   sources_ok: okResults.length,
   sources_failed: failed.length,
   jobs: published,
