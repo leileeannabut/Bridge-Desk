@@ -26,13 +26,13 @@ const oneLine = (s) => String(s || '').replace(/[\r\n]+/g, ' ').trim();
 
 /* ---------- stored CV ---------- */
 async function getCv(me, env) {
-  const cv = await env.DB.prepare('select filename, updated_at from trainee_cvs where trainee_id = ?1').bind(me.id).first();
+  const cv = await env.DB.prepare('select filename, updated_at from bd_cvs where trainee_id = ?1').bind(me.id).first();
   return reply({ cv: cv || null });
 }
 
 async function saveCv(me, body, env) {
   if (body.remove) {
-    await env.DB.prepare('delete from trainee_cvs where trainee_id = ?1').bind(me.id).run();
+    await env.DB.prepare('delete from bd_cvs where trainee_id = ?1').bind(me.id).run();
     return reply({ ok: true });
   }
   const m = /^data:application\/pdf;base64,([A-Za-z0-9+/=]+)$/.exec(String(body.data || ''));
@@ -41,7 +41,7 @@ async function saveCv(me, body, env) {
   if (m[1].length * 0.75 > MAX_CV_BYTES + 3) return reply({ error: 'That PDF is over 1MB. Please upload a smaller one.' }, 400);
   const name = oneLine(body.filename).replace(/[^\p{L}\p{N}. _()-]/gu, '').slice(0, 100) || 'CV.pdf';
   await env.DB.prepare(
-    `insert into trainee_cvs (trainee_id, filename, data_base64, updated_at) values (?1,?2,?3,?4)
+    `insert into bd_cvs (trainee_id, filename, data_base64, updated_at) values (?1,?2,?3,?4)
      on conflict(trainee_id) do update set filename=excluded.filename, data_base64=excluded.data_base64, updated_at=excluded.updated_at`
   ).bind(me.id, /\.pdf$/i.test(name) ? name : name + '.pdf', m[1], inMs(0)).run();
   return reply({ ok: true });
@@ -112,7 +112,7 @@ async function destination(job, env) {
     if (!e || !isEmail(e.email)) return { hold: 'no_email' };
     return e.payment_status === 'paid' ? { to: e.email } : { hold: 'unpaid' };
   }
-  const c = await env.DB.prepare('select email from company_contacts where company_id = ?1').bind(job.company_id || '').first();
+  const c = await env.DB.prepare('select email from bd_contacts where company_id = ?1').bind(job.company_id || '').first();
   return c ? { to: c.email } : { hold: 'no_email' };
 }
 
@@ -120,13 +120,13 @@ async function destination(job, env) {
 async function forward(id, env) {
   const s = await env.DB.prepare(
     `select s.*, t.email as trainee_email, t.name as trainee_name, cv.filename, cv.data_base64
-     from cv_submissions s join trainees t on t.id = s.trainee_id left join trainee_cvs cv on cv.trainee_id = t.id where s.id = ?1`
+     from bd_cv_submissions s join bd_trainees t on t.id = s.trainee_id left join bd_cvs cv on cv.trainee_id = t.id where s.id = ?1`
   ).bind(id).first();
   if (!s || s.status === 'forwarded') return s?.status;
-  const set = (status, reason) => env.DB.prepare('update cv_submissions set status = ?1, reason = ?2, updated_at = ?3 where id = ?4')
+  const set = (status, reason) => env.DB.prepare('update bd_cv_submissions set status = ?1, reason = ?2, updated_at = ?3 where id = ?4')
     .bind(status, reason, inMs(0), id).run();
 
-  const job = await env.DB.prepare('select company_id, employer_ref from jobs where job_id = ?1').bind(s.job_id).first();
+  const job = await env.DB.prepare('select company_id, employer_ref from bd_jobs where job_id = ?1').bind(s.job_id).first();
   const dest = job ? await destination(job, env) : { hold: 'no_email' };
   if (dest.hold) { await set('waiting', dest.hold); return 'waiting'; }
   if (!s.data_base64) { await set('review', 'The CV was removed before it could be sent.'); return 'review'; }
@@ -134,7 +134,7 @@ async function forward(id, env) {
 
   // Claim it first, so two clicks can never send two emails.
   const mine = await env.DB.prepare(
-    "update cv_submissions set status = 'sending', updated_at = ?1 where id = ?2 and status in ('checking','review','waiting') returning id"
+    "update bd_cv_submissions set status = 'sending', updated_at = ?1 where id = ?2 and status in ('checking','review','waiting') returning id"
   ).bind(inMs(0), id).first();
   if (!mine) return 'sending';
 
@@ -172,9 +172,9 @@ async function forward(id, env) {
 async function markSent(s, to, env) {
   const now = inMs(0);
   await env.DB.batch([
-    env.DB.prepare("update cv_submissions set status = 'forwarded', reason = null, sent_to = ?1, forwarded_at = ?2, updated_at = ?2 where id = ?3").bind(to, now, s.id),
+    env.DB.prepare("update bd_cv_submissions set status = 'forwarded', reason = null, sent_to = ?1, forwarded_at = ?2, updated_at = ?2 where id = ?3").bind(to, now, s.id),
     env.DB.prepare(
-      `update saved_jobs set stage = case when stage = 'saved' then 'applied' else stage end, applied_at = coalesce(applied_at, ?1), updated_at = ?1
+      `update bd_saved_jobs set stage = case when stage = 'saved' then 'applied' else stage end, applied_at = coalesce(applied_at, ?1), updated_at = ?1
        where trainee_id = ?2 and job_id = ?3`).bind(now, s.trainee_id, s.job_id),
   ]);
 }
@@ -182,7 +182,7 @@ async function markSent(s, to, env) {
 /** Sends everything that was only waiting for this employer or company. */
 export async function releaseWaiting(env, { employerRef = null, companyId = null }) {
   const { results } = await env.DB.prepare(
-    `select s.id from cv_submissions s join jobs j on j.job_id = s.job_id
+    `select s.id from bd_cv_submissions s join bd_jobs j on j.job_id = s.job_id
      where s.status = 'waiting' and (j.employer_ref = ?1 or (j.employer_ref is null and j.company_id = ?2)) limit 20`
   ).bind(employerRef, companyId).all();
   let sent = 0;
@@ -193,35 +193,35 @@ export async function releaseWaiting(env, { employerRef = null, companyId = null
 /* ---------- trainee submits ---------- */
 async function submitCv(me, body, env) {
   if (body.consent !== true) return reply({ error: 'Please tick the box so we can share your CV.' }, 400);
-  const job = await env.DB.prepare("select * from jobs where job_id = ?1 and status = 'open'").bind(text(body.job_id, 500) || '').first();
+  const job = await env.DB.prepare("select * from bd_jobs where job_id = ?1 and status = 'open'").bind(text(body.job_id, 500) || '').first();
   if (!job) return reply({ error: 'This job is no longer open.' }, 404);
   if (job.apply_mode !== 'bridgedesk') return reply({ error: `Please apply on ${job.source_label} for this job.` }, 400);
   if (!me.name) return reply({ error: 'Please add your name in your profile first.' }, 400);
-  const cv = await env.DB.prepare('select data_base64, updated_at from trainee_cvs where trainee_id = ?1').bind(me.id).first();
+  const cv = await env.DB.prepare('select data_base64, updated_at from bd_cvs where trainee_id = ?1').bind(me.id).first();
   if (!cv) return reply({ error: 'Please add your CV first.' }, 400);
 
-  const before = await env.DB.prepare('select * from cv_submissions where trainee_id = ?1 and job_id = ?2').bind(me.id, job.job_id).first();
+  const before = await env.DB.prepare('select * from bd_cv_submissions where trainee_id = ?1 and job_id = ?2').bind(me.id, job.job_id).first();
   if (before) {
     if (before.status !== 'review') return reply({ error: 'You have already submitted your CV for this job.' }, 409);
     if (before.attempts >= MAX_ATTEMPTS) return reply({ error: 'You have used all 3 checks for this job. BridgeDesk will review it.' }, 409);
     if (before.cv_updated_at === cv.updated_at) return reply({ error: 'BridgeDesk is reviewing this one. To have it checked again, upload an updated CV.' }, 409);
   }
-  const today = await env.DB.prepare('select count(*) n from cv_submissions where trainee_id = ?1 and updated_at > ?2').bind(me.id, inMs(-DAY)).first();
+  const today = await env.DB.prepare('select count(*) n from bd_cv_submissions where trainee_id = ?1 and updated_at > ?2').bind(me.id, inMs(-DAY)).first();
   if (today.n >= DAILY_SUBMISSIONS) return reply({ error: `You can submit ${DAILY_SUBMISSIONS} CVs a day. Please continue tomorrow.` }, 429);
 
   // Recorded as "checking" first, so a double tap cannot pay for two checks.
   const now = inMs(0);
   const ref = 'CV-' + crypto.randomUUID().slice(0, 8).toUpperCase();
   const row = await env.DB.prepare(
-    `insert into cv_submissions (ref, trainee_id, job_id, job_title, company, note, status, cv_updated_at, created_at, updated_at)
+    `insert into bd_cv_submissions (ref, trainee_id, job_id, job_title, company, note, status, cv_updated_at, created_at, updated_at)
      values (?1,?2,?3,?4,?5,?6,'checking',?7,?8,?8)
      on conflict(trainee_id, job_id) do update set status='checking', note=excluded.note, cv_updated_at=excluded.cv_updated_at,
-       attempts=attempts+1, reason=null, updated_at=excluded.updated_at where cv_submissions.status='review'
+       attempts=attempts+1, reason=null, updated_at=excluded.updated_at where bd_cv_submissions.status='review'
      returning id`
   ).bind(ref, me.id, job.job_id, job.title, job.company, text(body.note, 2000), cv.updated_at, now).first();
   if (!row) return reply({ error: 'This CV is already being checked.' }, 409);
   await env.DB.prepare(
-    `insert into saved_jobs (trainee_id, job_id, job_title, company, apply_url, created_at, updated_at)
+    `insert into bd_saved_jobs (trainee_id, job_id, job_title, company, apply_url, created_at, updated_at)
      values (?1,?2,?3,?4,?5,?6,?6) on conflict(trainee_id, job_id) do nothing`
   ).bind(me.id, job.job_id, job.title, job.company, job.apply_url, now).run();
 
@@ -230,13 +230,13 @@ async function submitCv(me, body, env) {
     const result = await checkCv(job, cv, env);
     checks = result.checks;
     const { score, pass } = decide(checks);
-    await env.DB.prepare('update cv_submissions set score = ?1, checks = ?2, summary = ?3 where id = ?4')
+    await env.DB.prepare('update bd_cv_submissions set score = ?1, checks = ?2, summary = ?3 where id = ?4')
       .bind(score, JSON.stringify(checks), result.summary, row.id).run();
     if (pass) status = await forward(row.id, env);
-    else await env.DB.prepare("update cv_submissions set status = 'review', reason = 'Did not clearly meet every requirement.' where id = ?1").bind(row.id).run();
+    else await env.DB.prepare("update bd_cv_submissions set status = 'review', reason = 'Did not clearly meet every requirement.' where id = ?1").bind(row.id).run();
   } catch (err) {
     console.error('cv check', err.message);
-    await env.DB.prepare("update cv_submissions set status = 'review', reason = ?1 where id = ?2").bind(('Not checked: ' + err.message).slice(0, 300), row.id).run();
+    await env.DB.prepare("update bd_cv_submissions set status = 'review', reason = ?1 where id = ?2").bind(('Not checked: ' + err.message).slice(0, 300), row.id).run();
   }
   return reply({ ok: true, status, checks });
 }
@@ -245,14 +245,14 @@ async function submitCv(me, body, env) {
 async function adminSubmissions(env) {
   const { results } = await env.DB.prepare(
     `select s.id, s.ref, s.job_title, s.company, s.status, s.reason, s.score, s.checks, s.summary, s.note, s.sent_to, s.updated_at,
-            t.name, t.email from cv_submissions s join trainees t on t.id = s.trainee_id
+            t.name, t.email from bd_cv_submissions s join bd_trainees t on t.id = s.trainee_id
      order by (s.status = 'review') desc, s.updated_at desc limit 300`).all();
   return reply({ submissions: results });
 }
 
 async function adminSubmissionCv(request, env) {
   const row = await env.DB.prepare(
-    'select cv.filename, cv.data_base64 from cv_submissions s join trainee_cvs cv on cv.trainee_id = s.trainee_id where s.id = ?1'
+    'select cv.filename, cv.data_base64 from bd_cv_submissions s join bd_cvs cv on cv.trainee_id = s.trainee_id where s.id = ?1'
   ).bind(parseInt(new URL(request.url).searchParams.get('id'), 10) || 0).first();
   return row ? reply(row) : reply({ error: 'That CV is no longer stored.' }, 404);
 }
@@ -261,12 +261,12 @@ async function adminSubmissionAction(body, env) {
   const id = parseInt(body.id, 10) || 0;
   if (body.action === 'forward') return reply({ ok: true, status: await forward(id, env) });
   if (body.action === 'sent') {
-    const s = await env.DB.prepare("select id, trainee_id, job_id from cv_submissions where id = ?1 and status in ('review','waiting')").bind(id).first();
+    const s = await env.DB.prepare("select id, trainee_id, job_id from bd_cv_submissions where id = ?1 and status in ('review','waiting')").bind(id).first();
     if (s) await markSent(s, 'sent by hand', env);
     return reply({ ok: true, status: 'forwarded' });
   }
   if (body.action === 'decline') {
-    await env.DB.prepare("update cv_submissions set status = 'declined', updated_at = ?1 where id = ?2 and status in ('review','waiting','checking')").bind(inMs(0), id).run();
+    await env.DB.prepare("update bd_cv_submissions set status = 'declined', updated_at = ?1 where id = ?2 and status in ('review','waiting','checking')").bind(inMs(0), id).run();
     return reply({ ok: true, status: 'declined' });
   }
   return reply({ error: 'Unknown action.' }, 400);
@@ -275,8 +275,8 @@ async function adminSubmissionAction(body, env) {
 async function adminContacts(env) {
   const { results } = await env.DB.prepare(
     `select j.company_id, max(j.company) as company, count(*) as open_jobs, c.email,
-            (select count(*) from cv_submissions s join jobs k on k.job_id = s.job_id where k.company_id = j.company_id and s.status = 'waiting') as waiting
-     from jobs j left join company_contacts c on c.company_id = j.company_id
+            (select count(*) from bd_cv_submissions s join bd_jobs k on k.job_id = s.job_id where k.company_id = j.company_id and s.status = 'waiting') as waiting
+     from bd_jobs j left join bd_contacts c on c.company_id = j.company_id
      where j.source_key = 'companies' and j.status = 'open' group by j.company_id order by waiting desc, company`).all();
   return reply({ contacts: results });
 }
@@ -285,18 +285,18 @@ async function adminSetContact(body, env) {
   const companyId = text(body.company_id, 100), email = text(body.email, 200);
   if (!companyId) return reply({ error: 'company_id is required.' }, 400);
   if (!email) {
-    await env.DB.prepare('delete from company_contacts where company_id = ?1').bind(companyId).run();
+    await env.DB.prepare('delete from bd_contacts where company_id = ?1').bind(companyId).run();
     return reply({ ok: true, sent: 0 });
   }
   if (!isEmail(email)) return reply({ error: 'That email address does not look right.' }, 400);
-  await env.DB.prepare('insert into company_contacts (company_id, email, updated_at) values (?1,?2,?3) on conflict(company_id) do update set email=excluded.email, updated_at=excluded.updated_at')
+  await env.DB.prepare('insert into bd_contacts (company_id, email, updated_at) values (?1,?2,?3) on conflict(company_id) do update set email=excluded.email, updated_at=excluded.updated_at')
     .bind(companyId, email, inMs(0)).run();
   return reply({ ok: true, sent: await releaseWaiting(env, { companyId }) });
 }
 
 async function adminListings(env) {
   const { results } = await env.DB.prepare(
-    "select employer_ref, title, role_group, description, must_haves, pay_text, location, status from jobs where source_key = 'employers'").all();
+    "select employer_ref, title, role_group, description, must_haves, pay_text, location, status from bd_jobs where source_key = 'employers'").all();
   return reply({ listings: results, groups: ROLE_GROUPS });
 }
 
@@ -304,7 +304,7 @@ async function adminPublish(body, env) {
   const ref = text(body.employer_ref, 20) || '';
   const id = 'emp:' + ref;
   if (body.close) {
-    await env.DB.prepare("update jobs set status = 'closed', closed_at = ?1 where job_id = ?2").bind(inMs(0), id).run();
+    await env.DB.prepare("update bd_jobs set status = 'closed', closed_at = ?1 where job_id = ?2").bind(inMs(0), id).run();
     return reply({ ok: true });
   }
   const e = await env.DB.prepare('select company from employer_requests where ref = ?1').bind(ref).first();
@@ -315,7 +315,7 @@ async function adminPublish(body, env) {
   }
   const now = inMs(0);
   await env.DB.prepare(
-    `insert into jobs (job_id, source_key, source_label, source_rank, company_id, title, company, category, role_group, location,
+    `insert into bd_jobs (job_id, source_key, source_label, source_rank, company_id, title, company, category, role_group, location,
         pay_text, summary, description, must_haves, employer_ref, apply_url, apply_mode, dedupe_key, posted_at, expires_at, first_seen_at, last_seen_at)
      values (?1,'employers',?2,0,?1,?3,?2,?4,?4,?5,?6,?7,?8,?9,?10,'','bridgedesk',?1,?11,?12,?11,?11)
      on conflict(job_id) do update set title=excluded.title, category=excluded.category, role_group=excluded.role_group, location=excluded.location,

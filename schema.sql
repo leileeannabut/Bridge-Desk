@@ -1,6 +1,9 @@
 -- BridgeDesk — D1 schema
 -- ---------------------------------------------------------------------------
--- One database. Job applications, the talent pool, employer requests and
+-- This database is shared with The Virtual Circle, which has its own tables
+-- called jobs, matches, users and so on. New BridgeDesk tables start with bd_.
+--
+-- Job applications, the talent pool, employer requests and
 -- matches, plus the job board itself, its sources, and trainee accounts.
 --
 -- HOW IT RUNS: by itself. setup.js compares this file with the live database
@@ -179,7 +182,7 @@ create table if not exists outreach_unsubscribes (
 
 -- Where jobs come from. Turning a source off in the admin console hides its
 -- jobs straight away; nothing is deleted.
-create table if not exists job_sources (
+create table if not exists bd_sources (
   source_key   text primary key,             -- himalayas / weworkremotely / jobicy / companies ...
   label        text not null,
   credit_url   text,                         -- where the "via ..." credit links to
@@ -191,7 +194,7 @@ create table if not exists job_sources (
 );
 
 -- One row per source per scrape, so a source going quiet is visible.
-create table if not exists scrape_runs (
+create table if not exists bd_scrape_runs (
   id          integer primary key autoincrement,
   source_key  text not null,
   run_at      text not null,
@@ -200,10 +203,10 @@ create table if not exists scrape_runs (
   kept        integer not null default 0,    -- postings that passed the filters
   error       text
 );
-create index if not exists idx_scrape_runs_source on scrape_runs(source_key, run_at);
+create index if not exists idx_bd_scrape_runs_source on bd_scrape_runs(source_key, run_at);
 
 -- Every job on the board. Filled by run.js through setup.js.
-create table if not exists jobs (
+create table if not exists bd_jobs (
   job_id           text primary key,         -- stable id from run.js
   source_key       text not null,
   source_label     text not null,            -- the credit shown on the card
@@ -236,12 +239,12 @@ create table if not exists jobs (
   status           text not null default 'open',      -- open / closed
   closed_at        text
 );
-create index if not exists idx_jobs_open on jobs(status, posted_at);
-create index if not exists idx_jobs_group on jobs(status, role_group, posted_at);
-create index if not exists idx_jobs_dedupe on jobs(dedupe_key);
+create index if not exists idx_bd_jobs_open on bd_jobs(status, posted_at);
+create index if not exists idx_bd_jobs_group on bd_jobs(status, role_group, posted_at);
+create index if not exists idx_bd_jobs_dedupe on bd_jobs(dedupe_key);
 
 -- A trainee account. Created the first time someone opens an emailed link.
-create table if not exists trainees (
+create table if not exists bd_trainees (
   id                 integer primary key autoincrement,
   email              text not null unique collate nocase,
   name               text,
@@ -258,7 +261,7 @@ create table if not exists trainees (
 
 -- Sign-in links and sessions. Only a hash is stored, so a copy of this table
 -- cannot be used to sign in as anyone.
-create table if not exists trainee_login_tokens (
+create table if not exists bd_login_tokens (
   token_hash  text primary key,
   email       text not null collate nocase,
   ip_hash     text,
@@ -266,22 +269,22 @@ create table if not exists trainee_login_tokens (
   expires_at  text not null,
   used_at     text
 );
-create index if not exists idx_login_tokens_email on trainee_login_tokens(email, created_at);
-create index if not exists idx_login_tokens_ip on trainee_login_tokens(ip_hash, created_at);
+create index if not exists idx_bd_login_tokens_email on bd_login_tokens(email, created_at);
+create index if not exists idx_bd_login_tokens_ip on bd_login_tokens(ip_hash, created_at);
 
-create table if not exists trainee_sessions (
+create table if not exists bd_sessions (
   token_hash  text primary key,
-  trainee_id  integer not null references trainees(id),
+  trainee_id  integer not null references bd_trainees(id),
   created_at  text not null,
   expires_at  text not null
 );
-create index if not exists idx_trainee_sessions_trainee on trainee_sessions(trainee_id);
+create index if not exists idx_bd_trainee_sessions_trainee on bd_sessions(trainee_id);
 
 -- A trainee's tracker. Title, company and link are copied in, so the record
 -- still reads properly after the job closes.
-create table if not exists saved_jobs (
+create table if not exists bd_saved_jobs (
   id          integer primary key autoincrement,
-  trainee_id  integer not null references trainees(id),
+  trainee_id  integer not null references bd_trainees(id),
   job_id      text not null,
   job_title   text not null,
   company     text,
@@ -296,8 +299,8 @@ create table if not exists saved_jobs (
 );
 
 -- Jobs suggested to a trainee, with the reasons spelled out.
-create table if not exists trainee_matches (
-  trainee_id  integer not null references trainees(id),
+create table if not exists bd_matches (
+  trainee_id  integer not null references bd_trainees(id),
   job_id      text not null,
   score       integer not null,              -- 0-100
   rationale   text,
@@ -307,18 +310,18 @@ create table if not exists trainee_matches (
 );
 
 -- One stored CV per trainee, PDF only.
-create table if not exists trainee_cvs (
-  trainee_id   integer primary key references trainees(id),
+create table if not exists bd_cvs (
+  trainee_id   integer primary key references bd_trainees(id),
   filename     text not null,
   data_base64  text not null,
   updated_at   text not null
 );
 
 -- Each CV submitted for a job: the check, where it went, and why it is waiting.
-create table if not exists cv_submissions (
+create table if not exists bd_cv_submissions (
   id             integer primary key autoincrement,
   ref            text not null unique,
-  trainee_id     integer not null references trainees(id),
+  trainee_id     integer not null references bd_trainees(id),
   job_id         text not null,
   job_title      text not null,
   company        text,
@@ -336,17 +339,17 @@ create table if not exists cv_submissions (
   updated_at     text not null,
   unique (trainee_id, job_id)
 );
-create index if not exists idx_cv_submissions_status on cv_submissions(status, updated_at);
-create index if not exists idx_cv_submissions_job on cv_submissions(job_id);
+create index if not exists idx_bd_cv_submissions_status on bd_cv_submissions(status, updated_at);
+create index if not exists idx_bd_cv_submissions_job on bd_cv_submissions(job_id);
 
 -- The hiring email for a company whose jobs come from its career page.
-create table if not exists company_contacts (
+create table if not exists bd_contacts (
   company_id  text primary key,
   email       text not null,
   updated_at  text not null
 );
 
-insert into job_sources (source_key, label, credit_url) values
+insert into bd_sources (source_key, label, credit_url) values
   ('employers', 'Employers on BridgeDesk', null),
   ('companies', 'Company career pages', null),
   ('himalayas', 'Himalayas', 'https://himalayas.app'),

@@ -9,6 +9,9 @@
  * short-lived token that says "I am scrape.yml on main in Bridge-Desk", and the
  * signature is checked here against GitHub's public keys.
  *
+ * This database is shared with The Virtual Circle, so BridgeDesk's newer tables
+ * all start with bd_. Never touch a table that is not in schema.sql.
+ *
  * The upgrade only adds tables and columns. If an existing table is missing
  * something it cannot safely add, it stops before changing anything.
  */
@@ -23,7 +26,12 @@ const ISSUER = 'https://token.actions.githubusercontent.com';
 // Columns that may be added to a table that already exists.
 const ADDABLE = {
   pool_candidates: { ai_review_score: 'integer', ai_review_summary: 'text', ai_reviewed_at: 'text' },
-  jobs: { must_haves: 'text', employer_ref: 'text' },
+  // The live tables came from an earlier build. Without the first three, every
+  // application sent through the site's form fails to save.
+  applications: { name: 'text', resume_url: 'text', cover_note: 'text' },
+  job_clicks: { created_at: 'text' },
+  outreach_contacts: { ref: 'text' },
+  outreach_unsubscribes: { created_at: 'text' },
 };
 
 /* ---------- reading table definitions ---------- */
@@ -74,8 +82,7 @@ async function plan(env) {
       if (!now.includes(col)) { newColumns.push(`${table}.${col}`); run.push(`alter table ${table} add column ${col} ${type}`); }
     }
   }
-  const layouts = Object.fromEntries(results.filter((r) => r.type === 'table' && conflicts.some((c) => c.startsWith(r.name + ':'))).map((r) => [r.name, r.sql]));
-  return { ready: !newTables.length && !newColumns.length && !conflicts.length, newTables, newColumns, conflicts, run, layouts, tables: Object.keys(live) };
+  return { ready: !newTables.length && !newColumns.length && !conflicts.length, newTables, newColumns, conflicts, run };
 }
 
 async function migrate(env) {
@@ -108,13 +115,13 @@ async function storeJobs(body, env) {
   const jobs = (Array.isArray(body.jobs) ? body.jobs : []).filter((j) => j.job_id && j.title && /^https?:\/\//i.test(j.apply_url || ''));
   const leads = Array.isArray(body.leads) ? body.leads : [];
   const steps = [];
-  if (jobs.length) steps.push(upsert(env, 'jobs', JOB_COLUMNS, ['job_id', 'first_seen_at'], jobs, ", status='open', closed_at=null"));
+  if (jobs.length) steps.push(upsert(env, 'bd_jobs', JOB_COLUMNS, ['job_id', 'first_seen_at'], jobs, ", status='open', closed_at=null"));
   if (leads.length) steps.push(upsert(env, 'job_leads', LEAD_COLUMNS, ['job_id'], leads));
 
   // The last batch carries the run summary and closes what has gone.
   if (body.finish) {
     const { run_at: at, read_ok: readOk = [], runs = [] } = body.finish;
-    const close = "update jobs set status='closed', closed_at=?1 where status='open'";
+    const close = "update bd_jobs set status='closed', closed_at=?1 where status='open'";
     steps.push(
       // The company was read, and the job was not there any more.
       env.DB.prepare(`${close} and source_key='companies' and last_seen_at < ?1 and company_id in (select value from json_each(?2))`).bind(at, JSON.stringify(readOk)),
@@ -122,13 +129,13 @@ async function storeJobs(body, env) {
       // Boards only show recent posts, so absence alone means nothing for 14 days.
       env.DB.prepare(`${close} and source_key <> 'employers' and last_seen_at < ?2`).bind(at, new Date(Date.parse(at) - 14 * DAY).toISOString()),
       // The same job already stored from a better source.
-      env.DB.prepare(`${close} and source_key <> 'employers' and exists (select 1 from jobs d where d.dedupe_key = jobs.dedupe_key and d.status='open'
-        and (d.source_rank < jobs.source_rank or (d.source_rank = jobs.source_rank and d.last_seen_at > jobs.last_seen_at)))`).bind(at),
-      env.DB.prepare(`insert into job_sources (source_key, label, last_run_at, last_status, last_error, last_kept)
+      env.DB.prepare(`${close} and source_key <> 'employers' and exists (select 1 from bd_jobs d where d.dedupe_key = bd_jobs.dedupe_key and d.status='open'
+        and (d.source_rank < bd_jobs.source_rank or (d.source_rank = bd_jobs.source_rank and d.last_seen_at > bd_jobs.last_seen_at)))`).bind(at),
+      env.DB.prepare(`insert into bd_sources (source_key, label, last_run_at, last_status, last_error, last_kept)
         select json_extract(value,'$.key'), json_extract(value,'$.label'), ?2, json_extract(value,'$.status'), json_extract(value,'$.error'), json_extract(value,'$.kept')
         from json_each(?1) where true on conflict(source_key) do update set last_run_at=excluded.last_run_at, last_status=excluded.last_status,
         last_error=excluded.last_error, last_kept=excluded.last_kept`).bind(JSON.stringify(runs), at),
-      env.DB.prepare(`insert into scrape_runs (source_key, run_at, status, found, kept, error)
+      env.DB.prepare(`insert into bd_scrape_runs (source_key, run_at, status, found, kept, error)
         select json_extract(value,'$.key'), ?2, json_extract(value,'$.status'), json_extract(value,'$.found'), json_extract(value,'$.kept'), json_extract(value,'$.error')
         from json_each(?1)`).bind(JSON.stringify(runs), at),
     );
@@ -169,8 +176,8 @@ export async function setupRoutes(request, env) {
   if (!env.DB) return reply({ error: 'No database configured.' }, 503);
   try {
     if (route === 'GET /api/setup/status') {
-      const { ready, newTables, newColumns, conflicts, layouts, tables } = await plan(env);
-      return reply({ version: 1, ready, new_tables: newTables, new_columns: newColumns, conflicts, layouts, tables });
+      const { ready, newTables, newColumns, conflicts } = await plan(env);
+      return reply({ version: 1, ready, new_tables: newTables, new_columns: newColumns, conflicts });
     }
     if (route !== 'POST /api/setup/migrate' && route !== 'POST /api/setup/jobs') return reply({ error: 'Not found.' }, 404);
     if (!await isOurWorkflow(request)) return reply({ error: 'Only the scrape workflow can do this.' }, 401);

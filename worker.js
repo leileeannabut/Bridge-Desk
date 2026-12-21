@@ -419,7 +419,8 @@ async function listApplications(request, env) {
   const rows = status
     ? await env.DB.prepare(sql).bind(status).all()
     : await env.DB.prepare(sql).all();
-  return json({ applications: rows.results || [] });
+  // Applications from the earlier build stored the name in two parts.
+  return json({ applications: (rows.results || []).map((a) => ({ ...a, name: a.name || [a.first_name, a.last_name].filter(Boolean).join(' ') })) });
 }
 
 async function updateApplication(request, env) {
