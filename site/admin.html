@@ -200,6 +200,11 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
     <div class="panel" id="panel-trainees">
       <p class="note">People who signed in with an emailed link. Blocking signs them out and stops new links. Their records stay.</p>
       <div class="toolbar"><button class="refresh" onclick="loadTrainees()">Refresh</button></div>
+      <form class="toolbar" onsubmit="makeLink(event)">
+        <input type="email" name="email" required placeholder="Trainee's email" aria-label="Trainee's email" style="min-width:240px;">
+        <button class="refresh">Create sign-in link</button>
+        <span class="note" id="link-out" style="margin:0;"></span>
+      </form>
       <div id="trainees-table"></div>
     </div>
 
@@ -514,6 +519,7 @@ async function loadCvs(){
       <td>${esc({ review:'Needs your decision', waiting:'Passed', forwarded:'Sent', declined:'Declined', checking:'Checking', sending:'Sending' }[s.status])}<div class="rationale">${esc(s.sent_to ? 'to ' + s.sent_to : (CV_REASON[s.reason] || s.reason))}</div></td>
       <td><button class="small" onclick="viewCv(${s.id})">View CV</button>
         ${['review','checking'].includes(s.status) ? `<button class="small primary" onclick="cvAction(${s.id},'forward')">Forward</button>` : ''}
+        ${['review','waiting'].includes(s.status) ? `<button class="small" onclick="cvAction(${s.id},'sent')">Mark as sent</button>` : ''}
         ${['review','waiting','checking'].includes(s.status) ? `<button class="small" onclick="cvAction(${s.id},'decline')">Decline</button>` : ''}</td>
     </tr>`).join('')}</tbody></table>`;
 }
@@ -589,6 +595,14 @@ async function loadTrainees(){
       <td>${t.last_login_at ? new Date(t.last_login_at).toLocaleString() : '—'}</td>
       <td><button class="small" onclick="setTrainee(${t.id}, '${t.status === 'blocked' ? 'active' : 'blocked'}')">${t.status === 'blocked' ? 'Unblock' : 'Block'}</button></td>
     </tr>`).join('')}</tbody></table>`;
+}
+async function makeLink(e){
+  e.preventDefault();
+  const email = e.target.elements.email.value;
+  const r = await adminPost('/api/admin/signin-link', { email });
+  if (!r) return;
+  document.getElementById('link-out').innerHTML = `<input readonly aria-label="Sign-in link" value="${esc(r.link)}" onclick="this.select()" style="width:320px;"> Send this only to ${esc(email)}. It works once, for 24 hours.`;
+  try { await navigator.clipboard.writeText(r.link); document.getElementById('link-out').append(' Copied.'); } catch { }
 }
 async function setTrainee(id, status){
   if (status === 'blocked' && !confirm('Block this trainee and sign them out?')) return;

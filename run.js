@@ -3,8 +3,8 @@
  * run.js — job scraper
  * ---------------------------------------------------------------------------
  * Pulls open roles from company career pages and writes site/jobs.json beside
- * site/index.html, plus jobs.sql, which the workflow loads into D1. The site
- * reads D1 first and falls back to jobs.json.
+ * site/index.html, plus jobs-payload.json, which the workflow sends to the site's database.
+ * The site reads that first and falls back to jobs.json.
  *
  *   node run.js                          # every company with a known method
  *   node run.js --hub=legal              # one hub
@@ -340,61 +340,18 @@ async function fillDescription(job) {
   }
 }
 
-const sqlValue = (v) =>
-  v == null || v === '' ? 'null'
-    : typeof v === 'number' ? String(v)
-      : "'" + String(v).replace(/\0/g, '').replace(/'/g, "''") + "'";
+const leadRow = (j) => ({
+  job_id: j.id, title: j.title, company: j.company, category: leadCategory(j.title), location: j.location,
+  offshore_scope: j.offshore_scope, comp_min: j.comp_min, comp_max: j.comp_max, summary: j.summary,
+  description: String(j.description || '').slice(0, 4000), apply_url: j.apply_url, source: j.source,
+  posted_at: j.posted_at, last_seen_at: j.scraped_at,
+});
 
-function leadsSql(jobs) {
-  const cols = ['job_id', 'title', 'company', 'category', 'location', 'offshore_scope', 'comp_min', 'comp_max',
-    'summary', 'description', 'apply_url', 'source', 'posted_at', 'last_seen_at'];
-  const update = cols.slice(1).map((c) => `${c}=excluded.${c}`).join(', ');
-  return jobs.map((j) => {
-    const values = [j.id, j.title, j.company, leadCategory(j.title), j.location, j.offshore_scope, j.comp_min, j.comp_max,
-      j.summary, String(j.description || '').slice(0, 4000), j.apply_url, j.source, j.posted_at, j.scraped_at];
-    return `insert into job_leads (${cols.join(', ')}) values (${values.map(sqlValue).join(', ')}) ` +
-      `on conflict(job_id) do update set ${update};`;
-  }).join('\n') + '\n';
-}
-
-/**
- * The jobs table, as SQL the workflow loads into D1.
- *
- * Closing rules: a company job closes when its company was read successfully
- * and the job was not there. Board feeds only show recent posts, so a board job
- * closes at its expiry date, or after 14 days without being seen.
- */
-function jobsSql(jobs) {
-  const cols = ['job_id', 'source_key', 'source_label', 'source_rank', 'company_id', 'title', 'company', 'category',
-    'role_group', 'hub', 'segment', 'level', 'location', 'offshore_scope', 'employment_type', 'comp_min', 'comp_max',
-    'pay_text', 'summary', 'description', 'apply_url', 'apply_mode', 'dedupe_key', 'posted_at', 'expires_at',
-    'first_seen_at', 'last_seen_at'];
-  const update = cols.filter((c) => c !== 'job_id' && c !== 'first_seen_at')
-    .map((c) => `${c}=excluded.${c}`).join(', ') + ", status='open', closed_at=null";
-  const now = sqlValue(RUN_AT);
-  const lines = jobs.filter((j) => /^https?:\/\//i.test(j.apply_url || '')).map((j) => {
-    const values = [j.id, j.source_key, j.source_label, rankOf(j), j.company_id, j.title, j.company, j.category,
-      j.role_group, j.hub, j.segment, j.level, j.location, j.offshore_scope, j.employment_type, j.comp_min, j.comp_max,
-      j.pay_text, j.summary, String(j.description || '').slice(0, 8000), j.apply_url, j.apply_mode, dedupeKey(j),
-      j.posted_at, j.expires_at, RUN_AT, RUN_AT];
-    return `insert into jobs (${cols.join(', ')}) values (${values.map(sqlValue).join(', ')}) ` +
-      `on conflict(job_id) do update set ${update};`;
-  });
-
-  const close = `update jobs set status='closed', closed_at=${now} where status='open'`;
-  const readOk = okResults.map((r) => sqlValue(r.company.id));
-  for (let i = 0; i < readOk.length; i += 50) {
-    lines.push(`${close} and source_key='companies' and last_seen_at < ${now} and company_id in (${readOk.slice(i, i + 50).join(', ')});`);
-  }
-  lines.push(`${close} and expires_at < ${now};`);
-  lines.push(`${close} and source_key <> 'employers' and last_seen_at < ${sqlValue(new Date(Date.parse(RUN_AT) - 14 * 864e5).toISOString())};`);
-  // The same job already stored from a lower-ranked source.
-  lines.push(`${close} and source_key <> 'employers' and exists (select 1 from jobs d where d.dedupe_key = jobs.dedupe_key and d.status='open' ` +
-    `and (d.source_rank < jobs.source_rank or (d.source_rank = jobs.source_rank and d.last_seen_at > jobs.last_seen_at)));`);
-
+/** Everything the site's database needs from this run. setup.js stores it. */
+function payloadFor(jobs, leads) {
   const runs = aggregatorResults.map((r) => ({
     key: r.key, label: r.label, found: r.found || 0, kept: r.jobs.length,
-    status: !r.ok ? 'failed' : r.warning ? 'partial' : 'ok', error: r.ok ? r.warning : r.reason,
+    status: !r.ok ? 'failed' : r.warning ? 'partial' : 'ok', error: (r.ok ? r.warning : r.reason) || null,
   }));
   if (results.length) {
     runs.push({
@@ -405,15 +362,18 @@ function jobsSql(jobs) {
       error: failed.length ? `${failed.length} could not be read: ${failed.map((r) => r.company.name).join(', ')}`.slice(0, 500) : null,
     });
   }
-  for (const r of runs) {
-    const v = [r.key, r.label, RUN_AT, r.status, r.error, r.kept].map(sqlValue).join(', ');
-    lines.push(`insert into job_sources (source_key, label, last_run_at, last_status, last_error, last_kept) values (${v}) ` +
-      `on conflict(source_key) do update set last_run_at=excluded.last_run_at, last_status=excluded.last_status, ` +
-      `last_error=excluded.last_error, last_kept=excluded.last_kept;`);
-    lines.push(`insert into scrape_runs (source_key, run_at, status, found, kept, error) values (` +
-      [r.key, RUN_AT, r.status, r.found, r.kept, r.error].map(sqlValue).join(', ') + ');');
-  }
-  return lines.join('\n') + '\n';
+  return {
+    jobs: jobs.map((j) => ({
+      job_id: j.id, source_key: j.source_key, source_label: j.source_label, source_rank: rankOf(j), company_id: j.company_id,
+      title: j.title, company: j.company, category: j.category, role_group: j.role_group, hub: j.hub, segment: j.segment,
+      level: j.level, location: j.location, offshore_scope: j.offshore_scope, employment_type: j.employment_type,
+      comp_min: j.comp_min ?? null, comp_max: j.comp_max ?? null, pay_text: j.pay_text, summary: j.summary,
+      description: String(j.description || '').slice(0, 8000), apply_url: j.apply_url, apply_mode: j.apply_mode,
+      dedupe_key: dedupeKey(j), posted_at: j.posted_at, expires_at: j.expires_at, first_seen_at: RUN_AT, last_seen_at: RUN_AT,
+    })),
+    leads: leads.map(leadRow),
+    finish: { run_at: RUN_AT, read_ok: okResults.map((r) => r.company.id), runs },
+  };
 }
 
 /* ==========================================================================
@@ -1392,15 +1352,13 @@ const deduped = [...byKey.values()].sort((a, b) => (b.posted_at || '').localeCom
 // older roles close.
 // Leads are taken before the board's cap, so none are lost to it.
 const leads = deduped.filter((j) => leadCategory(j.title));
-await writeFile('leads.sql', leadsSql(leads));
-console.log(`\nwrote leads.sql — ${leads.length} assistant leads`);
 
 // Everything collected this run, for the jobs table. Carried-over rows are left
 // out: D1 already has them, and re-sending them would fake a fresh sighting.
 const freshIds = new Set(fresh.map((j) => j.id));
 const forD1 = deduped.filter((j) => freshIds.has(j.id));
-await writeFile('jobs.sql', jobsSql(forD1));
-console.log(`wrote jobs.sql — ${forD1.length} jobs for the database`);
+await writeFile('jobs-payload.json', JSON.stringify(payloadFor(forD1, leads.filter((j) => freshIds.has(j.id)))));
+console.log(`\nwrote jobs-payload.json — ${forD1.length} jobs for the database`);
 
 const MAX_PUBLISHED = 100;
 const publishable = deduped.filter((j) => !AGGREGATORS[j.source_key]?.d1Only);

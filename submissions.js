@@ -130,7 +130,7 @@ async function forward(id, env) {
   const dest = job ? await destination(job, env) : { hold: 'no_email' };
   if (dest.hold) { await set('waiting', dest.hold); return 'waiting'; }
   if (!s.data_base64) { await set('review', 'The CV was removed before it could be sent.'); return 'review'; }
-  if (!env.RESEND_API_KEY || !env.RESEND_FROM) { await set('review', 'Email is not set up yet.'); return 'review'; }
+  if (!env.RESEND_API_KEY || !env.RESEND_FROM) { await set('review', `Sending is not set up yet. Email the CV to ${dest.to} yourself, then press Mark as sent.`); return 'review'; }
 
   // Claim it first, so two clicks can never send two emails.
   const mine = await env.DB.prepare(
@@ -165,14 +165,18 @@ async function forward(id, env) {
   } catch (err) { error = 'Email failed: ' + err.message; }
   if (error) { console.error(error); await set('review', error); return 'review'; }
 
+  await markSent(s, dest.to, env);
+  return 'forwarded';
+}
+
+async function markSent(s, to, env) {
   const now = inMs(0);
   await env.DB.batch([
-    env.DB.prepare("update cv_submissions set status = 'forwarded', reason = null, sent_to = ?1, forwarded_at = ?2, updated_at = ?2 where id = ?3").bind(dest.to, now, id),
+    env.DB.prepare("update cv_submissions set status = 'forwarded', reason = null, sent_to = ?1, forwarded_at = ?2, updated_at = ?2 where id = ?3").bind(to, now, s.id),
     env.DB.prepare(
       `update saved_jobs set stage = case when stage = 'saved' then 'applied' else stage end, applied_at = coalesce(applied_at, ?1), updated_at = ?1
        where trainee_id = ?2 and job_id = ?3`).bind(now, s.trainee_id, s.job_id),
   ]);
-  return 'forwarded';
 }
 
 /** Sends everything that was only waiting for this employer or company. */
@@ -256,6 +260,11 @@ async function adminSubmissionCv(request, env) {
 async function adminSubmissionAction(body, env) {
   const id = parseInt(body.id, 10) || 0;
   if (body.action === 'forward') return reply({ ok: true, status: await forward(id, env) });
+  if (body.action === 'sent') {
+    const s = await env.DB.prepare("select id, trainee_id, job_id from cv_submissions where id = ?1 and status in ('review','waiting')").bind(id).first();
+    if (s) await markSent(s, 'sent by hand', env);
+    return reply({ ok: true, status: 'forwarded' });
+  }
   if (body.action === 'decline') {
     await env.DB.prepare("update cv_submissions set status = 'declined', updated_at = ?1 where id = ?2 and status in ('review','waiting','checking')").bind(inMs(0), id).run();
     return reply({ ok: true, status: 'declined' });

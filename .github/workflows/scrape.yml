@@ -18,6 +18,10 @@ on:
     #        │ │ │ ┌─ month
     #        │ │ │ │ ┌─ day of week
     - cron: '23 7 * * *'
+  # Also after an update to the scraper or the database goes live.
+  push:
+    branches: [main]
+    paths: [run.js, schema.sql, setup.js, scripts/send-to-site.mjs, .github/workflows/scrape.yml]
   workflow_dispatch:
     inputs:
       hub:
@@ -40,14 +44,14 @@ jobs:
     timeout-minutes: 30
 
     env:
-      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # Where to send the jobs. Change this if the site moves to its own domain.
+      SITE: https://bridge-desk.thevirtualcircle.workers.dev
       # Optional. A free key from himalayas.app raises the request limit.
       HIMALAYAS_API_KEY: ${{ secrets.HIMALAYAS_API_KEY }}
 
-    # The only permission this needs: writing the feed back to the repo.
     permissions:
-      contents: write
+      contents: write     # commit the feed back to the repo
+      id-token: write     # prove to the site that this is our workflow
 
     steps:
       - uses: actions/checkout@v5
@@ -69,7 +73,7 @@ jobs:
       # re-probing every company's careers page when you just want a quick
       # scrape against the methods already resolved.
       - name: Detect ATS for new companies
-        if: github.event_name == 'schedule' || inputs.detect
+        if: github.event_name != 'workflow_dispatch' || inputs.detect
         run: node scripts/detect-ats.js
 
       # A single pass over every company when no hub is chosen. run.js merges
@@ -83,24 +87,12 @@ jobs:
         if: inputs.hub == 'business' || inputs.hub == 'legal'
         run: node run.js --hub=${{ inputs.hub }} --out=site/jobs.json
 
-      # Loads every job into D1, which is what the site and trainees read.
-      # Without the two Cloudflare secrets the site keeps using jobs.json, which
-      # leaves out Himalayas, the largest source.
-      - name: Load jobs into D1
-        run: |
-          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "::warning::CLOUDFLARE_API_TOKEN is not set, so the job database was not updated."
-            exit 0
-          fi
-          npx --yes wrangler@4.118.0 d1 execute bridgedesk-db --remote --file=jobs.sql --yes
-
-      # Loads VA leads into D1. Skipped until both repository secrets exist.
-      - name: Load VA leads into D1
-        if: env.CLOUDFLARE_API_TOKEN != ''
-        run: |
-          if grep -q '^insert' leads.sql; then
-            npx --yes wrangler@4.118.0 d1 execute bridgedesk-db --remote --file=leads.sql --yes
-          fi
+      # Upgrades the site's database if needed, then sends it every job. The
+      # feed below is still published if this fails, so the board stays up.
+      - name: Send jobs to the site
+        id: send
+        continue-on-error: true
+        run: node scripts/send-to-site.mjs
 
       # Guard against publishing a broken or empty feed. A scrape that fails
       # halfway should leave yesterday's feed in place, not replace it with
@@ -154,6 +146,12 @@ jobs:
             sleep 5
           done
           echo "Still couldn't push after 3 attempts."
+          exit 1
+
+      - name: Fail if the site was not updated
+        if: steps.send.outcome == 'failure'
+        run: |
+          echo "::error::The jobs did not reach the site. Open the 'Send jobs to the site' step to see why."
           exit 1
 
       - name: Report

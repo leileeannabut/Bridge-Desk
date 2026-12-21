@@ -3,9 +3,8 @@
 -- One database. Job applications, the talent pool, employer requests and
 -- matches, plus the job board itself, its sources, and trainee accounts.
 --
--- HOW TO RUN — from the project folder:
---   node scripts/migrate.mjs            checks the live database, changes nothing
---   node scripts/migrate.mjs --apply    backs up, then upgrades it
+-- HOW IT RUNS: by itself. setup.js compares this file with the live database
+-- after each update to main and adds what is missing.
 -- Safe to run more than once. Nothing here drops or rewrites existing data.
 -- ---------------------------------------------------------------------------
 
@@ -104,7 +103,7 @@ create table if not exists job_clicks (
 create index if not exists idx_clicks_job on job_clicks(job_id);
 
 -- Job leads scraped by run.js: assistant roles only (four categories).
--- Loaded from leads.sql. Re-loading updates a lead but never overwrites
+-- Re-loading updates a lead but never overwrites
 -- lead_status, notes or first_seen_at.
 create table if not exists job_leads (
   job_id          text primary key,     -- stable id from run.js, so no duplicates
@@ -203,7 +202,7 @@ create table if not exists scrape_runs (
 );
 create index if not exists idx_scrape_runs_source on scrape_runs(source_key, run_at);
 
--- Every job on the board. Filled by run.js through jobs.sql.
+-- Every job on the board. Filled by run.js through setup.js.
 create table if not exists jobs (
   job_id           text primary key,         -- stable id from run.js
   source_key       text not null,

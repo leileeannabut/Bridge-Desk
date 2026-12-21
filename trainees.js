@@ -83,7 +83,7 @@ async function getJob(request, env) {
    ========================================================================== */
 async function requestLink(request, env) {
   if (!env.RESEND_API_KEY || !env.RESEND_FROM) {
-    return reply({ error: 'Sign-in emails are not set up yet. Please contact BridgeDesk.' }, 503);
+    return reply({ error: 'Sign-in emails are not switched on yet. Please ask your BridgeDesk trainer for a sign-in link.' }, 503);
   }
   const email = text((await readBody(request)).email, 200)?.toLowerCase();
   if (!isEmail(email)) {
@@ -93,7 +93,7 @@ async function requestLink(request, env) {
   // Limits stop this form being used to flood someone's inbox.
   const ipHash = await sha256('bd:' + (request.headers.get('cf-connecting-ip') || 'unknown'));
   const recent = await env.DB.prepare(
-    `select (select count(*) from trainee_login_tokens where email = ?1 and created_at > ?2) as by_email,
+    `select (select count(*) from trainee_login_tokens where email = ?1 and created_at > ?2 and ip_hash <> 'admin') as by_email,
             (select count(*) from trainee_login_tokens where ip_hash = ?3 and created_at > ?4) as by_ip`
   ).bind(email, inMs(-15 * MIN), ipHash, inMs(-HOUR)).first();
   if (recent.by_email >= 3 || recent.by_ip >= 20) {
@@ -107,7 +107,7 @@ async function requestLink(request, env) {
   const token = randomToken();
   const hash = await sha256(token);
   await env.DB.batch([
-    env.DB.prepare('delete from trainee_login_tokens where created_at < ?1').bind(inMs(-DAY)),
+    env.DB.prepare('delete from trainee_login_tokens where expires_at < ?1').bind(inMs(-HOUR)),
     env.DB.prepare('delete from trainee_sessions where expires_at < ?1').bind(inMs(0)),
     env.DB.prepare('insert into trainee_login_tokens (token_hash, email, ip_hash, created_at, expires_at) values (?1,?2,?3,?4,?5)')
       .bind(hash, email, ipHash, inMs(0), inMs(LINK_MINUTES * MIN)),
@@ -135,6 +135,17 @@ async function requestLink(request, env) {
     return reply({ error: 'We could not send the email just now. Please try again in a few minutes.' }, 502);
   }
   return done;
+}
+
+/** A link the admin sends by hand, for before sign-in emails are set up. */
+async function adminSignInLink(request, body, env) {
+  const email = text(body.email, 200)?.toLowerCase();
+  if (!isEmail(email)) return reply({ error: 'Please enter a valid email address.' }, 400);
+  const token = randomToken();
+  await env.DB.prepare("insert into trainee_login_tokens (token_hash, email, ip_hash, created_at, expires_at) values (?1,?2,'admin',?3,?4)")
+    .bind(await sha256(token), email, inMs(0), inMs(DAY)).run();
+  const site = String(env.SITE_URL || new URL(request.url).origin).replace(/\/+$/, '');
+  return reply({ link: `${site}/trainee.html#signin=${token}` });
 }
 
 async function verifyLink(request, env) {
@@ -312,9 +323,11 @@ async function listMatches(me, env) {
     await env.DB.batch([
       env.DB.prepare('delete from trainee_matches where trainee_id = ?1 and dismissed = 0').bind(me.id),
       // A suggestion they hid stays hidden.
-      ...top.map((m) => env.DB.prepare(
-        'insert into trainee_matches (trainee_id, job_id, score, rationale, created_at) values (?1,?2,?3,?4,?5) on conflict do nothing'
-      ).bind(me.id, m.id, m.score, m.rationale, now)),
+      env.DB.prepare(
+        `insert into trainee_matches (trainee_id, job_id, score, rationale, created_at)
+         select ?1, json_extract(value,'$.id'), json_extract(value,'$.score'), json_extract(value,'$.rationale'), ?2
+         from json_each(?3) where true on conflict do nothing`
+      ).bind(me.id, now, JSON.stringify(top)),
       env.DB.prepare('update trainees set matched_at = ?1 where id = ?2').bind(now, me.id),
     ]);
   }
@@ -379,7 +392,7 @@ async function adminSetTrainee(body, env) {
 export async function traineeRoutes(request, env, ctx, requireAdmin) {
   const { pathname } = new URL(request.url);
   const route = `${request.method} ${pathname}`;
-  const known = /^\/api\/(jobs|job|auth\/\w+|me|me\/\w+|admin\/(sources|trainees|submissions|cv|contacts|listings))$/.test(pathname);
+  const known = /^\/api\/(jobs|job|auth\/\w+|me|me\/\w+|admin\/(signin-link|sources|trainees|submissions|cv|contacts|listings))$/.test(pathname);
   if (!known) return null;
   if (!env.DB) return reply({ error: 'No database configured.' }, 503);
 
@@ -399,6 +412,7 @@ export async function traineeRoutes(request, env, ctx, requireAdmin) {
     if (pathname.startsWith('/api/admin/')) {
       const denied = requireAdmin(request, env);
       if (denied) return denied;
+      if (route === 'POST /api/admin/signin-link') return await adminSignInLink(request, await readBody(request), env);
       if (route === 'GET /api/admin/sources') return await adminSources(env);
       if (route === 'POST /api/admin/sources') return await adminSetSource(await readBody(request), env);
       if (route === 'GET /api/admin/trainees') return await adminTrainees(env);

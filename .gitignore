@@ -3,7 +3,7 @@ node_modules/
 .DS_Store
 *.log
 leads.sql
-jobs.sql
+jobs-payload.json
 
 # Database backups hold real people's details. This repo is public.
 backups/

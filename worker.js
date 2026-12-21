@@ -22,6 +22,7 @@
  *   POST /api/admin/matches      update a match's status            (admin)
  *   /api/jobs, /api/auth/*, /api/me/*, /api/admin/sources, /api/admin/trainees
  *                                see trainees.js
+ *   /api/setup/*                 see setup.js
  *   anything else                the static site
  *
  * There is no fee-agreement gate. An employer's confirmation screen hands
@@ -32,6 +33,7 @@
  */
 
 import { traineeRoutes } from './trainees.js';
+import { setupRoutes } from './setup.js';
 import { releaseWaiting } from './submissions.js';
 
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8' };
@@ -1036,7 +1038,7 @@ export default {
     const { pathname } = new URL(request.url);
     const method = request.method;
 
-    const handled = await traineeRoutes(request, env, ctx, requireAdmin);
+    const handled = await setupRoutes(request, env) || await traineeRoutes(request, env, ctx, requireAdmin);
     if (handled) return handled;
 
     if (pathname === '/api/click' && method === 'POST') return recordClick(request, env);

@@ -8,7 +8,6 @@
     "build": "echo 'Static site - nothing to build.'",
     "detect": "node scripts/detect-ats.js",
     "detect:dry": "node scripts/detect-ats.js --dry",
-    "migrate": "node scripts/migrate.mjs",
     "scrape": "node run.js",
     "scrape:business": "node run.js --hub=business",
     "scrape:legal": "node run.js --hub=legal",
@@ -17,7 +16,7 @@
     "deploy": "wrangler deploy"
   },
   "engines": {
-    "node": ">=22.13"
+    "node": ">=20"
   },
   "devDependencies": {
     "wrangler": "4.118.0"
