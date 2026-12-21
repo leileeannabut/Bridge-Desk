@@ -13,22 +13,18 @@
  *   POST /api/me/unsave          remove a job from the tracker          (trainee)
  *   GET  /api/me/matches         suggested jobs with reasons            (trainee)
  *   POST /api/me/dismiss         hide one suggestion                    (trainee)
+ *   CV upload, checking and forwarding are in submissions.js
  *   GET/POST /api/admin/sources  see sources, turn one on or off        (admin)
  *   GET/POST /api/admin/trainees see trainees, block or unblock         (admin)
  */
 import { ROLE_GROUPS } from './roles.js';
+import { reply, text, inMs, isEmail, MIN, HOUR, DAY } from './shared.js';
+import { submissionRoutes } from './submissions.js';
 
 const LINK_MINUTES = 15;
 const SESSION_DAYS = 30;
 const MATCH_HOURS = 6;
 const STAGES = ['saved', 'applied', 'interview', 'hired', 'rejected'];
-
-const reply = (data, status = 200, headers = {}) => new Response(JSON.stringify(data), {
-  status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store', ...headers },
-});
-const text = (v, max) => (v == null ? null : String(v).trim().slice(0, max) || null);
-const inMs = (ms) => new Date(Date.now() + ms).toISOString();
-const MIN = 60e3, HOUR = 60 * MIN, DAY = 24 * HOUR;
 
 async function readBody(request) {
   try { const b = await request.json(); return b && typeof b === 'object' ? b : {}; } catch { return {}; }
@@ -90,7 +86,7 @@ async function requestLink(request, env) {
     return reply({ error: 'Sign-in emails are not set up yet. Please contact BridgeDesk.' }, 503);
   }
   const email = text((await readBody(request)).email, 200)?.toLowerCase();
-  if (!email || !/^[^\s@<>"',;]+@[^\s@<>"',;]+\.[^\s@<>"',;]+$/.test(email)) {
+  if (!isEmail(email)) {
     return reply({ error: 'Please enter a valid email address.' }, 400);
   }
 
@@ -230,8 +226,9 @@ async function saveProfile(me, body, env) {
 async function listSaved(me, env) {
   const { results } = await env.DB.prepare(
     `select s.job_id, s.job_title, s.company, s.apply_url, s.stage, s.notes, s.applied_at, s.updated_at,
-            j.source_label, j.apply_mode, coalesce(j.status, 'closed') as job_status
+            j.source_label, j.apply_mode, coalesce(j.status, 'closed') as job_status, c.status as cv_status, c.checks as cv_checks
      from saved_jobs s left join jobs j on j.job_id = s.job_id
+     left join cv_submissions c on c.trainee_id = s.trainee_id and c.job_id = s.job_id
      where s.trainee_id = ?1 order by s.updated_at desc limit 500`
   ).bind(me.id).all();
   return reply({ saved: results });
@@ -382,7 +379,7 @@ async function adminSetTrainee(body, env) {
 export async function traineeRoutes(request, env, ctx, requireAdmin) {
   const { pathname } = new URL(request.url);
   const route = `${request.method} ${pathname}`;
-  const known = /^\/api\/(jobs|job|auth\/\w+|me|me\/\w+|admin\/(sources|trainees))$/.test(pathname);
+  const known = /^\/api\/(jobs|job|auth\/\w+|me|me\/\w+|admin\/(sources|trainees|submissions|cv|contacts|listings))$/.test(pathname);
   if (!known) return null;
   if (!env.DB) return reply({ error: 'No database configured.' }, 503);
 
@@ -406,6 +403,8 @@ export async function traineeRoutes(request, env, ctx, requireAdmin) {
       if (route === 'POST /api/admin/sources') return await adminSetSource(await readBody(request), env);
       if (route === 'GET /api/admin/trainees') return await adminTrainees(env);
       if (route === 'POST /api/admin/trainees') return await adminSetTrainee(await readBody(request), env);
+      const res = await submissionRoutes(route, request, env, null, request.method === 'POST' ? await readBody(request) : null);
+      if (res) return res;
     }
 
     if (pathname === '/api/me' || pathname.startsWith('/api/me/')) {
@@ -419,6 +418,8 @@ export async function traineeRoutes(request, env, ctx, requireAdmin) {
       if (route === 'POST /api/me/unsave') return await unsaveJob(me, body, env);
       if (route === 'GET /api/me/matches') return await listMatches(me, env);
       if (route === 'POST /api/me/dismiss') return await dismissMatch(me, body, env);
+      const res = await submissionRoutes(route, request, env, me, body);
+      if (res) return res;
     }
     return reply({ error: 'Not found.' }, 404);
   } catch (err) {

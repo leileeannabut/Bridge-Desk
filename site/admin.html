@@ -92,6 +92,8 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
       <div class="tab" data-tab="employers" onclick="switchTab('employers')">Employers <span class="count" id="count-employers">–</span></div>
       <div class="tab" data-tab="matches" onclick="switchTab('matches')">Matches <span class="count" id="count-matches">–</span></div>
       <div class="tab" data-tab="jobs" onclick="switchTab('jobs')">Jobs <span class="count" id="count-jobs">–</span></div>
+      <div class="tab" data-tab="cvs" onclick="switchTab('cvs')">CVs <span class="count" id="count-cvs">–</span></div>
+      <div class="tab" data-tab="contacts" onclick="switchTab('contacts')">Hiring emails <span class="count" id="count-contacts">–</span></div>
       <div class="tab" data-tab="sources" onclick="switchTab('sources')">Sources <span class="count" id="count-sources">–</span></div>
       <div class="tab" data-tab="trainees" onclick="switchTab('trainees')">Trainees <span class="count" id="count-trainees">–</span></div>
       <div class="tab" data-tab="testimonials" onclick="switchTab('testimonials')">Testimonials <span class="count" id="count-testimonials">–</span></div>
@@ -136,6 +138,16 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
       <div class="toolbar">
         <button class="refresh" onclick="loadEmployers()">Refresh</button>
       </div>
+      <form id="listing-form" hidden style="background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px;margin-bottom:16px;display:none;gap:12px;max-width:720px;">
+        <strong id="listing-head"></strong>
+        <label>Job title<input name="title" required style="display:block;width:100%;padding:8px;"></label>
+        <label>Role type<select name="role_group" required style="display:block;width:100%;padding:8px;"></select></label>
+        <label>Pay (optional)<input name="pay_text" style="display:block;width:100%;padding:8px;"></label>
+        <label>Location<input name="location" style="display:block;width:100%;padding:8px;"></label>
+        <label>Description<textarea name="description" required rows="6" style="display:block;width:100%;padding:8px;"></textarea></label>
+        <label>Must-haves, one per line. CVs are checked against these.<textarea name="must_haves" required rows="4" style="display:block;width:100%;padding:8px;"></textarea></label>
+        <div><button class="small primary">Publish</button> <button type="button" class="small" id="listing-close" onclick="closeListing()">Take down</button> <button type="button" class="small" onclick="showListing(false)">Cancel</button></div>
+      </form>
       <div id="employers-table"></div>
     </div>
 
@@ -161,6 +173,20 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
         <button class="refresh" onclick="loadJobs()">Refresh</button>
       </div>
       <div id="jobs-table"></div>
+    </div>
+
+    <!-- CVS -->
+    <div class="panel" id="panel-cvs">
+      <p class="note">CVs that clearly meet a job's requirements are sent automatically. The rest wait here for you. The count is how many need your decision.</p>
+      <div class="toolbar"><button class="refresh" onclick="loadCvs()">Refresh</button></div>
+      <div id="cvs-table"></div>
+    </div>
+
+    <!-- HIRING EMAILS -->
+    <div class="panel" id="panel-contacts">
+      <p class="note">Add the address each company uses for applications. Saving one sends any CVs already waiting for that company. Clear it to stop forwarding.</p>
+      <div class="toolbar"><button class="refresh" onclick="loadContacts()">Refresh</button></div>
+      <div id="contacts-table"></div>
     </div>
 
     <!-- SOURCES -->
@@ -237,13 +263,15 @@ function switchTab(name){
   if (name === 'employers') loadEmployers();
   if (name === 'matches') loadMatches();
   if (name === 'jobs') loadJobs();
+  if (name === 'cvs') loadCvs();
+  if (name === 'contacts') loadContacts();
   if (name === 'sources') loadSources();
   if (name === 'trainees') loadTrainees();
   if (name === 'testimonials') loadTestimonialsAdmin();
 }
 
 function loadAll(){
-  loadApplications(); loadPool(); loadEmployers(); loadMatches(); loadJobs(); loadSources(); loadTrainees(); loadTestimonialsAdmin();
+  loadApplications(); loadPool(); loadEmployers(); loadMatches(); loadJobs(); loadCvs(); loadContacts(); loadSources(); loadTrainees(); loadTestimonialsAdmin();
 }
 
 /* ---------- APPLICATIONS ---------- */
@@ -325,14 +353,16 @@ async function loadEmployers(){
       <td>${e.tier === 'team' ? `Hire a Team (${esc(e.team_size)})` : 'Single hire'}</td>
       <td>${esc(e.roles_needed) || '—'}</td>
       <td>${esc(e.budget_range) || '—'}<br><span style="color:var(--ink-dim)">${esc(e.timeline) || '—'}</span></td>
-      <td><span class="pill ${esc(e.payment_status)}">${esc(e.payment_status)}</span></td>
+      <td><select class="status-select" onchange="setPayment('${esc(e.ref)}', this)">
+        <option value="link_sent" ${e.payment_status !== 'paid' ? 'selected' : ''}>Link sent</option><option value="paid" ${e.payment_status === 'paid' ? 'selected' : ''}>Paid</option></select></td>
       <td>
         <select class="status-select" onchange="setEmployerStatus('${esc(e.ref)}', this.value)">
           ${['new','reviewed','matching','placed','closed'].map(s =>
             `<option value="${s}" ${e.status === s ? 'selected' : ''}>${s}</option>`).join('')}
         </select>
       </td>
-      <td><button class="small primary" onclick="runMatch('${esc(e.ref)}')">Run Match</button></td>
+      <td><button class="small primary" onclick="runMatch('${esc(e.ref)}')">Run Match</button>
+        <button class="small" onclick="editListing('${esc(e.ref)}')">Job listing</button></td>
     </tr>`).join('')}</tbody></table>`;
 }
 async function setEmployerStatus(ref, status){
@@ -431,6 +461,93 @@ function renderJobsTable(){
       <td>${fmtDate(j.posted_at || j.scraped_at)}</td>
       <td>${j.apply_url ? `<a class="small" href="${esc(j.apply_url)}" target="_blank" rel="noopener">View Original Posting</a>` : '—'}</td>
     </tr>`).join('')}</tbody></table>`;
+}
+
+/* ---------- EMPLOYER LISTINGS AND PAYMENT ---------- */
+async function adminPost(path, body){
+  const res = await fetch(path, { method:'POST', headers: authHeaders(), body: JSON.stringify(body) });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) { alert(data.error || 'That change was not saved.'); return null; }
+  return data;
+}
+async function setPayment(ref, sel){
+  if (sel.value === 'paid' && !confirm('Mark the deposit as paid? Any CVs waiting for this employer will be emailed to them now.')) { sel.value = 'link_sent'; return; }
+  const r = await adminPost('/api/admin/employers', { ref, payment_status: sel.value });
+  if (r?.sent) alert(`${r.sent} waiting CV${r.sent === 1 ? '' : 's'} sent.`);
+}
+let listingRef = null;
+function showListing(on){ const f = document.getElementById('listing-form'); f.hidden = !on; f.style.display = on ? 'grid' : 'none'; if (on) f.scrollIntoView({ block:'center' }); }
+async function editListing(ref){
+  const res = await fetch('/api/admin/listings', { headers: authHeaders() });
+  const data = await res.json();
+  if (!res.ok) { alert(data.error); return; }
+  const now = data.listings.find(l => l.employer_ref === ref), f = document.getElementById('listing-form').elements;
+  listingRef = ref;
+  document.getElementById('listing-head').textContent = `Job listing for ${ref}` + (now ? (now.status === 'open' ? ' (on the site)' : ' (taken down)') : ' (not published)');
+  f.role_group.innerHTML = data.groups.map(g => `<option>${esc(g)}</option>`).join('');
+  for (const k of ['title','role_group','pay_text','location','description','must_haves']) f[k].value = now?.[k] || (k === 'location' ? 'Remote' : k === 'role_group' ? data.groups[0] : '');
+  document.getElementById('listing-close').hidden = now?.status !== 'open';
+  showListing(true);
+}
+document.getElementById('listing-form').addEventListener('submit', async e => {
+  e.preventDefault();
+  if (await adminPost('/api/admin/listings', { employer_ref: listingRef, ...Object.fromEntries(new FormData(e.target)) })) { showListing(false); alert('Published. It appears on the site within five minutes.'); }
+});
+async function closeListing(){ if (await adminPost('/api/admin/listings', { employer_ref: listingRef, close: true })) showListing(false); }
+
+/* ---------- CVS ---------- */
+const CV_REASON = { no_email: 'Waiting for a hiring email', unpaid: 'Waiting for the deposit' };
+async function loadCvs(){
+  const el = document.getElementById('cvs-table');
+  const res = await fetch('/api/admin/submissions', { headers: authHeaders() });
+  const data = await res.json();
+  if (!res.ok) { el.innerHTML = `<div class="empty">${esc(data.error)} Has the database upgrade been run?</div>`; return; }
+  document.getElementById('count-cvs').textContent = data.submissions.filter(s => s.status === 'review').length;
+  if (!data.submissions.length) { el.innerHTML = '<div class="empty">No CVs submitted yet.</div>'; return; }
+  const checks = s => { try { return JSON.parse(s.checks || '[]'); } catch { return []; } };
+  const mark = { met:'Met', not_met:'Not met', unclear:'Unclear' };
+  el.innerHTML = `<table><thead><tr><th>Trainee</th><th>Job</th><th>Check</th><th>Status</th><th></th></tr></thead><tbody>${data.submissions.map(s => `
+    <tr>
+      <td><strong>${esc(s.name)}</strong><br><span class="mono">${esc(s.email)}</span></td>
+      <td>${esc(s.job_title)}<br><span style="color:var(--ink-dim)">${esc(s.company)}</span></td>
+      <td>${s.score == null ? 'Not checked' : `<strong>${s.score}% met</strong>`}<div class="rationale">${checks(s).map(c => `${mark[c.result]}: ${esc(c.requirement)}${c.evidence ? ` (${esc(c.evidence)})` : ''}`).join('<br>')}</div></td>
+      <td>${esc({ review:'Needs your decision', waiting:'Passed', forwarded:'Sent', declined:'Declined', checking:'Checking', sending:'Sending' }[s.status])}<div class="rationale">${esc(s.sent_to ? 'to ' + s.sent_to : (CV_REASON[s.reason] || s.reason))}</div></td>
+      <td><button class="small" onclick="viewCv(${s.id})">View CV</button>
+        ${['review','checking'].includes(s.status) ? `<button class="small primary" onclick="cvAction(${s.id},'forward')">Forward</button>` : ''}
+        ${['review','waiting','checking'].includes(s.status) ? `<button class="small" onclick="cvAction(${s.id},'decline')">Decline</button>` : ''}</td>
+    </tr>`).join('')}</tbody></table>`;
+}
+async function cvAction(id, action){
+  const r = await adminPost('/api/admin/submissions', { id, action });
+  if (r && action === 'forward' && r.status !== 'forwarded') alert('Not sent yet. The status column says why.');
+  loadCvs();
+}
+async function viewCv(id){
+  const res = await fetch('/api/admin/cv?id=' + id, { headers: authHeaders() });
+  const data = await res.json();
+  if (!res.ok) { alert(data.error); return; }
+  const url = URL.createObjectURL(new Blob([Uint8Array.from(atob(data.data_base64), c => c.charCodeAt(0))], { type:'application/pdf' }));
+  const a = Object.assign(document.createElement('a'), { href: url, download: data.filename }); a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+}
+
+/* ---------- HIRING EMAILS ---------- */
+async function loadContacts(){
+  const el = document.getElementById('contacts-table');
+  const res = await fetch('/api/admin/contacts', { headers: authHeaders() });
+  const data = await res.json();
+  if (!res.ok) { el.innerHTML = `<div class="empty">${esc(data.error)} Has the database upgrade been run?</div>`; return; }
+  document.getElementById('count-contacts').textContent = data.contacts.filter(c => c.email).length;
+  if (!data.contacts.length) { el.innerHTML = '<div class="empty">No company career-page jobs are open right now.</div>'; return; }
+  el.innerHTML = `<table><thead><tr><th>Company</th><th>Open jobs</th><th>CVs waiting</th><th>Hiring email</th></tr></thead><tbody>${data.contacts.map(c => `
+    <tr><td><strong>${esc(c.company)}</strong></td><td>${c.open_jobs}</td><td>${c.waiting}</td>
+      <td><form onsubmit="setContact(event,'${esc(c.company_id)}')"><input type="email" name="email" aria-label="Hiring email for ${esc(c.company)}" value="${esc(c.email)}" style="padding:7px;min-width:240px;"> <button class="small">Save</button></form></td></tr>`).join('')}</tbody></table>`;
+}
+async function setContact(e, company_id){
+  e.preventDefault();
+  const r = await adminPost('/api/admin/contacts', { company_id, email: e.target.elements.email.value });
+  if (r?.sent) alert(`${r.sent} waiting CV${r.sent === 1 ? '' : 's'} sent.`);
+  if (r) loadContacts();
 }
 
 /* ---------- SOURCES ---------- */

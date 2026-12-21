@@ -27,6 +27,7 @@ const ADDED_COLUMNS = {
     ai_review_summary: 'text',
     ai_reviewed_at: 'text',
   },
+  jobs: { must_haves: 'text', employer_ref: 'text' },
 };
 
 const npx = process.platform === 'win32' ? 'npx.cmd' : 'npx';
@@ -72,13 +73,13 @@ const newTables = Object.keys(want).filter((t) => !live[t]);
 const conflicts = [];
 for (const [table, columns] of Object.entries(want)) {
   if (!live[table]) continue;
-  const missing = columns.filter((c) => !live[table].includes(c));
+  const missing = columns.filter((c) => !live[table].includes(c) && !ADDED_COLUMNS[table]?.[c]);
   if (missing.length) conflicts.push(`${table} is missing: ${missing.join(', ')}`);
 }
 const alters = [];
 for (const [table, columns] of Object.entries(ADDED_COLUMNS)) {
   for (const [name, type] of Object.entries(columns)) {
-    if (!(live[table] || []).includes(name)) alters.push(`alter table ${table} add column ${name} ${type};`);
+    if (!(live[table] || want[table] || []).includes(name)) alters.push(`alter table ${table} add column ${name} ${type};`);
   }
 }
 

@@ -374,6 +374,15 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
 .job-pay{font-weight:600;color:var(--ink);}
 .job-source{font-size:12.5px;color:var(--ink-dim);}
 .job-source a{color:var(--sky-deep);}
+.cv-consent{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin-bottom:18px;cursor:pointer;}
+.cv-consent input{width:18px;height:18px;margin-top:2px;flex:none;}
+.cv-checks{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px;font-size:14.5px;}
+.cv-checks b{display:block;font-size:12.5px;color:var(--ink-dim);}
+.cv-checks .met b{color:var(--sage-deep);} .cv-checks .not_met b{color:#a4432f;}
+#did-apply{position:fixed;left:16px;right:16px;bottom:16px;max-width:520px;margin:auto;z-index:60;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:0 12px 36px rgba(15,27,77,.25);padding:16px 18px;}
+#did-apply[hidden]{display:none;}
+#did-apply p{margin:0 0 12px;}
+#did-apply div{display:flex;gap:8px;flex-wrap:wrap;}
 .job-actions{display:grid;gap:8px;margin-top:auto;}
 .job-title{background:none;border:0;padding:0;text-align:left;font-family:inherit;color:inherit;display:block;}
 </style>
@@ -655,6 +664,7 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
     <button class="modal-close" onclick="closeModal('apply-overlay')">✕</button>
     <h3>Apply for this role</h3>
     <p class="sub" id="apply-modal-sub"></p>
+    <p class="sub"><a href="trainee.html">Sign in to My Jobs</a> to have your CV checked and sent to the employer automatically. Or apply here and BridgeDesk will review it.</p>
     <form id="apply-form">
       <div class="field-row">
         <div class="field"><label>Full name</label><input required id="apply-name"></div>
@@ -672,6 +682,30 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
     </form>
   </div>
 </div>
+
+<!-- Submit CV (signed-in trainees) -->
+<div class="overlay" id="cv-overlay">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close" onclick="closeModal('cv-overlay')">✕</button>
+    <h3>Submit your CV</h3>
+    <p class="sub" id="cv-sub"></p>
+    <form id="cv-form">
+      <div class="field">
+        <label for="cv-file" id="cv-label">Your CV</label>
+        <input type="file" id="cv-file" accept="application/pdf,.pdf">
+        <div class="file-hint" id="cv-hint">PDF, under 1MB. We'll keep it for your next application.</div>
+      </div>
+      <div class="field" id="cv-name-field"><label for="cv-name">Your full name</label><input id="cv-name" autocomplete="name"></div>
+      <div class="field"><label for="cv-note">Note to the employer (optional)</label><textarea id="cv-note" maxlength="2000"></textarea></div>
+      <label class="cv-consent"><input type="checkbox" id="cv-consent" required> <span>Check my CV with AI, and share it with this employer along with my name and email.</span></label>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Submit CV</button>
+    </form>
+    <div class="form-msg" id="cv-msg" role="status"></div>
+    <ul class="cv-checks" id="cv-checks"></ul>
+  </div>
+</div>
+
+<div id="did-apply" role="status" hidden></div>
 
 <!-- Join our pool -->
 <div class="overlay" id="pool-overlay">
@@ -902,7 +936,7 @@ async function loadJobs() {
 
 const groupName = j => j.role_group || j.category || 'Other';
 const isBoardJob = j => j.apply_mode === 'external' || String(j.id).startsWith('agg:');
-const sourceName = j => isBoardJob(j) ? (j.source_label || j.source || 'Job board') : 'Company career pages';
+const sourceName = j => j.source_key === 'employers' ? 'Hiring with BridgeDesk' : isBoardJob(j) ? (j.source_label || j.source || 'Job board') : 'Company career pages';
 const safeUrl = u => /^https?:\/\//i.test(u || '') ? u : '';
 
 /** Which jobs a signed-in trainee has saved. Signed-out visitors get null. */
@@ -912,6 +946,9 @@ async function loadSaved() {
     if (!res.ok) return;
     SAVED = Object.fromEntries((await res.json()).saved.map(s => [s.job_id, s.stage]));
     renderJobs();
+    // My Jobs links here with ?job= to open the Submit CV form directly.
+    const wanted = findJob(new URLSearchParams(location.search).get('job'));
+    if (wanted && !isBoardJob(wanted)) { history.replaceState(null, '', '/#jobs'); openCvModal(wanted); }
   } catch { /* saving is a bonus, never blocks the board */ }
 }
 
@@ -1053,7 +1090,7 @@ function applyButton(j, cls) {
   if (isBoardJob(j)) return url
     ? `<a class="btn ${cls}" href="${escapeHtml(url)}" target="_blank" rel="noopener" data-act="visit">Apply on ${escapeHtml(sourceName(j))}</a>`
     : '';
-  return `<button class="btn ${cls}" data-act="apply">Apply</button>`;
+  return `<button class="btn ${cls}" data-act="apply">Submit CV</button>`;
 }
 
 function saveButton(j, cls = '') {
@@ -1089,10 +1126,87 @@ function onJobAction(e) {
   const job = id && findJob(id);
   if (!job) return;
   if (el.dataset.act === 'open') openDetailModal(job);
-  if (el.dataset.act === 'apply') { closeModal('detail-overlay'); openApplyModal(job); }
+  if (el.dataset.act === 'apply') { closeModal('detail-overlay'); SAVED ? openCvModal(job) : openApplyModal(job); }
   if (el.dataset.act === 'save') saveJob(job.id);
-  if (el.dataset.act === 'visit') { trackInteraction(job, 'viewed'); if (!VIEWING_HISTORY) renderJobs(); }
+  if (el.dataset.act === 'visit') { trackInteraction(job, 'viewed'); if (SAVED && (SAVED[job.id] || 'saved') === 'saved') VISITED = job; if (!VIEWING_HISTORY) renderJobs(); }
 }
+/* ---------- submit CV ---------- */
+let cvJob = null, cvStored = null;
+const CV_RESULT = { met: 'Shown in your CV', not_met: 'Not met', unclear: 'Not clear from your CV' };
+const cvMsg = (text, cls) => { const m = document.getElementById('cv-msg'); m.textContent = text; m.className = 'form-msg' + (text ? ' show ' + cls : ''); };
+
+async function openCvModal(job) {
+  cvJob = job;
+  document.getElementById('cv-form').reset();
+  document.getElementById('cv-form').hidden = false;
+  document.getElementById('cv-checks').innerHTML = '';
+  cvMsg('', '');
+  document.getElementById('cv-sub').textContent = `${job.title} at ${job.company}. We check your CV against the job, then send it to the employer for you.`;
+  document.getElementById('cv-overlay').classList.add('open');
+  trackInteraction(job, 'viewed');
+  try {
+    const [cv, me] = await Promise.all([fetch('/api/me/cv').then(r => r.json()), fetch('/api/me').then(r => r.json())]);
+    cvStored = cv.cv;
+    document.getElementById('cv-label').textContent = cvStored ? 'Replace your CV (optional)' : 'Your CV';
+    document.getElementById('cv-hint').textContent = cvStored ? `We'll send ${cvStored.filename}.` : "PDF, under 1MB. We'll keep it for your next application.";
+    document.getElementById('cv-name').value = me.name || '';
+    document.getElementById('cv-name-field').hidden = Boolean(me.name);
+    cvProfile = me;
+  } catch { cvMsg('We could not load your CV. Please close this and try again.', 'err'); }
+}
+let cvProfile = null;
+
+document.getElementById('cv-form').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const btn = e.target.querySelector('button'), input = document.getElementById('cv-file');
+  const post = async (path, body) => {
+    const res = await fetch(path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(data.error || 'Something went wrong. Please try again.');
+    return data;
+  };
+  btn.disabled = true;
+  try {
+    if (!cvStored && !input.files[0]) throw new Error('Please choose your CV.');
+    if (!cvProfile?.name) {
+      const name = document.getElementById('cv-name').value.trim();
+      if (!name) throw new Error('Please enter your name.');
+      await post('/api/me', { ...cvProfile, name }); cvProfile.name = name;
+    }
+    if (input.files[0]) {
+      await post('/api/me/cv', { filename: input.files[0].name, data: await fileToDataUrl(input) });
+      cvStored = { filename: input.files[0].name }; input.value = '';
+    }
+    cvMsg('Checking your CV against the job. This can take up to a minute.', 'ok');
+    const r = await post('/api/me/submit', { job_id: cvJob.id, note: document.getElementById('cv-note').value, consent: document.getElementById('cv-consent').checked });
+    e.target.hidden = true;
+    cvMsg({
+      forwarded: `Your CV was sent to ${cvJob.company}. They'll reply to your email.`,
+      waiting: "Your CV passed the check. We'll send it as soon as the employer is ready to receive applications.",
+    }[r.status] || (r.checks.length
+      ? "Your CV doesn't clearly show everything this job asks for, so BridgeDesk will review it before it goes out. If something is missing, update your CV and submit again."
+      : 'We have your CV. BridgeDesk will review it before it goes out.'), 'ok');
+    document.getElementById('cv-checks').innerHTML = r.checks.map(c => `<li class="${c.result}"><b>${CV_RESULT[c.result]}</b>${escapeHtml(c.requirement)}</li>`).join('');
+    SAVED[cvJob.id] = r.status === 'forwarded' ? 'applied' : (SAVED[cvJob.id] || 'saved');
+    if (r.status === 'forwarded') trackInteraction(cvJob, 'applied');
+    renderJobs();
+  } catch (err) { cvMsg(err.message, 'err'); }
+  btn.disabled = false;
+});
+
+/* ---------- "Did you apply?" after a visit to a job board ---------- */
+let VISITED = null;
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden || !VISITED) return;
+  const job = VISITED, box = document.getElementById('did-apply');
+  VISITED = null;
+  box.innerHTML = `<p>Did you apply for <strong>${escapeHtml(job.title)}</strong>?</p><div><button class="btn btn-primary btn-sm">Yes, track it</button><button class="btn btn-ghost btn-sm">Not yet</button></div>`;
+  box.hidden = false;
+  const [yes, no] = box.querySelectorAll('button');
+  yes.onclick = () => { box.hidden = true; saveJob(job.id, 'applied'); trackInteraction(job, 'applied'); };
+  no.onclick = () => { box.hidden = true; };
+});
+
 document.getElementById('job-list').addEventListener('click', onJobAction);
 document.getElementById('detail-actions').addEventListener('click', onJobAction);
 document.getElementById('filters').addEventListener('click', e => { const c = e.target.closest('[data-filter]'); if (c) setFilter(c.dataset.filter); });

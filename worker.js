@@ -32,6 +32,7 @@
  */
 
 import { traineeRoutes } from './trainees.js';
+import { releaseWaiting } from './submissions.js';
 
 const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8' };
 
@@ -797,7 +798,12 @@ async function updateEmployer(request, env) {
   await env.DB.prepare(
     'update employer_requests set status = coalesce(?1, status), payment_status = coalesce(?2, payment_status) where ref = ?3'
   ).bind(clean(body.status, 40), clean(body.payment_status, 40), clean(body.ref, 20)).run();
-  return json({ ok: true });
+  // A paid deposit unlocks the CVs that were waiting for this employer.
+  let sent = 0;
+  if (body.payment_status === 'paid') {
+    try { sent = await releaseWaiting(env, { employerRef: clean(body.ref, 20) }); } catch (err) { console.error('release', err.message); }
+  }
+  return json({ ok: true, sent });
 }
 
 /* ==========================================================================

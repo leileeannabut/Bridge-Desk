@@ -225,6 +225,8 @@ create table if not exists jobs (
   pay_text         text,                     -- pay as advertised, e.g. "USD 5-6.50 / hour"
   summary          text,
   description      text,
+  must_haves       text,                     -- one per line, for employer listings
+  employer_ref     text,                     -- employer_requests.ref, when posted through BridgeDesk
   apply_url        text not null,
   apply_mode       text not null default 'external',  -- external / bridgedesk
   dedupe_key       text not null,
@@ -305,7 +307,48 @@ create table if not exists trainee_matches (
   primary key (trainee_id, job_id)
 );
 
+-- One stored CV per trainee, PDF only.
+create table if not exists trainee_cvs (
+  trainee_id   integer primary key references trainees(id),
+  filename     text not null,
+  data_base64  text not null,
+  updated_at   text not null
+);
+
+-- Each CV submitted for a job: the check, where it went, and why it is waiting.
+create table if not exists cv_submissions (
+  id             integer primary key autoincrement,
+  ref            text not null unique,
+  trainee_id     integer not null references trainees(id),
+  job_id         text not null,
+  job_title      text not null,
+  company        text,
+  note           text,
+  status         text not null,              -- checking / review / waiting / sending / forwarded / declined
+  reason         text,                       -- no_email / unpaid, or a sentence for the admin
+  score          integer,                    -- share of requirements clearly met
+  checks         text,                       -- JSON: requirement, result, evidence
+  summary        text,
+  attempts       integer not null default 1,
+  cv_updated_at  text,
+  sent_to        text,
+  forwarded_at   text,
+  created_at     text not null,
+  updated_at     text not null,
+  unique (trainee_id, job_id)
+);
+create index if not exists idx_cv_submissions_status on cv_submissions(status, updated_at);
+create index if not exists idx_cv_submissions_job on cv_submissions(job_id);
+
+-- The hiring email for a company whose jobs come from its career page.
+create table if not exists company_contacts (
+  company_id  text primary key,
+  email       text not null,
+  updated_at  text not null
+);
+
 insert into job_sources (source_key, label, credit_url) values
+  ('employers', 'Employers on BridgeDesk', null),
   ('companies', 'Company career pages', null),
   ('himalayas', 'Himalayas', 'https://himalayas.app'),
   ('weworkremotely', 'We Work Remotely', 'https://weworkremotely.com'),

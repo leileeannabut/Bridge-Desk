@@ -387,9 +387,9 @@ function jobsSql(jobs) {
     lines.push(`${close} and source_key='companies' and last_seen_at < ${now} and company_id in (${readOk.slice(i, i + 50).join(', ')});`);
   }
   lines.push(`${close} and expires_at < ${now};`);
-  lines.push(`${close} and last_seen_at < ${sqlValue(new Date(Date.parse(RUN_AT) - 14 * 864e5).toISOString())};`);
+  lines.push(`${close} and source_key <> 'employers' and last_seen_at < ${sqlValue(new Date(Date.parse(RUN_AT) - 14 * 864e5).toISOString())};`);
   // The same job already stored from a lower-ranked source.
-  lines.push(`${close} and exists (select 1 from jobs d where d.dedupe_key = jobs.dedupe_key and d.status='open' ` +
+  lines.push(`${close} and source_key <> 'employers' and exists (select 1 from jobs d where d.dedupe_key = jobs.dedupe_key and d.status='open' ` +
     `and (d.source_rank < jobs.source_rank or (d.source_rank = jobs.source_rank and d.last_seen_at > jobs.last_seen_at)));`);
 
   const runs = aggregatorResults.map((r) => ({

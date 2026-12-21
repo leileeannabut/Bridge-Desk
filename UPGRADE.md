@@ -27,6 +27,12 @@ In the Cloudflare dashboard, open the `bridge-desk` Worker > Settings > Variable
 
 Skip any that are already set for outreach emails.
 
+CV checks also need your Claude API key. If Role DNA already works on your site, it's set. If not:
+
+    npx wrangler secret put ANTHROPIC_API_KEY
+
+Without it, every submitted CV waits for you in Admin > CVs instead of being checked and sent.
+
 ## 3. Let the scraper fill the database
 In GitHub: repo Settings > Secrets and variables > Actions. Add these if missing:
 
@@ -43,6 +49,11 @@ Push these files to `main`. Then in GitHub: Actions > Scrape jobs > Run workflow
 - The job board shows more jobs and an "All sources" menu.
 - Admin > Sources shows a result for each source.
 - My Jobs: request a link with your own email and sign in.
+
+## 6. Submit CV
+- **Company jobs:** Admin > Hiring emails. Add each company's application address.
+- **Employers who post with you:** Admin > Employers > Job listing. Add the must-haves CVs are checked against. CVs are held until you mark the deposit as Paid.
+- **CVs that don't clearly pass:** Admin > CVs. You forward or decline them.
 
 ## To undo
 Restore the previous files on `main`. The new tables can stay, because the old site ignores them.

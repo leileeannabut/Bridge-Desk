@@ -172,8 +172,8 @@ async function open(name) {
   } catch (err) { if (me) $('view').innerHTML = `<p class="msg bad">${esc(err.message)}</p>`; }
 }
 
-const applyLink = j => !link(j.apply_url) ? '' : j.apply_mode === 'bridgedesk'
-  ? '<a class="btn btn-main" href="/#jobs">Apply on the job board</a>'
+const applyLink = j => j.apply_mode !== 'bridgedesk' && !link(j.apply_url) ? '' : j.apply_mode === 'bridgedesk'
+  ? `<a class="btn btn-main" href="/?job=${encodeURIComponent(j.id || j.job_id)}#jobs">Submit CV</a>`
   : `<a class="btn btn-main" href="${link(j.apply_url)}" target="_blank" rel="noopener">Apply on ${esc(j.source_label || 'the original site')}</a>`;
 const credit = j => j.source_label && j.apply_mode !== 'bridgedesk' ? ` · via <a href="${link(j.apply_url)}" target="_blank" rel="noopener">${esc(j.source_label)}</a>` : '';
 
@@ -195,16 +195,30 @@ function renderMatches({ matches, needs_profile }) {
     </article>`).join('')}</div>`;
 }
 
+const CV_STATUS = {
+  checking: 'Your CV is being checked.', sending: 'Your CV is being sent.', forwarded: 'BridgeDesk sent your CV to the employer.',
+  waiting: "Your CV passed the check. We'll send it when the employer is ready.", declined: 'BridgeDesk did not send this one.',
+  review: 'BridgeDesk is reviewing your CV before it goes out.',
+};
+function cvLine(j) {
+  if (!j.cv_status) return '';
+  let gaps = [];
+  if (j.cv_status === 'review' || j.cv_status === 'declined') { try { gaps = JSON.parse(j.cv_checks || '[]').filter(c => c.result !== 'met'); } catch { } }
+  return `<div class="msg">${CV_STATUS[j.cv_status] || ''}${gaps.length ? ` Your CV doesn't clearly show: ${gaps.map(c => esc(c.requirement)).join('; ')}.` : ''}</div>`;
+}
+const canSubmit = j => j.apply_mode !== 'bridgedesk' || !j.cv_status || j.cv_status === 'review';
+
 function renderSaved(rows) {
   if (!rows.length) { $('view').innerHTML = '<div class="panel empty"><p>Jobs you save appear here, so you can track each application.</p><a class="btn btn-main" href="/#jobs">Browse jobs</a></div>'; return; }
   $('view').innerHTML = `<div class="list">${rows.map((j, i) => `
     <article class="job" data-id="${esc(j.job_id)}">
       <div><h3>${esc(j.job_title)}</h3><p class="meta">${esc(j.company)}${credit(j)}${j.applied_at ? ' · applied ' + new Date(j.applied_at).toLocaleDateString() : ''}${j.job_status === 'closed' ? ' · <span class="closed">No longer open</span>' : ''}</p></div>
+      ${cvLine(j)}
       <div class="track">
         <div><label for="s${i}">Stage</label><select id="s${i}" data-field="stage">${Object.entries(STAGES).map(([k, v]) => `<option value="${k}"${k === j.stage ? ' selected' : ''}>${v}</option>`).join('')}</select></div>
         <div><label for="n${i}">Notes</label><textarea id="n${i}" data-field="notes" maxlength="2000">${esc(j.notes)}</textarea></div>
       </div>
-      <div class="actions">${j.job_status === 'open' ? applyLink(j) : ''}<button class="btn btn-text" data-do="unsave">Remove</button><span class="meta" data-status role="status"></span></div>
+      <div class="actions">${j.job_status === 'open' && canSubmit(j) ? applyLink(j) : ''}<button class="btn btn-text" data-do="unsave">Remove</button><span class="meta" data-status role="status"></span></div>
     </article>`).join('')}</div>`;
 }
 
@@ -241,9 +255,13 @@ function renderProfile() {
       <div><label for="p-years">Years of experience</label><input id="p-years" inputmode="decimal" value="${esc(me.years_experience)}"></div>
     </div>
     <div><label for="p-tz">Hours you can work</label><input id="p-tz" value="${esc(me.timezone_overlap)}" placeholder="9am-5pm US Eastern"></div>
+    <div><label for="p-cv">CV</label><input id="p-cv" type="file" accept="application/pdf,.pdf"><p class="hint" id="p-cv-now">PDF, under 1MB.</p></div>
     <div class="actions"><button class="btn btn-main">Save and see my matches</button><span class="meta" role="status"></span></div>
     <p class="hint">Signed in as ${esc(me.email)}.${me.in_pool ? ' Your talent-pool profile is connected.' : ''}</p>
   </form>`;
+  const showCv = cv => { $('p-cv-now').innerHTML = cv ? `Stored: ${esc(cv.filename)}. Choose a file to replace it. <button type="button" class="btn-text" id="p-cv-del" style="border:0;cursor:pointer;text-decoration:underline;font:inherit;">Remove</button>` : 'PDF, under 1MB. We use it when you submit your CV for a job.'; };
+  api('/api/me/cv').then(d => { if ($('p-cv-now')) showCv(d.cv); }).catch(() => {});
+  $('p-cv-now').addEventListener('click', async e => { if (e.target.id !== 'p-cv-del') return; try { await api('/api/me/cv', { remove: true }); showCv(null); } catch (err) { alert(err.message); } });
   $('view').querySelector('form').addEventListener('submit', async e => {
     e.preventDefault();
     const status = e.target.querySelector('[role=status]');
@@ -252,13 +270,27 @@ function renderProfile() {
       skills: $('p-skills').value, name: $('p-name').value, years_experience: $('p-years').value, timezone_overlap: $('p-tz').value,
     };
     status.textContent = 'Saving…';
-    try { await api('/api/me', next); Object.assign(me, next); $('hello').textContent = me.name ? `Hi, ${me.name.split(' ')[0]}` : 'My Jobs'; open('matches'); }
+    try {
+      const file = $('p-cv').files[0];
+      if (file) {
+        if (file.size > 1024 * 1024) throw new Error('That PDF is over 1MB. Please choose a smaller one.');
+        const data = await new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(r.result); r.onerror = () => no(new Error('We could not read that file.')); r.readAsDataURL(file); });
+        await api('/api/me/cv', { filename: file.name, data });
+      }
+      await api('/api/me', next); Object.assign(me, next); $('hello').textContent = me.name ? `Hi, ${me.name.split(' ')[0]}` : 'My Jobs'; open('matches'); }
     catch (err) { status.textContent = err.message; }
   });
 }
 
-const token = location.hash.match(/^#signin=([\w-]+)$/)?.[1];
-if (token) { history.replaceState(null, '', location.pathname); confirmLink(token); } else start();
+/* Also runs on hashchange: pasting the link into a tab already on this page
+   changes the address without reloading it. */
+function takeLink() {
+  const token = location.hash.match(/^#signin=([\w-]+)$/)?.[1];
+  if (token) { history.replaceState(null, '', location.pathname); confirmLink(token); }
+  return Boolean(token);
+}
+window.addEventListener('hashchange', takeLink);
+if (!takeLink()) start();
 </script>
 </body>
 </html>
