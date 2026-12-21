@@ -74,7 +74,8 @@ async function plan(env) {
       if (!now.includes(col)) { newColumns.push(`${table}.${col}`); run.push(`alter table ${table} add column ${col} ${type}`); }
     }
   }
-  return { ready: !newTables.length && !newColumns.length && !conflicts.length, newTables, newColumns, conflicts, run };
+  const layouts = Object.fromEntries(results.filter((r) => r.type === 'table' && conflicts.some((c) => c.startsWith(r.name + ':'))).map((r) => [r.name, r.sql]));
+  return { ready: !newTables.length && !newColumns.length && !conflicts.length, newTables, newColumns, conflicts, run, layouts, tables: Object.keys(live) };
 }
 
 async function migrate(env) {
@@ -168,8 +169,8 @@ export async function setupRoutes(request, env) {
   if (!env.DB) return reply({ error: 'No database configured.' }, 503);
   try {
     if (route === 'GET /api/setup/status') {
-      const { ready, newTables, newColumns, conflicts } = await plan(env);
-      return reply({ version: 1, ready, new_tables: newTables, new_columns: newColumns, conflicts });
+      const { ready, newTables, newColumns, conflicts, layouts, tables } = await plan(env);
+      return reply({ version: 1, ready, new_tables: newTables, new_columns: newColumns, conflicts, layouts, tables });
     }
     if (route !== 'POST /api/setup/migrate' && route !== 'POST /api/setup/jobs') return reply({ error: 'Not found.' }, 404);
     if (!await isOurWorkflow(request)) return reply({ error: 'Only the scrape workflow can do this.' }, 401);
