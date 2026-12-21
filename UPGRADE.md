@@ -20,7 +20,7 @@ Verify your domain at resend.com, then:
 
     npx wrangler secret put RESEND_API_KEY
 
-In the Cloudflare dashboard, open the `bridgedesk` Worker > Settings > Variables and add:
+In the Cloudflare dashboard, open the `bridge-desk` Worker > Settings > Variables and add:
 
 - `RESEND_FROM`: for example `BridgeDesk <hello@yourdomain.com>`
 - `SITE_URL`: your site's address, for example `https://yourdomain.com`
@@ -31,7 +31,7 @@ Skip any that are already set for outreach emails.
 In GitHub: repo Settings > Secrets and variables > Actions. Add these if missing:
 
 - `CLOUDFLARE_API_TOKEN`: a Cloudflare token with **D1 Edit** permission
-- `CLOUDFLARE_ACCOUNT_ID`
+- `CLOUDFLARE_ACCOUNT_ID`: `3a63af688ad86ed91ad99d76d5474a9b`
 - `HIMALAYAS_API_KEY`: optional, a free key that raises the request limit
 
 Without the two Cloudflare secrets, Himalayas jobs cannot appear on the site.
