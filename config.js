@@ -183,7 +183,7 @@ export const COMPANIES = [
     id: "oyster-hr", name: "Oyster HR", hub: "business",
     careersUrl: "https://www.oysterhr.com/careers", website: "https://www.oysterhr.com",
     state: "Remote (US)", segment: "Global Employment Platform",
-    verified: false, method: null, atsSlug: null, active: true,
+    verified: false, method: "ashby", atsSlug: "oyster", active: true,
   },
   {
     id: "multiplier", name: "Multiplier", hub: "business",
@@ -236,7 +236,7 @@ export const COMPANIES = [
     id: "ironclad", name: "Ironclad", hub: "legal",
     careersUrl: "https://ironcladapp.com/careers/", website: "https://ironcladapp.com",
     state: "San Francisco, CA", segment: "Contract Lifecycle Management",
-    verified: false, method: null, atsSlug: null, active: true,
+    verified: false, method: "ashby", atsSlug: "ironcladhq", active: true,
   },
   {
     id: "clio", name: "Clio", hub: "legal",
@@ -248,7 +248,7 @@ export const COMPANIES = [
     id: "spotdraft", name: "SpotDraft", hub: "legal",
     careersUrl: "https://www.spotdraft.com/careers", website: "https://www.spotdraft.com",
     state: "Remote (US)", segment: "Contract Management Software",
-    verified: false, method: null, atsSlug: null, active: true,
+    verified: false, method: "ashby", atsSlug: "spotdraft", active: true,
   },
   {
     id: "everlaw", name: "Everlaw", hub: "legal",
@@ -303,17 +303,17 @@ export const COMPANIES = [
   { id: "papaya-global", name: "Papaya Global", hub: "hr-tech", careersUrl: "https://www.papayaglobal.com/careers/", website: "https://www.papayaglobal.com", segment: "Global Payroll Platform", verified: false, method: null, atsSlug: null, active: true },
   { id: "toptal", name: "Toptal", hub: "business", careersUrl: "https://www.toptal.com/careers", website: "https://www.toptal.com", segment: "Freelance Talent Network (fully remote)", verified: false, method: "dom", atsSlug: null, active: true },
   { id: "athyna", name: "Athyna", hub: "business", careersUrl: "https://athyna.com/careers", website: "https://athyna.com", segment: "Global Talent Matching", verified: false, method: null, atsSlug: null, active: true },
-  { id: "brightwheel", name: "Brightwheel", hub: "business", careersUrl: "https://mybrightwheel.com/careers", website: "https://mybrightwheel.com", segment: "Childcare Management Software", verified: false, method: null, atsSlug: null, active: true },
+  { id: "brightwheel", name: "Brightwheel", hub: "business", careersUrl: "https://mybrightwheel.com/careers", website: "https://mybrightwheel.com", segment: "Childcare Management Software", verified: false, method: "ashby", atsSlug: "brightwheel", active: true },
   { id: "papermark", name: "Attentive", hub: "business", careersUrl: "https://www.attentive.com/careers", website: "https://www.attentive.com", segment: "SMS Marketing Platform", verified: false, method: null, atsSlug: null, active: true },
   { id: "postscript", name: "Postscript", hub: "business", careersUrl: "https://postscript.io/careers", website: "https://postscript.io", segment: "SMS Marketing for Shopify (remote-first)", verified: false, method: null, atsSlug: null, active: true },
   { id: "gorgias", name: "Gorgias", hub: "business", careersUrl: "https://www.gorgias.com/careers", website: "https://www.gorgias.com", segment: "E-commerce Helpdesk Software", verified: false, method: "dom", atsSlug: null, active: true },
   { id: "clockwise", name: "Clockwise", hub: "saas", careersUrl: "https://www.getclockwise.com/careers", website: "https://www.getclockwise.com", segment: "Calendar Scheduling AI", verified: false, method: null, atsSlug: null, active: true },
   { id: "motion", name: "Motion", hub: "saas", careersUrl: "https://www.usemotion.com/careers", website: "https://www.usemotion.com", segment: "AI Calendar & Task Manager", verified: false, method: null, atsSlug: null, active: true },
-  { id: "runway", name: "Runway Financial", hub: "fintech", careersUrl: "https://www.runway.com/careers", website: "https://www.runway.com", segment: "Financial Planning Software", verified: false, method: null, atsSlug: null, active: true },
+  { id: "runway", name: "Runway Financial", hub: "fintech", careersUrl: "https://www.runway.com/careers", website: "https://www.runway.com", segment: "Financial Planning Software", verified: false, method: "ashby", atsSlug: "runway-ml", active: true },
   { id: "bench-accounting", name: "Bench Accounting", hub: "fintech", careersUrl: "https://bench.co/careers/", website: "https://bench.co", segment: "Bookkeeping Service (remote-first)", verified: false, method: null, atsSlug: null, active: true },
   { id: "brightside", name: "Truework", hub: "fintech", careersUrl: "https://www.truework.com/careers", website: "https://www.truework.com", segment: "Income & Employment Verification", verified: false, method: null, atsSlug: null, active: true },
-  { id: "modern-treasury", name: "Modern Treasury", hub: "fintech", careersUrl: "https://www.moderntreasury.com/careers", website: "https://www.moderntreasury.com", segment: "Payment Operations Platform", verified: false, method: null, atsSlug: null, active: true },
-  { id: "highbeam", name: "Highbeam", hub: "fintech", careersUrl: "https://www.highbeam.co/careers", website: "https://www.highbeam.co", segment: "Banking for E-commerce", verified: false, method: null, atsSlug: null, active: true },
+  { id: "modern-treasury", name: "Modern Treasury", hub: "fintech", careersUrl: "https://www.moderntreasury.com/careers", website: "https://www.moderntreasury.com", segment: "Payment Operations Platform", verified: false, method: "ashby", atsSlug: "moderntreasury", active: true },
+  { id: "highbeam", name: "Highbeam", hub: "fintech", careersUrl: "https://www.highbeam.co/careers", website: "https://www.highbeam.co", segment: "Banking for E-commerce", verified: false, method: "ashby", atsSlug: "highbeam", active: true },
   { id: "clio-legal", name: "Filevine", hub: "legaltech", careersUrl: "https://www.filevine.com/careers/", website: "https://www.filevine.com", segment: "Legal Case Management Software", verified: false, method: "dom", atsSlug: null, active: true },
   { id: "lawgeex", name: "LawGeex", hub: "legaltech", careersUrl: "https://www.lawgeex.com/careers/", website: "https://www.lawgeex.com", segment: "AI Contract Review", verified: false, method: null, atsSlug: null, active: true },
   { id: "juro", name: "Juro", hub: "legaltech", careersUrl: "https://juro.com/careers", website: "https://juro.com", segment: "Contract Collaboration Platform", verified: false, method: null, atsSlug: null, active: true },
@@ -331,7 +331,7 @@ export const COMPANIES = [
   { id: "gem", name: "Gem", hub: "hr-tech", careersUrl: "https://www.gem.com/careers", website: "https://www.gem.com", segment: "Recruiting CRM", verified: false, method: null, atsSlug: null, active: true },
   { id: "levels-fyi", name: "Levels.fyi", hub: "hr-tech", careersUrl: "https://www.levels.fyi/careers", website: "https://www.levels.fyi", segment: "Compensation Data Platform", verified: false, method: null, atsSlug: null, active: true },
   { id: "hopin", name: "RB2B", hub: "saas", careersUrl: "https://www.rb2b.com/careers", website: "https://www.rb2b.com", segment: "Website Visitor Identification", verified: false, method: null, atsSlug: null, active: true },
-  { id: "close-crm", name: "Close", hub: "saas", careersUrl: "https://close.com/careers/", website: "https://close.com", segment: "CRM for Startups (fully remote)", verified: false, method: null, atsSlug: null, active: true },
+  { id: "close-crm", name: "Close", hub: "saas", careersUrl: "https://close.com/careers/", website: "https://close.com", segment: "CRM for Startups (fully remote)", verified: false, method: "ashby", atsSlug: "close", active: true },
   { id: "float-com", name: "Float", hub: "saas", careersUrl: "https://www.float.com/careers", website: "https://www.float.com", segment: "Resource Scheduling Software", verified: false, method: null, atsSlug: null, active: true },
   { id: "timely-app", name: "Timely", hub: "saas", careersUrl: "https://timelyapp.com/careers", website: "https://timelyapp.com", segment: "Automatic Time Tracking (remote-first)", verified: false, method: null, atsSlug: null, active: true },
   { id: "hubstaff", name: "Hubstaff", hub: "saas", careersUrl: "https://hubstaff.com/jobs", website: "https://hubstaff.com", segment: "Time Tracking & Workforce Software", verified: false, method: null, atsSlug: null, active: true },
@@ -352,7 +352,7 @@ export const COMPANIES = [
 
   // Canada
   { id: "shopify", name: "Shopify", hub: "saas", careersUrl: "https://www.shopify.com/careers", website: "https://www.shopify.com", segment: "E-commerce Platform (remote-first)", country: "Canada", verified: false, method: "dom", atsSlug: null, active: true },
-  { id: "wealthsimple", name: "Wealthsimple", hub: "fintech", careersUrl: "https://www.wealthsimple.com/en-ca/careers", website: "https://www.wealthsimple.com", segment: "Personal Finance Platform", country: "Canada", verified: false, method: null, atsSlug: null, active: true },
+  { id: "wealthsimple", name: "Wealthsimple", hub: "fintech", careersUrl: "https://www.wealthsimple.com/en-ca/careers", website: "https://www.wealthsimple.com", segment: "Personal Finance Platform", country: "Canada", verified: false, method: "ashby", atsSlug: "wealthsimple", active: true },
   { id: "clearco", name: "Clearco", hub: "fintech", careersUrl: "https://clear.co/careers/", website: "https://clear.co", segment: "Revenue-Based Financing", country: "Canada", verified: false, method: "dom", atsSlug: null, active: true },
 
   // Singapore
@@ -385,7 +385,7 @@ export const COMPANIES = [
   // Fully distributed / no single HQ that matters for hiring
   // (Deel and Remote already appear above in the US section — not repeated here)
   { id: "gitlab", name: "GitLab", hub: "saas", careersUrl: "https://about.gitlab.com/jobs/", website: "https://about.gitlab.com", segment: "DevOps Platform (all-remote)", country: "Global / Remote", verified: false, method: "dom", atsSlug: null, active: true },
-  { id: "andela", name: "Andela", hub: "business", careersUrl: "https://andela.com/careers/", website: "https://andela.com", segment: "Global Remote Talent Network", country: "Global / Remote", verified: false, method: null, atsSlug: null, active: true },
+  { id: "andela", name: "Andela", hub: "business", careersUrl: "https://andela.com/careers/", website: "https://andela.com", segment: "Global Remote Talent Network", country: "Global / Remote", verified: false, method: "ashby", atsSlug: "andela", active: true },
 
   // Germany
   { id: "n26", name: "N26", hub: "fintech", careersUrl: "https://n26.com/en/careers", website: "https://n26.com", segment: "Digital Bank", country: "Germany", verified: false, method: "dom", atsSlug: null, active: true },
@@ -445,7 +445,7 @@ export const COMPANIES = [
   { id: "paystack", name: "Paystack", hub: "fintech", careersUrl: "https://paystack.com/careers", website: "https://paystack.com", segment: "Payments Infrastructure", country: "Nigeria", verified: false, method: null, atsSlug: null, active: true },
 
   // Kenya
-  { id: "m-kopa", name: "M-KOPA", hub: "fintech", careersUrl: "https://www.m-kopa.com/careers/", website: "https://www.m-kopa.com", segment: "Asset Financing / Fintech", country: "Kenya", verified: false, method: null, atsSlug: null, active: true },
+  { id: "m-kopa", name: "M-KOPA", hub: "fintech", careersUrl: "https://www.m-kopa.com/careers/", website: "https://www.m-kopa.com", segment: "Asset Financing / Fintech", country: "Kenya", verified: false, method: "ashby", atsSlug: "M-KOPA", active: true },
 
   // India
   { id: "razorpay", name: "Razorpay", hub: "fintech", careersUrl: "https://razorpay.com/jobs/", website: "https://razorpay.com", segment: "Payments Platform", country: "India", verified: false, method: "greenhouse", atsSlug: "razorpaysoftwareprivatelimited", active: true },
@@ -483,7 +483,7 @@ export const COMPANIES = [
   { id: "hootsuite", name: "Hootsuite", hub: "saas", careersUrl: "https://www.hootsuite.com/careers", website: "https://www.hootsuite.com", segment: "Social Media Management Software", country: "Canada", verified: false, method: null, atsSlug: null, active: true },
   { id: "lightspeed", name: "Lightspeed Commerce", hub: "saas", careersUrl: "https://www.lightspeedhq.com/careers/", website: "https://www.lightspeedhq.com", segment: "POS & E-commerce Platform", country: "Canada", verified: false, method: "dom", atsSlug: null, active: true },
   { id: "faire", name: "Faire", hub: "business", careersUrl: "https://www.faire.com/careers", website: "https://www.faire.com", segment: "Wholesale Marketplace", country: "Canada / US", verified: false, method: null, atsSlug: null, active: true },
-  { id: "borrowell", name: "Borrowell", hub: "fintech", careersUrl: "https://borrowell.com/careers", website: "https://borrowell.com", segment: "Credit Score & Personal Finance", country: "Canada", verified: false, method: null, atsSlug: null, active: true },
+  { id: "borrowell", name: "Borrowell", hub: "fintech", careersUrl: "https://borrowell.com/careers", website: "https://borrowell.com", segment: "Credit Score & Personal Finance", country: "Canada", verified: false, method: "workable", atsSlug: "borrowell", active: true },
   { id: "ada-support", name: "Ada", hub: "saas", careersUrl: "https://www.ada.cx/careers/", website: "https://www.ada.cx", segment: "AI Customer Service Platform", country: "Canada", verified: false, method: null, atsSlug: null, active: true },
 
   // Australia (additional)
@@ -639,7 +639,7 @@ export const COMPANIES = [
   { id: "np-digital", name: "NP Digital", hub: "business", careersUrl: "https://npdigital.com/careers/", website: "https://npdigital.com", segment: "Digital Marketing Agency", country: "United States", verified: false, method: null, atsSlug: null, active: true },
   { id: "webfx", name: "WebFX", hub: "business", careersUrl: "https://www.webfx.com/careers/", website: "https://www.webfx.com", segment: "Digital Marketing Agency", country: "United States", verified: false, method: "lever", atsSlug: "webfx", active: true },
   { id: "ignite-visibility", name: "Ignite Visibility", hub: "business", careersUrl: "https://ignitevisibility.com/careers/", website: "https://ignitevisibility.com", segment: "Digital Marketing Agency", country: "United States", verified: false, method: null, atsSlug: null, active: true },
-  { id: "directive-consulting", name: "Directive Consulting", hub: "business", careersUrl: "https://directiveconsulting.com/careers/", website: "https://directiveconsulting.com", segment: "B2B Marketing Agency", country: "United States", verified: false, method: null, atsSlug: null, active: true },
+  { id: "directive-consulting", name: "Directive Consulting", hub: "business", careersUrl: "https://directiveconsulting.com/careers/", website: "https://directiveconsulting.com", segment: "B2B Marketing Agency", country: "United States", verified: false, method: "ashby", atsSlug: "directive", active: true },
 
   // DTC e-commerce brands (classic Filipino VA client base — order support, content, ads ops)
   { id: "gymshark", name: "Gymshark", hub: "business", careersUrl: "https://careers.gymshark.com/", website: "https://www.gymshark.com", segment: "Fitness Apparel DTC Brand", country: "United Kingdom", verified: false, method: "dom", atsSlug: null, active: true },
@@ -657,7 +657,7 @@ export const COMPANIES = [
   // Education / e-learning
   { id: "coursera", name: "Coursera", hub: "saas", careersUrl: "https://www.coursera.org/about/careers", website: "https://www.coursera.org", segment: "Online Learning Platform", country: "United States", verified: false, method: "dom", atsSlug: null, active: true },
   { id: "udemy", name: "Udemy", hub: "saas", careersUrl: "https://about.udemy.com/careers/", website: "https://www.udemy.com", segment: "Online Learning Marketplace", country: "United States", verified: false, method: null, atsSlug: null, active: true },
-  { id: "skillshare", name: "Skillshare", hub: "saas", careersUrl: "https://www.skillshare.com/en/careers", website: "https://www.skillshare.com", segment: "Creative Online Learning Platform", country: "United States", verified: false, method: null, atsSlug: null, active: true },
+  { id: "skillshare", name: "Skillshare", hub: "saas", careersUrl: "https://www.skillshare.com/en/careers", website: "https://www.skillshare.com", segment: "Creative Online Learning Platform", country: "United States", verified: false, method: "workable", atsSlug: "skillshare", active: true },
   { id: "masterclass", name: "MasterClass", hub: "business", careersUrl: "https://www.masterclass.com/careers", website: "https://www.masterclass.com", segment: "Online Learning / Celebrity-taught Courses", country: "United States", verified: false, method: null, atsSlug: null, active: true },
 
   // Telehealth (patient coordination, intake support)
