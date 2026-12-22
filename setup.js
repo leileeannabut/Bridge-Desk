@@ -112,7 +112,7 @@ function upsert(env, table, columns, keep, rows, extra = '') {
   ).bind(JSON.stringify(rows));
 }
 
-async function storeJobs(body, env) {
+export async function storeJobs(body, env) {
   const jobs = (Array.isArray(body.jobs) ? body.jobs : []).filter((j) => j.job_id && j.title && /^https?:\/\//i.test(j.apply_url || ''));
   // The live job_leads table was made for VA roles and refuses any other category.
   const leads = (Array.isArray(body.leads) ? body.leads : []).filter((l) => l.category === 'Virtual Assistant');
@@ -122,7 +122,7 @@ async function storeJobs(body, env) {
 
   // The last batch carries the run summary and closes what has gone.
   if (body.finish) {
-    const { run_at: at, read_ok: readOk = [], runs = [] } = body.finish;
+    const { run_at: at, rules_since: rulesSince = '', read_ok: readOk = [], runs = [] } = body.finish;
     const close = "update bd_jobs set status='closed', closed_at=?1 where status='open'";
     steps.push(
       // The company was read, and the job was not there any more.
@@ -130,6 +130,8 @@ async function storeJobs(body, env) {
       env.DB.prepare(`${close} and expires_at < ?1`).bind(at),
       // Boards only show recent posts, so absence alone means nothing for 14 days.
       env.DB.prepare(`${close} and source_key <> 'employers' and last_seen_at < ?2`).bind(at, new Date(Date.parse(at) - 14 * DAY).toISOString()),
+      // Stored under older, looser rules (RULES_SINCE in filter.js) and not taken again since.
+      env.DB.prepare(`${close} and source_key <> 'employers' and last_seen_at < ?2`).bind(at, String(rulesSince)),
       // The same job already stored from a better source.
       env.DB.prepare(`${close} and source_key <> 'employers' and exists (select 1 from bd_jobs d where d.dedupe_key = bd_jobs.dedupe_key and d.status='open'
         and (d.source_rank < bd_jobs.source_rank or (d.source_rank = bd_jobs.source_rank and d.last_seen_at > bd_jobs.last_seen_at)))`).bind(at),
