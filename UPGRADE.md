@@ -17,6 +17,12 @@ Works like the LMS. The steps are at the top of `google/send-mail.gs`. In short:
 - Until it's on, use Admin > Trainees > Create sign-in link, and in Admin > CVs, send the CV yourself and press Mark as sent.
 - Cold outreach still needs Resend and a domain. Sending it from a personal Gmail risks the account.
 
+## Sign in with The Virtual Circle
+Trainees and admins can use their LMS login here. The first time, they sign in the usual way once (emailed link, or the admin key) and press Connect. The old ways keep working.
+
+- An admin's connection opens Admin with no key. To take it away, delete their row in `bd_sso_links`.
+- Changing `ADMIN_KEY` does not remove connections.
+
 ## CV checks
 These need `ANTHROPIC_API_KEY` as a secret in the same place. If Role DNA works on your site, it's already set. Without it, every CV waits for you in Admin > CVs.
 

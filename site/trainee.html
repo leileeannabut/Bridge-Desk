@@ -89,6 +89,14 @@ legend{font-weight:600;font-size:14px;padding:0;margin-bottom:8px;}
       <button class="btn btn-main" style="width:100%;margin-top:16px;">Email me a sign-in link</button>
     </form>
     <button id="confirm" class="btn btn-main" hidden>Sign in</button>
+    <a class="btn btn-ghost" id="portal-btn" style="display:block;text-align:center;" href="/api/sso/start">Sign in with The Virtual Circle</a>
+    <p class="hint">Use your VA Bootcamp login. The first time, you connect it to your BridgeDesk account.</p>
+  </section>
+
+  <section id="connect" class="panel" style="margin-bottom:18px;" hidden>
+    <p><b>Connect your Virtual Circle login?</b> <span id="connect-who"></span></p>
+    <div id="connect-msg" class="msg bad" role="status" hidden></div>
+    <p><button class="btn btn-main" id="connect-yes">Connect</button> <button class="btn btn-ghost" id="connect-no">Not now</button></p>
   </section>
 
   <section id="app" hidden>
@@ -142,13 +150,40 @@ function confirmLink(token) {
   $('email-form').hidden = true; $('confirm').hidden = false; $('confirm').focus();
   $('confirm').onclick = async () => {
     $('confirm').disabled = true;
-    try { await api('/api/auth/verify', { token }); await start(); }
+    try { await api('/api/auth/verify', { token }); await start(); await portalLogin(); }
     catch (err) { showSignIn(err.message, true); }
     $('confirm').disabled = false;
   };
 }
 
 $('signout').addEventListener('click', async () => { me = null; await api('/api/auth/logout', {}).catch(() => {}); showSignIn('You are signed out.'); });
+
+/* ---------- Sign in with The Virtual Circle ---------- */
+const SSO_NOTES = {
+  expired: 'That sign-in has expired. Please choose "Sign in with The Virtual Circle" again.',
+  unavailable: 'We could not reach The Virtual Circle just now. Please try again, or use your email.',
+  account: 'Your Virtual Circle account is not active. Please contact your trainer.',
+  blocked: 'This account is not active. Please contact BridgeDesk.',
+};
+async function portalLogin() {
+  const problem = SSO_NOTES[new URLSearchParams(location.search).get('sso')];
+  if (problem) { history.replaceState(null, '', location.pathname); if (!me) note(problem, true); return; }
+  const { pending } = await api('/api/sso/pending').catch(() => ({}));
+  if (!pending || pending.admin) return;
+  if (!me) {
+    $('portal-btn').hidden = true; $('portal-btn').style.display = 'none';
+    if ($('confirm').hidden) note(`Hi ${pending.name}. Sign in once with your email so we know this BridgeDesk account is yours. Open the link on this device within 30 minutes, then press Connect.`);
+    return;
+  }
+  $('connect-who').textContent = `Next time, ${pending.name}'s Virtual Circle login will open this account (${me.email}).`;
+  $('connect').hidden = false;
+}
+$('connect-yes').addEventListener('click', async () => {
+  $('connect-yes').disabled = true;
+  try { await api('/api/sso/link', {}); $('connect').innerHTML = '<p role="status"><b>Connected.</b> You can now sign in with The Virtual Circle.</p>'; }
+  catch (err) { $('connect-msg').textContent = err.message; $('connect-msg').hidden = false; $('connect-yes').disabled = false; }
+});
+$('connect-no').addEventListener('click', async () => { $('connect').hidden = true; await api('/api/sso/cancel', {}).catch(() => {}); });
 
 async function start() {
   try { me = await api('/api/me'); }
@@ -297,7 +332,7 @@ function takeLink() {
   return Boolean(token);
 }
 window.addEventListener('hashchange', takeLink);
-if (!takeLink()) start();
+if (!takeLink()) start().then(portalLogin);
 </script>
 </body>
 </html>

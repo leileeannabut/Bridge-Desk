@@ -79,7 +79,8 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
   <p>Enter the admin key to continue.</p>
   <input type="password" id="login-key" placeholder="Admin key" autocomplete="off">
   <button onclick="doLogin()">Sign in</button>
-  <div id="login-err"></div>
+  <div id="login-err" role="status"></div>
+  <p><a id="portal-btn" href="/api/sso/start">Sign in with The Virtual Circle</a></p>
 </div>
 
 <div id="app" style="display:none;">
@@ -233,6 +234,36 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
 <script>
 let ADMIN_KEY = null;
 
+function openAdmin(){
+  document.getElementById('login-screen').style.display = 'none';
+  document.getElementById('app').style.display = 'block';
+  loadAll();
+  offerConnect();
+}
+
+/* A Portal admin login waiting to be connected (sso.js). */
+async function pendingLogin(){
+  const { pending } = await fetch('/api/sso/pending', { cache: 'no-store' }).then(r => r.json()).catch(() => ({}));
+  return pending && pending.admin ? pending : null;
+}
+async function offerConnect(){
+  const pending = await pendingLogin();
+  if (!pending) return;
+  const yes = confirm(`Connect ${pending.name}'s Virtual Circle admin login to BridgeDesk Admin?\n\nNext time it will open this page without the admin key.`);
+  const res = await fetch(yes ? '/api/sso/link' : '/api/sso/cancel', { method: 'POST', headers: authHeaders(), body: '{}' });
+  if (yes) alert(res.ok ? 'Connected.' : (await res.json().catch(() => ({}))).error || 'Could not connect. Please try again.');
+}
+/* Already signed in, with the key or a connected Portal login. */
+async function resume(){
+  const res = await fetch('/api/admin/session', { cache: 'no-store' }).catch(() => null);
+  if (res && res.ok) return openAdmin();
+  const pending = await pendingLogin();
+  if (pending) {
+    document.getElementById('portal-btn').style.display = 'none';
+    document.getElementById('login-err').textContent = `Hi ${pending.name}. Enter the admin key once to connect your Virtual Circle login.`;
+  }
+}
+
 async function doLogin(){
   const key = document.getElementById('login-key').value.trim();
   const errEl = document.getElementById('login-err');
@@ -245,9 +276,7 @@ async function doLogin(){
     });
     if (!res.ok) { errEl.textContent = 'Wrong key.'; return; }
     ADMIN_KEY = key;
-    document.getElementById('login-screen').style.display = 'none';
-    document.getElementById('app').style.display = 'block';
-    loadAll();
+    openAdmin();
   } catch { errEl.textContent = 'Could not reach the server.'; }
 }
 
@@ -687,6 +716,7 @@ async function setTestimonialStatus(ref, status){
   if (!await adminPost('/api/admin/testimonials', { ref, status })) loadTestimonialsAdmin();
 }
 
+resume();
 document.getElementById('login-key').addEventListener('keydown', e => { if (e.key === 'Enter') doLogin(); });
 </script>
 </body>

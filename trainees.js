@@ -20,6 +20,7 @@
 import { ROLE_GROUPS } from './roles.js';
 import { reply, text, inMs, isEmail, MIN, HOUR, DAY } from './shared.js';
 import { mailProvider, sendMail, SIGN_IN_RESERVE } from './mail.js';
+import { sha256, randomToken } from './sso.js';
 import { submissionRoutes } from './submissions.js';
 
 const LINK_MINUTES = 15;
@@ -29,16 +30,6 @@ const STAGES = ['saved', 'applied', 'interview', 'hired', 'rejected'];
 
 async function readBody(request) {
   try { const b = await request.json(); return b && typeof b === 'object' ? b : {}; } catch { return {}; }
-}
-
-async function sha256(s) {
-  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));
-  return [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
-}
-
-function randomToken() {
-  const bytes = crypto.getRandomValues(new Uint8Array(32));
-  return btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 }
 
 /* ==========================================================================
@@ -179,13 +170,21 @@ async function verifyLink(request, env) {
     }
   }
 
+  return reply({ ok: true }, 200, { 'set-cookie': await newSession(env, me.id) });
+}
+
+/** Starts a session and returns its cookie, or null when the account is not active. */
+export async function newSession(env, traineeId) {
+  const now = inMs(0);
+  const me = await env.DB.prepare("select id from bd_trainees where id = ?1 and status = 'active'").bind(traineeId).first();
+  if (!me) return null;
   const session = randomToken();
   await env.DB.batch([
     env.DB.prepare('update bd_trainees set last_login_at = ?1 where id = ?2').bind(now, me.id),
     env.DB.prepare('insert into bd_sessions (token_hash, trainee_id, created_at, expires_at) values (?1,?2,?3,?4)')
       .bind(await sha256(session), me.id, now, inMs(SESSION_DAYS * DAY)),
   ]);
-  return reply({ ok: true }, 200, { 'set-cookie': cookie(session, SESSION_DAYS * 86400) });
+  return cookie(session, SESSION_DAYS * 86400);
 }
 
 const groupFromPool = (category) => ({
@@ -196,7 +195,7 @@ const groupFromPool = (category) => ({
 const cookie = (value, age) => `bd_trainee=${value}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=${age}`;
 const sessionToken = (request) => (request.headers.get('cookie') || '').match(/(?:^|;\s*)bd_trainee=([\w-]+)/)?.[1];
 
-async function currentTrainee(request, env) {
+export async function currentTrainee(request, env) {
   const token = sessionToken(request);
   if (!token) return null;
   return env.DB.prepare(
@@ -410,7 +409,7 @@ export async function traineeRoutes(request, env, ctx, requireAdmin) {
     if (route === 'POST /api/auth/logout') return await logout(request, env);
 
     if (pathname.startsWith('/api/admin/')) {
-      const denied = requireAdmin(request, env);
+      const denied = await requireAdmin(request, env);
       if (denied) return denied;
       if (route === 'POST /api/admin/signin-link') return await adminSignInLink(request, await readBody(request), env);
       if (route === 'GET /api/admin/mail') return reply({ provider: mailProvider(env) });

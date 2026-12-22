@@ -280,6 +280,33 @@ create table if not exists bd_sessions (
 );
 create index if not exists idx_bd_trainee_sessions_trainee on bd_sessions(trainee_id);
 
+-- "Sign in with The Virtual Circle" (sso.js). A Portal account opens a
+-- BridgeDesk account only after its owner connected the two once.
+create table if not exists bd_sso_links (
+  portal_uid     text primary key,               -- the Portal account's id; 'master' is its Master Account
+  is_admin       integer not null default 0,     -- 1 opens Admin, 0 opens trainee_id
+  trainee_id     integer unique references bd_trainees(id),
+  name           text,
+  created_at     text not null,
+  last_login_at  text
+);
+create table if not exists bd_sso_pending (      -- waiting to be connected, 30 minutes
+  token_hash  text primary key,
+  portal_uid  text not null,
+  name        text,
+  is_admin    integer not null default 0,
+  expires_at  text not null
+);
+create table if not exists bd_sso_used (         -- each ticket works once
+  ticket_hash  text primary key,
+  expires_at   text not null
+);
+create table if not exists bd_admin_sessions (
+  token_hash  text primary key,
+  portal_uid  text not null,
+  expires_at  text not null
+);
+
 -- A trainee's tracker. Title, company and link are copied in, so the record
 -- still reads properly after the job closes.
 create table if not exists bd_saved_jobs (
