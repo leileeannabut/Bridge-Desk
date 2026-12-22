@@ -13,9 +13,10 @@
  *   does not clearly pass, or the check could not run     -> review, a person decides
  * The check never rejects anyone by itself.
  *
- * Needs ANTHROPIC_API_KEY (the check) and RESEND_API_KEY + RESEND_FROM (email).
+ * Needs ANTHROPIC_API_KEY (the check) and email set up (mail.js).
  */
 import { ROLE_GROUPS } from './roles.js';
+import { mailProvider, sendMail, CV_RESERVE } from './mail.js';
 import { reply, text, inMs, isEmail, DAY } from './shared.js';
 
 const MAX_CV_BYTES = 1024 * 1024;
@@ -130,7 +131,7 @@ async function forward(id, env) {
   const dest = job ? await destination(job, env) : { hold: 'no_email' };
   if (dest.hold) { await set('waiting', dest.hold); return 'waiting'; }
   if (!s.data_base64) { await set('review', 'The CV was removed before it could be sent.'); return 'review'; }
-  if (!env.RESEND_API_KEY || !env.RESEND_FROM) { await set('review', `Sending is not set up yet. Email the CV to ${dest.to} yourself, then press Mark as sent.`); return 'review'; }
+  if (!mailProvider(env)) { await set('review', `Sending is not set up yet. Email the CV to ${dest.to} yourself, then press Mark as sent.`); return 'review'; }
 
   // Claim it first, so two clicks can never send two emails.
   const mine = await env.DB.prepare(
@@ -150,20 +151,17 @@ async function forward(id, env) {
     'BridgeDesk compared the CV with your job post using AI. Please confirm the details with the applicant.',
     `If you'd rather not receive applications from BridgeDesk, write to ${env.CONTACT_EMAIL || 'bridgedesk@gmail.com'} and we'll stop.`, '', 'BridgeDesk',
   ];
-  let error = null;
-  try {
-    const res = await fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', authorization: `Bearer ${env.RESEND_API_KEY}`, 'idempotency-key': `cv-${s.ref}` },
-      body: JSON.stringify({
-        from: env.RESEND_FROM, to: dest.to, reply_to: s.trainee_email,
-        subject: `Application for ${oneLine(s.job_title)}: ${name}`.slice(0, 200),
-        text: lines.join('\n'), attachments: [{ filename: s.filename, content: s.data_base64 }],
-      }),
-    });
-    if (!res.ok) error = `Email failed (${res.status}): ${(await res.text()).slice(0, 200)}`;
-  } catch (err) { error = 'Email failed: ' + err.message; }
-  if (error) { console.error(error); await set('review', error); return 'review'; }
+  const sent = await sendMail(env, {
+    id: `cv-${s.ref}`, to: dest.to, replyTo: s.trainee_email, reserve: CV_RESERVE,
+    subject: `Application for ${oneLine(s.job_title)}: ${name}`.slice(0, 200),
+    text: lines.join('\n'), attachments: [{ filename: s.filename, content: s.data_base64 }],
+  });
+  if (!sent.ok) {
+    console.error('cv email:', sent.error);
+    // Out of emails for today: it goes by itself after the next daily scrape.
+    if (sent.quota) { await set('waiting', 'quota'); return 'waiting'; }
+    await set('review', sent.error); return 'review';
+  }
 
   await markSent(s, dest.to, env);
   return 'forwarded';
@@ -177,6 +175,12 @@ async function markSent(s, to, env) {
       `update bd_saved_jobs set stage = case when stage = 'saved' then 'applied' else stage end, applied_at = coalesce(applied_at, ?1), updated_at = ?1
        where trainee_id = ?2 and job_id = ?3`).bind(now, s.trainee_id, s.job_id),
   ]);
+}
+
+/** Tries again for CVs held back by the daily email limit. Run after each scrape. */
+export async function retryQuota(env) {
+  const { results } = await env.DB.prepare("select id from bd_cv_submissions where status = 'waiting' and reason = 'quota' order by updated_at limit 10").all();
+  for (const r of results) if (await forward(r.id, env) === 'waiting') break;
 }
 
 /** Sends everything that was only waiting for this employer or company. */

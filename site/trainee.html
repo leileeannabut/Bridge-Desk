@@ -80,7 +80,7 @@ legend{font-weight:600;font-size:14px;padding:0;margin-bottom:8px;}
 
   <section id="signin" class="panel" hidden>
     <div><h1>Sign in to My Jobs</h1></div>
-    <p>Save jobs, track your applications and see roles that suit you. We'll email you a link, so there's no password.</p>
+    <p>Save jobs, track your applications and see roles that suit you. <span id="how">We'll email you a link, so there's no password.</span></p>
     <div id="signin-msg" class="msg" role="status" hidden></div>
     <form id="email-form">
       <label for="email">Email address</label>
@@ -112,7 +112,7 @@ async function api(path, body) {
   const res = await fetch(path, body ? { method:'POST', headers:{ 'content-type':'application/json' }, body: JSON.stringify(body) } : { cache:'no-store' });
   const data = await res.json().catch(() => ({}));
   if (res.status === 401 && me) { me = null; showSignIn('You have been signed out. Please sign in again.'); }
-  if (!res.ok) throw Object.assign(new Error(data.error || 'Something went wrong. Please try again.'), { status: res.status });
+  if (!res.ok) throw Object.assign(new Error(data.error || 'Something went wrong. Please try again.'), { status: res.status, emailLinks: data.email_links });
   return data;
 }
 
@@ -152,7 +152,14 @@ $('signout').addEventListener('click', async () => { me = null; await api('/api/
 
 async function start() {
   try { me = await api('/api/me'); }
-  catch (err) { showSignIn(err.status === 401 ? '' : err.message, err.status !== 401); return; }
+  catch (err) {
+    showSignIn(err.status === 401 ? '' : err.message, err.status !== 401);
+    if (err.emailLinks === false) {
+      $('how').textContent = 'To sign in, ask your BridgeDesk trainer for your personal link, then open it on this device.';
+      $('email-form').hidden = true;
+    }
+    return;
+  }
   $('loading').hidden = true; $('signin').hidden = true; $('app').hidden = false; $('signout').hidden = false;
   $('hello').textContent = me.name ? `Hi, ${me.name.split(' ')[0]}` : 'My Jobs';
   open(me.preferred_groups.length || me.skills ? 'matches' : 'profile');

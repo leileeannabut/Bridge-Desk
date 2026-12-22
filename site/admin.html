@@ -200,9 +200,11 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
     <div class="panel" id="panel-trainees">
       <p class="note">People who signed in with an emailed link. Blocking signs them out and stops new links. Their records stay.</p>
       <div class="toolbar"><button class="refresh" onclick="loadTrainees()">Refresh</button></div>
+      <p class="note" id="mail-state"></p>
       <form class="toolbar" onsubmit="makeLink(event)">
-        <input type="email" name="email" required placeholder="Trainee's email" aria-label="Trainee's email" style="min-width:240px;">
+        <input type="email" name="email" required placeholder="Email address" aria-label="Email address" style="min-width:240px;">
         <button class="refresh">Create sign-in link</button>
+        <button class="refresh" type="button" onclick="testMail(this)">Send test email</button>
         <span class="note" id="link-out" style="margin:0;"></span>
       </form>
       <div id="trainees-table"></div>
@@ -271,7 +273,7 @@ function switchTab(name){
   if (name === 'cvs') loadCvs();
   if (name === 'contacts') loadContacts();
   if (name === 'sources') loadSources();
-  if (name === 'trainees') loadTrainees();
+  if (name === 'trainees') { loadTrainees(); showMailState(); }
   if (name === 'testimonials') loadTestimonialsAdmin();
 }
 
@@ -501,7 +503,7 @@ document.getElementById('listing-form').addEventListener('submit', async e => {
 async function closeListing(){ if (await adminPost('/api/admin/listings', { employer_ref: listingRef, close: true })) showListing(false); }
 
 /* ---------- CVS ---------- */
-const CV_REASON = { no_email: 'Waiting for a hiring email', unpaid: 'Waiting for the deposit' };
+const CV_REASON = { no_email: 'Waiting for a hiring email', unpaid: 'Waiting for the deposit', quota: 'Daily email limit reached. Sends itself tomorrow.' };
 async function loadCvs(){
   const el = document.getElementById('cvs-table');
   const res = await fetch('/api/admin/submissions', { headers: authHeaders() });
@@ -595,6 +597,21 @@ async function loadTrainees(){
       <td>${t.last_login_at ? new Date(t.last_login_at).toLocaleString() : '—'}</td>
       <td><button class="small" onclick="setTrainee(${t.id}, '${t.status === 'blocked' ? 'active' : 'blocked'}')">${t.status === 'blocked' ? 'Unblock' : 'Block'}</button></td>
     </tr>`).join('')}</tbody></table>`;
+}
+async function showMailState(){
+  const res = await fetch('/api/admin/mail', { headers: authHeaders() });
+  if (!res.ok) return;
+  const { provider } = await res.json();
+  document.getElementById('mail-state').textContent = provider
+    ? `Emails are on, sent through ${provider === 'gmail' ? 'the Gmail script' : 'Resend'}. Trainees can request their own sign-in links.`
+    : 'Emails are off. Create a sign-in link here and send it to the trainee yourself. To switch emails on, follow the steps at the top of google/send-mail.gs in GitHub.';
+}
+async function testMail(btn){
+  const input = btn.form.elements.email;
+  if (!input.reportValidity()) return;
+  btn.disabled = true;
+  if (await adminPost('/api/admin/mail', { email: input.value })) alert(`Test sent to ${input.value}. Check the inbox and spam folder.`);
+  btn.disabled = false;
 }
 async function makeLink(e){
   e.preventDefault();

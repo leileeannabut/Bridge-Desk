@@ -17,6 +17,7 @@
  */
 import schema from './schema.sql';
 import { reply, inMs, DAY } from './shared.js';
+import { retryQuota } from './submissions.js';
 
 const REPO = 'leileeannabut/bridge-desk';
 const REPO_ID = '1342022270';     // stays the same repo even if the name is ever reused
@@ -142,6 +143,7 @@ async function storeJobs(body, env) {
     );
   }
   if (steps.length) await env.DB.batch(steps);
+  if (body.finish) { try { await retryQuota(env); } catch (err) { console.error('retry', err.message); } }
   return reply({ ok: true, stored: jobs.length });
 }
 

@@ -327,7 +327,7 @@ create table if not exists bd_cv_submissions (
   company        text,
   note           text,
   status         text not null,              -- checking / review / waiting / sending / forwarded / declined
-  reason         text,                       -- no_email / unpaid, or a sentence for the admin
+  reason         text,                       -- no_email / unpaid / quota, or a sentence for the admin
   score          integer,                    -- share of requirements clearly met
   checks         text,                       -- JSON: requirement, result, evidence
   summary        text,

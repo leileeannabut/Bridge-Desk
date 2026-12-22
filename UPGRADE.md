@@ -9,14 +9,13 @@ To see the database's state at any time, open `/api/setup/status` on the site.
 
 If the site gets its own domain, update `SITE` in `.github/workflows/scrape.yml`.
 
-## Switching on emails (when you own a domain)
-Until then, use Admin > Trainees > Create sign-in link, and in Admin > CVs, send the CV yourself and press Mark as sent.
+## Switching on emails (Gmail script, no domain needed)
+Works like the LMS. The steps are at the top of `google/send-mail.gs`. In short: signed in to the LMS Gmail, paste it into a second project at script.google.com, set `SECRET`, run `checkSetUp`, deploy it as a Web app, then add `GMAIL_SCRIPT_URL` and `GMAIL_SCRIPT_SECRET` as secrets on the `bridge-desk` Worker.
 
-1. Verify the domain at resend.com and create an API key.
-2. In Cloudflare, open the `bridge-desk` Worker > Settings > Variables and Secrets. Add:
-   - `RESEND_API_KEY` as a secret
-   - `RESEND_FROM`, for example `BridgeDesk <hello@yourdomain.com>`
-   - `SITE_URL`, your site's address
+- Use this script, not the LMS one. The LMS script can't attach CVs.
+- BridgeDesk and the LMS share that Gmail's limit of about 100 emails a day. BridgeDesk never uses the last 15, which the LMS keeps for payment emails, and CVs stop at 40 left so sign-in links still go. CVs over the limit send themselves the next day.
+- Until it's on, use Admin > Trainees > Create sign-in link, and in Admin > CVs, send the CV yourself and press Mark as sent.
+- Cold outreach still needs Resend and a domain. Sending it from a personal Gmail risks the account.
 
 ## CV checks
 These need `ANTHROPIC_API_KEY` as a secret in the same place. If Role DNA works on your site, it's already set. Without it, every CV waits for you in Admin > CVs.

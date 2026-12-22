@@ -19,6 +19,7 @@
  */
 import { ROLE_GROUPS } from './roles.js';
 import { reply, text, inMs, isEmail, MIN, HOUR, DAY } from './shared.js';
+import { mailProvider, sendMail, SIGN_IN_RESERVE } from './mail.js';
 import { submissionRoutes } from './submissions.js';
 
 const LINK_MINUTES = 15;
@@ -82,7 +83,7 @@ async function getJob(request, env) {
    SIGN-IN BY EMAILED LINK
    ========================================================================== */
 async function requestLink(request, env) {
-  if (!env.RESEND_API_KEY || !env.RESEND_FROM) {
+  if (!mailProvider(env)) {
     return reply({ error: 'Sign-in emails are not switched on yet. Please ask your BridgeDesk trainer for a sign-in link.' }, 503);
   }
   const email = text((await readBody(request)).email, 200)?.toLowerCase();
@@ -116,23 +117,15 @@ async function requestLink(request, env) {
   // The token sits after '#', so it never reaches server logs.
   const site = String(env.SITE_URL || new URL(request.url).origin).replace(/\/+$/, '');
   const link = `${site}/trainee.html#signin=${token}`;
-  let sent = false;
-  try {
-    const res = await fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: { 'content-type': 'application/json', authorization: `Bearer ${env.RESEND_API_KEY}` },
-      body: JSON.stringify({
-        from: env.RESEND_FROM, to: email, subject: 'Your BridgeDesk sign-in link',
-        text: `Hi,\n\nOpen this link to sign in to BridgeDesk:\n${link}\n\nIt works once and expires in ${LINK_MINUTES} minutes. If you didn't ask for it, you can ignore this email.\n\nBridgeDesk`,
-        html: `<div style="font-family:Arial,sans-serif;font-size:16px;color:#16214F;line-height:1.5"><p>Hi,</p><p>Use this button to sign in to BridgeDesk.</p><p><a href="${link}" style="display:inline-block;background:#2545D3;color:#fff;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:10px">Sign in</a></p><p>It works once and expires in ${LINK_MINUTES} minutes. If you didn't ask for it, you can ignore this email.</p><p>BridgeDesk</p></div>`,
-      }),
-    });
-    sent = res.ok;
-    if (!sent) console.error('sign-in email failed', res.status, (await res.text()).slice(0, 300));
-  } catch (err) { console.error('sign-in email failed', err.message); }
-  if (!sent) {
+  const sent = await sendMail(env, {
+    to: email, reserve: SIGN_IN_RESERVE, subject: 'Your BridgeDesk sign-in link',
+    text: `Hi,\n\nOpen this link to sign in to BridgeDesk:\n${link}\n\nIt works once and expires in ${LINK_MINUTES} minutes. If you didn't ask for it, you can ignore this email.\n\nBridgeDesk`,
+    html: `<div style="font-family:Arial,sans-serif;font-size:16px;color:#16214F;line-height:1.5"><p>Hi,</p><p>Use this button to sign in to BridgeDesk.</p><p><a href="${link}" style="display:inline-block;background:#2545D3;color:#fff;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:10px">Sign in</a></p><p>It works once and expires in ${LINK_MINUTES} minutes. If you didn't ask for it, you can ignore this email.</p><p>BridgeDesk</p></div>`,
+  });
+  if (!sent.ok) {
+    console.error('sign-in email failed:', sent.error);
     await env.DB.prepare('delete from bd_login_tokens where token_hash = ?1').bind(hash).run();
-    return reply({ error: 'We could not send the email just now. Please try again in a few minutes.' }, 502);
+    return reply({ error: sent.quota ? 'We have sent all the emails we can today. Please ask your BridgeDesk trainer for a sign-in link.' : 'We could not send the email just now. Please try again in a few minutes.' }, 502);
   }
   return done;
 }
@@ -146,6 +139,13 @@ async function adminSignInLink(request, body, env) {
     .bind(await sha256(token), email, inMs(0), inMs(DAY)).run();
   const site = String(env.SITE_URL || new URL(request.url).origin).replace(/\/+$/, '');
   return reply({ link: `${site}/trainee.html#signin=${token}` });
+}
+
+async function adminMailTest(body, env) {
+  const to = text(body.email, 200);
+  if (!isEmail(to)) return reply({ error: 'Please enter the email address to test with.' }, 400);
+  const r = await sendMail(env, { to, subject: 'BridgeDesk test email', text: 'BridgeDesk can send email. Sign-in links and CVs will go out from this address.' });
+  return r.ok ? reply({ ok: true }) : reply({ error: r.error }, 502);
 }
 
 async function verifyLink(request, env) {
@@ -392,7 +392,7 @@ async function adminSetTrainee(body, env) {
 export async function traineeRoutes(request, env, ctx, requireAdmin) {
   const { pathname } = new URL(request.url);
   const route = `${request.method} ${pathname}`;
-  const known = /^\/api\/(jobs|job|auth\/\w+|me|me\/\w+|admin\/(signin-link|sources|trainees|submissions|cv|contacts|listings))$/.test(pathname);
+  const known = /^\/api\/(jobs|job|auth\/\w+|me|me\/\w+|admin\/(signin-link|mail|sources|trainees|submissions|cv|contacts|listings))$/.test(pathname);
   if (!known) return null;
   if (!env.DB) return reply({ error: 'No database configured.' }, 503);
 
@@ -413,6 +413,8 @@ export async function traineeRoutes(request, env, ctx, requireAdmin) {
       const denied = requireAdmin(request, env);
       if (denied) return denied;
       if (route === 'POST /api/admin/signin-link') return await adminSignInLink(request, await readBody(request), env);
+      if (route === 'GET /api/admin/mail') return reply({ provider: mailProvider(env) });
+      if (route === 'POST /api/admin/mail') return await adminMailTest(await readBody(request), env);
       if (route === 'GET /api/admin/sources') return await adminSources(env);
       if (route === 'POST /api/admin/sources') return await adminSetSource(await readBody(request), env);
       if (route === 'GET /api/admin/trainees') return await adminTrainees(env);
@@ -423,7 +425,7 @@ export async function traineeRoutes(request, env, ctx, requireAdmin) {
 
     if (pathname === '/api/me' || pathname.startsWith('/api/me/')) {
       const me = await currentTrainee(request, env);
-      if (!me) return reply({ error: 'Please sign in.' }, 401);
+      if (!me) return reply({ error: 'Please sign in.', email_links: Boolean(mailProvider(env)) }, 401);
       const body = request.method === 'POST' ? await readBody(request) : null;
       if (route === 'GET /api/me') return getProfile(me);
       if (route === 'POST /api/me') return await saveProfile(me, body, env);
