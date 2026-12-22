@@ -68,6 +68,8 @@ button.small.primary{background:var(--sky-deep);border-color:var(--sky-deep);col
 .empty{padding:40px;text-align:center;color:var(--ink-dim);background:var(--paper);border:1px solid var(--line);border-radius:10px;}
 .note{font-size:12px;color:var(--ink-dim);margin:0 0 12px;}
 .mono{font-family:var(--mono);font-size:12px;}
+.more{margin-top:6px;max-width:340px;} .more summary{cursor:pointer;color:var(--sky-deep);font-size:12px;} .more p{margin:6px 0;font-size:12px;white-space:pre-wrap;overflow-wrap:anywhere;}
+@media (max-width:760px){ main{padding:14px;} [id$="-table"]{overflow-x:auto;} header{flex-wrap:wrap;gap:8px;} .toolbar > *{max-width:100%;} }
 </style>
 </head>
 <body>
@@ -258,8 +260,32 @@ function esc(s){
 }
 function fmtDate(s){
   if (!s) return '—';
-  try { return new Date(s.replace(' ', 'T') + 'Z').toLocaleString(undefined, {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}); }
+  try { const t = String(s), d = new Date(/^\d+$/.test(t) ? +t : /(Z|[+-]\d\d:?\d\d)$/.test(t) ? t : t.length <= 10 ? t + 'T12:00:00' : t.replace(' ', 'T') + 'Z'); return isNaN(d) ? '—' : d.toLocaleString(undefined, {month:'short',day:'numeric',hour:'2-digit',minute:'2-digit'}); }
   catch { return s; }
+}
+
+/* Résumés are stored as text. A browser will not open that as a link, so it is saved as a file (a real link opens as usual). */
+const RESUMES = {};
+function resumeCell(row){
+  if (!row.resume_url) return '—';
+  if (/^https?:\/\//i.test(row.resume_url)) return `<a href="${esc(row.resume_url)}" target="_blank" rel="noopener">View</a>`;
+  RESUMES[row.ref] = row;
+  return `<button class="small" onclick="openResume('${esc(row.ref)}')">Download</button>`;
+}
+function openResume(ref){
+  const row = RESUMES[ref], m = /^data:([^;,]*)[^,]*?(;base64)?,(.*)$/s.exec(row.resume_url);
+  try {
+    const bytes = m[2] ? Uint8Array.from(atob(m[3]), c => c.charCodeAt(0)) : new TextEncoder().encode(decodeURIComponent(m[3]));
+    const ext = { 'application/pdf':'pdf', 'application/msword':'doc', 'application/vnd.openxmlformats-officedocument.wordprocessingml.document':'docx', 'text/plain':'txt', 'image/png':'png', 'image/jpeg':'jpg' }[m[1]] || 'bin';
+    const url = URL.createObjectURL(new Blob([bytes], { type:'application/octet-stream' }));
+    Object.assign(document.createElement('a'), { href: url, download: `${String(row.name || 'resume').replace(/[^\p{L}\p{N} .-]/gu, '')} resume.${ext}` }).click();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  } catch { alert('This résumé is damaged. Ask the candidate to send it again.'); }
+}
+/* What else the form collected, folded away under the name. */
+function more(pairs){
+  const rows = pairs.filter(p => p[1]);
+  return rows.length ? `<details class="more"><summary>Details</summary>${rows.map(p => `<p><b>${p[0]}:</b> ${/^https?:\/\//i.test(p[1]) ? `<a href="${esc(p[1])}" target="_blank" rel="noopener">${esc(p[1])}</a>` : esc(p[1])}</p>`).join('')}</details>` : '';
 }
 
 function switchTab(name){
@@ -295,10 +321,10 @@ async function loadApplications(){
     <th>Candidate</th><th>Applied for</th><th>Category</th><th>Resume</th><th>Status</th><th>Received</th>
   </tr></thead><tbody>${rows.map(a => `
     <tr>
-      <td><strong>${esc(a.name)}</strong><br><span class="mono">${esc(a.email)}</span>${a.phone ? '<br>' + esc(a.phone) : ''}</td>
+      <td><strong>${esc(a.name)}</strong><br><span class="mono">${esc(a.email)}</span>${a.phone ? '<br>' + esc(a.phone) : ''}${more([['Cover note', a.cover_note]])}</td>
       <td>${esc(a.job_title)}<br><span style="color:var(--ink-dim)">${esc(a.company)}</span></td>
       <td>${esc(a.category)}</td>
-      <td>${a.resume_url ? `<a href="${esc(a.resume_url)}" target="_blank" rel="noopener">View</a>` : '—'}</td>
+      <td>${resumeCell(a)}</td>
       <td>
         <select class="status-select" onchange="setAppStatus('${esc(a.ref)}', this.value)">
           ${['new','reviewed','shortlisted','introduced','declined'].map(s =>
@@ -309,7 +335,7 @@ async function loadApplications(){
     </tr>`).join('')}</tbody></table>`;
 }
 async function setAppStatus(ref, status){
-  await fetch('/api/admin/applications', { method:'POST', headers: authHeaders(), body: JSON.stringify({ ref, status }) });
+  if (!await adminPost('/api/admin/applications', { ref, status })) loadApplications();
 }
 
 /* ---------- POOL ---------- */
@@ -326,11 +352,11 @@ async function loadPool(){
     <th>Candidate</th><th>Category</th><th>Rate / Experience</th><th>Timezone</th><th>Resume</th><th>Status</th><th>Joined</th>
   </tr></thead><tbody>${rows.map(c => `
     <tr>
-      <td><strong>${esc(c.name)}</strong><br><span class="mono">${esc(c.email)}</span></td>
+      <td><strong>${esc(c.name)}</strong><br><span class="mono">${esc(c.email)}</span>${c.phone ? '<br>' + esc(c.phone) : ''}${more([['Skills', c.skills], ['Availability', c.availability], ['English', c.english_level], ['Portfolio', c.portfolio_url], ['About', c.bio]])}</td>
       <td>${esc(c.category) || '—'}</td>
       <td>${esc(c.rate_expectation) || '—'}<br><span style="color:var(--ink-dim)">${esc(c.years_experience) || '—'} yrs</span></td>
       <td>${esc(c.timezone_overlap) || '—'}</td>
-      <td>${c.resume_url ? `<a href="${esc(c.resume_url)}" target="_blank" rel="noopener">View</a>` : '—'}</td>
+      <td>${resumeCell(c)}</td>
       <td>
         <select class="status-select" onchange="setPoolStatus('${esc(c.ref)}', this.value)">
           ${['new','reviewed','matched','placed'].map(s =>
@@ -341,7 +367,7 @@ async function loadPool(){
     </tr>`).join('')}</tbody></table>`;
 }
 async function setPoolStatus(ref, status){
-  await fetch('/api/admin/pool', { method:'POST', headers: authHeaders(), body: JSON.stringify({ ref, status }) });
+  if (!await adminPost('/api/admin/pool', { ref, status })) loadPool();
 }
 
 /* ---------- EMPLOYERS ---------- */
@@ -356,7 +382,7 @@ async function loadEmployers(){
     <th>Company</th><th>Tier</th><th>Roles needed</th><th>Budget / Timeline</th><th>Payment</th><th>Status</th><th></th>
   </tr></thead><tbody>${rows.map(e => `
     <tr>
-      <td><strong>${esc(e.company)}</strong><br>${esc(e.contact_name)}<br><span class="mono">${esc(e.email)}</span></td>
+      <td><strong>${esc(e.company)}</strong><br>${esc(e.contact_name)}<br><span class="mono">${esc(e.email)}</span>${e.phone ? '<br>' + esc(e.phone) : ''}${more([['Notes', e.notes]])}</td>
       <td>${e.tier === 'team' ? `Hire a Team (${esc(e.team_size)})` : 'Single hire'}</td>
       <td>${esc(e.roles_needed) || '—'}</td>
       <td>${esc(e.budget_range) || '—'}<br><span style="color:var(--ink-dim)">${esc(e.timeline) || '—'}</span></td>
@@ -373,7 +399,7 @@ async function loadEmployers(){
     </tr>`).join('')}</tbody></table>`;
 }
 async function setEmployerStatus(ref, status){
-  await fetch('/api/admin/employers', { method:'POST', headers: authHeaders(), body: JSON.stringify({ ref, status }) });
+  if (!await adminPost('/api/admin/employers', { ref, status })) loadEmployers();
 }
 async function runMatch(employerRef){
   const res = await fetch('/api/admin/match', { method:'POST', headers: authHeaders(), body: JSON.stringify({ employer_ref: employerRef }) });
@@ -411,7 +437,7 @@ async function loadMatches(){
   }).join('')}</tbody></table>`;
 }
 async function setMatchStatus(id, status){
-  await fetch('/api/admin/matches', { method:'POST', headers: authHeaders(), body: JSON.stringify({ id, status }) });
+  if (!await adminPost('/api/admin/matches', { id, status })) loadMatches();
 }
 
 /* ---------- JOBS ----------
@@ -472,7 +498,9 @@ function renderJobsTable(){
 
 /* ---------- EMPLOYER LISTINGS AND PAYMENT ---------- */
 async function adminPost(path, body){
-  const res = await fetch(path, { method:'POST', headers: authHeaders(), body: JSON.stringify(body) });
+  let res;
+  try { res = await fetch(path, { method:'POST', headers: authHeaders(), body: JSON.stringify(body) }); }
+  catch { alert('That change was not saved. Check your connection and try again.'); return null; }
   const data = await res.json().catch(() => ({}));
   if (!res.ok) { alert(data.error || 'That change was not saved.'); return null; }
   return data;
@@ -656,7 +684,7 @@ async function loadTestimonialsAdmin(){
     </tr>`).join('')}</tbody></table>`;
 }
 async function setTestimonialStatus(ref, status){
-  await fetch('/api/admin/testimonials', { method:'POST', headers: authHeaders(), body: JSON.stringify({ ref, status }) });
+  if (!await adminPost('/api/admin/testimonials', { ref, status })) loadTestimonialsAdmin();
 }
 
 document.getElementById('login-key').addEventListener('keydown', e => { if (e.key === 'Enter') doLogin(); });
