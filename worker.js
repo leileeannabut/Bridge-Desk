@@ -62,6 +62,24 @@ function cleanResumeUrl(value) {
   return clean(value, MAX_RESUME_CHARS);
 }
 
+/** The JSON a form sent. Anything that is not an object (null, a list, text) is refused like broken JSON. */
+async function readBody(request) {
+  const b = await request.json();
+  if (!b || typeof b !== 'object' || Array.isArray(b)) throw new Error('not an object');
+  return b;
+}
+
+/** The ref this same form got moments ago (a double press, or a resend after a slow answer), or null. */
+async function sentJustNow(env, table, fields) {
+  const cols = Object.keys(fields);
+  try {
+    const row = await env.DB.prepare(
+      `select ref from ${table} where ${cols.map((c, i) => `${c} is ?${i + 1}`).join(' and ')} and created_at > datetime('now', '-2 minutes') limit 1`
+    ).bind(...cols.map((c) => fields[c] ?? null)).first();
+    return row?.ref || null;
+  } catch { return null; }   // (never a reason to lose the form)
+}
+
 function isEmail(s) {
   return typeof s === 'string' && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s);
 }
@@ -101,7 +119,7 @@ function adminAuthed(request, env) {
 
 async function adminLogin(request, env) {
   let body;
-  try { body = await request.json(); } catch { body = {}; }
+  try { body = await readBody(request); } catch { body = {}; }
   if (!env.ADMIN_KEY || body.key !== env.ADMIN_KEY) {
     return json({ error: 'Wrong key.' }, 401);
   }
@@ -143,7 +161,7 @@ async function requireAdmin(request, env) {
 async function recordClick(request, env) {
   if (!env.DB) return new Response(null, { status: 204 });
   let body;
-  try { body = await request.json(); } catch { return new Response(null, { status: 204 }); }
+  try { body = await readBody(request); } catch { return new Response(null, { status: 204 }); }
 
   const jobId = clean(body.job_id, 200);
   const jobTitle = clean(body.job_title, 200);
@@ -201,12 +219,14 @@ async function getHistory(request, env) {
 async function receiveApplication(request, env) {
   if (!env.DB) return json({ error: 'No database configured.' }, 503);
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
 
   const name = clean(body.name, 200);
   const email = clean(body.email, 200);
   if (!name || !isEmail(email)) return json({ error: 'Name and a valid email are required.' }, 400);
 
+  const again = await sentJustNow(env, 'applications', { email, name, job_id: clean(body.job_id, 200), job_title: clean(body.job_title, 200) });
+  if (again) return json({ ok: true, ref: again });
   const ref = makeRef('BD');
   await env.DB.prepare(
     `insert into applications
@@ -227,12 +247,14 @@ async function receiveApplication(request, env) {
 async function joinPool(request, env) {
   if (!env.DB) return json({ error: 'No database configured.' }, 503);
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
 
   const name = clean(body.name, 200);
   const email = clean(body.email, 200);
   if (!name || !isEmail(email)) return json({ error: 'Name and a valid email are required.' }, 400);
 
+  const again = await sentJustNow(env, 'pool_candidates', { email, name, category: clean(body.category, 60) });
+  if (again) return json({ ok: true, ref: again });
   const ref = makeRef('POOL');
   await env.DB.prepare(
     `insert into pool_candidates
@@ -262,7 +284,7 @@ async function joinPool(request, env) {
 async function submitTestimonial(request, env) {
   if (!env.DB) return json({ error: 'No database configured.' }, 503);
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
 
   const name = clean(body.name, 200);
   if (!name) return json({ error: 'Name is required.' }, 400);
@@ -273,6 +295,8 @@ async function submitTestimonial(request, env) {
   if (!rating) return json({ error: 'A rating from 1-5 is required.' }, 400);
 
   const role = ['candidate', 'employer'].includes(body.role) ? body.role : null;
+  const again = await sentJustNow(env, 'testimonials', { name, rating, quote: clean(body.quote, 1000) });
+  if (again) return json({ ok: true, ref: again });
   const ref = makeRef('FB');
 
   await env.DB.prepare(
@@ -322,7 +346,7 @@ async function updateTestimonial(request, env) {
   const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
   if (!body.ref) return json({ error: 'ref is required.' }, 400);
   const status = ['pending', 'approved', 'featured', 'rejected'].includes(body.status) ? body.status : 'pending';
   await env.DB.prepare('update testimonials set status = ?1 where ref = ?2')
@@ -339,7 +363,7 @@ async function updateTestimonial(request, env) {
 async function employerIntake(request, env) {
   if (!env.DB) return json({ error: 'No database configured.' }, 503);
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
 
   const company = clean(body.company, 200);
   const contactName = clean(body.contact_name, 200);
@@ -349,11 +373,12 @@ async function employerIntake(request, env) {
     return json({ error: 'Company, contact name, and a valid email are required.' }, 400);
   }
 
-  const ref = makeRef('EMP');
+  const again = await sentJustNow(env, 'employer_requests', { email, company, tier });
+  const ref = again || makeRef('EMP');
   const teamSize = tier === 'team' ? Math.max(2, parseInt(body.team_size, 10) || 2) : null;
   const rolesNeeded = Array.isArray(body.roles_needed) ? body.roles_needed.join(', ') : clean(body.roles_needed, 300);
 
-  await env.DB.prepare(
+  if (!again) await env.DB.prepare(
     `insert into employer_requests
       (ref, tier, company, contact_name, email, phone, roles_needed, team_size, budget_range, timeline, notes)
      values (?1,?2,?3,?4,?5,?6,?7,?8,?9,?10,?11)`
@@ -428,7 +453,7 @@ async function updateApplication(request, env) {
   const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
   if (!body.ref) return json({ error: 'ref is required.' }, 400);
   await env.DB.prepare(
     'update applications set status = ?1, decline_reason = ?2 where ref = ?3'
@@ -457,7 +482,7 @@ async function updatePool(request, env) {
   const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
   if (!body.ref) return json({ error: 'ref is required.' }, 400);
   await env.DB.prepare('update pool_candidates set status = ?1 where ref = ?2')
     .bind(clean(body.status, 40) || 'new', clean(body.ref, 20)).run();
@@ -512,7 +537,7 @@ async function reviewResume(request, env) {
   }
 
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
   const ref = clean(body.ref, 20);
   if (!ref) return json({ error: 'ref is required.' }, 400);
 
@@ -639,7 +664,7 @@ async function importOutreachContacts(request, env) {
   const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
 
   const fromArray = Array.isArray(body.contacts)
     ? body.contacts.map((c) => ({ company: clean(c.company, 200), email: clean(c.email, 200) })).filter((c) => c.company && isEmail(c.email))
@@ -707,7 +732,7 @@ async function sendOutreachCampaign(request, env) {
   if (!env.SITE_URL) return json({ error: 'SITE_URL env var is not set (e.g. "https://bridgedesk.co").' }, 503);
 
   let body;
-  try { body = await request.json(); } catch { body = {}; }
+  try { body = await readBody(request); } catch { body = {}; }
   // Default well under Resend's free-tier 100/day cap, leaving headroom for
   // any transactional email (application confirmations, etc.) sharing the
   // same account and daily limit.
@@ -771,10 +796,13 @@ async function sendOutreachCampaign(request, env) {
 async function unsubscribeOutreach(request, env) {
   const url = new URL(request.url);
   const email = clean(url.searchParams.get('email'), 200);
-  if (email && isEmail(email)) {
+  const token = clean(url.searchParams.get('token'), 60);
+  if (email && isEmail(email) && token) {
     try {
-      await env.DB.prepare('insert into outreach_unsubscribes (email) values (?1) on conflict(email) do nothing').bind(email).run();
-      await env.DB.prepare("update outreach_contacts set status = 'unsubscribed' where email = ?1").bind(email).run();
+      // The token is the contact's own ref from the email, so nobody can unsubscribe someone else.
+      const contact = await env.DB.prepare('select ref, id from outreach_contacts where email = ?1').bind(email).first();
+      if (contact && String(contact.ref || contact.id) === token) await env.DB.prepare('insert into outreach_unsubscribes (email) values (?1) on conflict(email) do nothing').bind(email).run();
+      if (contact && String(contact.ref || contact.id) === token) await env.DB.prepare("update outreach_contacts set status = 'unsubscribed' where email = ?1").bind(email).run();
     } catch { /* still show the confirmation either way */ }
   }
   return new Response(
@@ -797,7 +825,7 @@ async function updateEmployer(request, env) {
   const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
   if (!body.ref) return json({ error: 'ref is required.' }, 400);
   await env.DB.prepare(
     'update employer_requests set status = coalesce(?1, status), payment_status = coalesce(?2, payment_status) where ref = ?3'
@@ -896,7 +924,7 @@ async function runMatch(request, env) {
   const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
   const employerRef = clean(body.employer_ref, 20);
   if (!employerRef) return json({ error: 'employer_ref is required.' }, 400);
 
@@ -912,8 +940,13 @@ async function runMatch(request, env) {
     .sort((a, b) => b.score - a.score)
     .slice(0, 10); // top ten, so the admin console isn't flooded with 0-fit rows
 
+  // Run again: suggestions nobody acted on are replaced; a match already sent, accepted or declined keeps its row.
+  await env.DB.prepare("delete from matches where employer_request_id = ?1 and coalesce(status, 'suggested') = 'suggested'").bind(employer.id).run();
+  const kept = new Set(((await env.DB.prepare('select candidate_id from matches where employer_request_id = ?1').bind(employer.id).all()).results || []).map((m) => m.candidate_id));
+
   const inserted = [];
   for (const s of scored) {
+    if (kept.has(s.candidate.id)) continue;
     const res = await env.DB.prepare(
       'insert into matches (candidate_id, employer_request_id, score, rationale) values (?1,?2,?3,?4)'
     ).bind(s.candidate.id, employer.id, s.score, s.rationale).run();
@@ -948,7 +981,7 @@ async function updateMatch(request, env) {
   const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
   if (!body.id) return json({ error: 'id is required.' }, 400);
   await env.DB.prepare('update matches set status = ?1 where id = ?2')
     .bind(clean(body.status, 40) || 'suggested', parseInt(body.id, 10)).run();
@@ -965,17 +998,32 @@ async function updateMatch(request, env) {
    Claude calls, not a cached result. That is a real cost tradeoff worth
    being aware of at scale — see the note in DEPLOY.md.
    ========================================================================== */
-async function roleDNA(request, env) {
-  if (!env.ANTHROPIC_API_KEY) {
-    return json({ error: 'ANTHROPIC_API_KEY is not set. Run: wrangler secret put ANTHROPIC_API_KEY' }, 503);
-  }
+const DNA_PER_VISITOR = 20;   // an hour
+const DNA_PER_DAY = 500;      // everyone together: each one is a paid call
+async function overLimit(env, key, max) {
+  try {
+    const row = await env.DB.prepare('insert into bd_limits (key, n) values (?1, 1) on conflict(key) do update set n = n + 1 returning n').bind(key).first();
+    return row.n > max;
+  } catch { return false; }   // (the table is added by setup.js after an update)
+}
+async function roleDNA(request, env, ctx) {
+  if (!env.ANTHROPIC_API_KEY) return json({ error: 'the analysis is not switched on yet' }, 503);
   let body;
-  try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
+  try { body = await readBody(request); } catch { return json({ error: 'Bad request body.' }, 400); }
 
   const title = clean(body.title, 300);
   const company = clean(body.company, 200);
   const description = clean(body.description, 6000); // cap what we send — cost and prompt-injection surface both scale with input size
   if (!title) return json({ error: 'title is required.' }, 400);
+
+  if (env.DB) {
+    const hour = new Date().toISOString().slice(0, 13);
+    const ip = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(hour + (request.headers.get('cf-connecting-ip') || ''))));
+    const who = [...ip.slice(0, 12)].map((b) => b.toString(16).padStart(2, '0')).join('');
+    if (await overLimit(env, `dna:${hour}:${who}`, DNA_PER_VISITOR)) return json({ error: 'you have looked at many roles this hour. Try again a little later' }, 429);
+    if (await overLimit(env, `dna:${hour.slice(0, 10)}`, DNA_PER_DAY)) return json({ error: 'today’s limit is reached. Try again tomorrow' }, 429);
+    ctx?.waitUntil?.(env.DB.prepare("delete from bd_limits where created_at < datetime('now', '-2 days')").run().catch(() => {}));
+  }
 
   const prompt = `You are analysing a single remote job posting for a candidate deciding whether to apply. Score it honestly from the text alone — if the description does not say enough to judge a dimension, use your best estimate from context (title, seniority language, industry) and lean toward the middle of the scale rather than guessing at an extreme.
 
@@ -1005,23 +1053,23 @@ Respond with ONLY a JSON object — no markdown fences, no prose outside the JSO
       }),
     });
   } catch (err) {
-    return json({ error: `Could not reach the Claude API: ${err.message}` }, 502);
+    console.error('role-dna', err.message); return json({ error: 'please try again in a minute' }, 502);
   }
 
   if (!apiRes.ok) {
     const errText = await apiRes.text().catch(() => '');
-    return json({ error: `Claude API error (${apiRes.status}): ${errText.slice(0, 300)}` }, 502);
+    console.error('role-dna', apiRes.status, errText.slice(0, 300)); return json({ error: 'please try again in a minute' }, 502);
   }
 
   const apiData = await apiRes.json();
   const textBlock = (apiData.content || []).find((b) => b.type === 'text');
-  if (!textBlock) return json({ error: 'Claude API returned no text content.' }, 502);
+  if (!textBlock) return json({ error: 'please try again in a minute' }, 502);
 
   let dna;
   try {
     dna = JSON.parse(textBlock.text.trim().replace(/^```(?:json)?\s*|\s*```$/g, ''));
   } catch {
-    return json({ error: 'Could not parse the AI analysis as JSON.', raw: textBlock.text.slice(0, 1000) }, 502);
+    return json({ error: 'please try again in a minute' }, 502);
   }
 
   const dim = (v) => Math.max(1, Math.min(5, Math.round(Number(v) || 3)));
@@ -1049,7 +1097,7 @@ export default {
     if (pathname === '/api/apply' && method === 'POST') return receiveApplication(request, env);
     if (pathname === '/api/pool' && method === 'POST') return joinPool(request, env);
     if (pathname === '/api/employer' && method === 'POST') return employerIntake(request, env);
-    if (pathname === '/api/role-dna' && method === 'POST') return roleDNA(request, env);
+    if (pathname === '/api/role-dna' && method === 'POST') return roleDNA(request, env, ctx);
     if (pathname === '/api/unsubscribe' && method === 'GET') return unsubscribeOutreach(request, env);
     if (pathname === '/api/testimonial' && method === 'POST') return submitTestimonial(request, env);
     if (pathname === '/api/testimonials' && method === 'GET') return listPublicTestimonials(request, env);
@@ -1070,6 +1118,8 @@ export default {
     if (pathname === '/api/admin/match' && method === 'POST') return runMatch(request, env);
     if (pathname === '/api/admin/matches' && method === 'GET') return listMatches(request, env);
     if (pathname === '/api/admin/matches' && method === 'POST') return updateMatch(request, env);
+
+    if (pathname.startsWith('/api/')) return json({ error: 'Not found.' }, 404);
 
     // Everything else is the static site.
     return env.ASSETS.fetch(request);

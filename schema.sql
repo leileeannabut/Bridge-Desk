@@ -383,3 +383,10 @@ insert into bd_sources (source_key, label, credit_url) values
   ('weworkremotely', 'We Work Remotely', 'https://weworkremotely.com'),
   ('jobicy', 'Jobicy', 'https://jobicy.com')
 on conflict(source_key) do nothing;
+
+-- How often a paid public feature was used: per visitor an hour (the address is hashed) and in all a day. Cleared after two days.
+create table if not exists bd_limits (
+  key        text primary key,
+  n          integer not null default 0,
+  created_at text default (datetime('now'))
+);

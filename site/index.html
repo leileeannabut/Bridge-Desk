@@ -1366,10 +1366,14 @@ function fileToDataUrl(input) {
   });
 }
 
+/* A form that is being sent cannot be sent again until it has an answer. */
+function sending(form, on){ form.dataset.sending = on ? '1' : ''; form.querySelectorAll('button[type=submit], button:not([type])').forEach(b => { b.disabled = on; }); }
 /* ---------- form submissions ---------- */
 document.getElementById('apply-form').addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (e.target.dataset.sending) return;
   const msg = document.getElementById('apply-msg');
+  sending(e.target, true);
   try {
     const resumeUrl = await fileToDataUrl(document.getElementById('apply-resume'));
     const res = await fetch('/api/apply', {
@@ -1393,14 +1397,16 @@ document.getElementById('apply-form').addEventListener('submit', async (e) => {
   } catch (err) {
     msg.textContent = err.message;
     msg.className = 'form-msg show err';
-  }
+  } finally { sending(e.target, false); }
 });
 
 document.getElementById('employer-form').addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (e.target.dataset.sending) return;
   const msg = document.getElementById('employer-msg');
   const tier = document.getElementById('emp-tier').value;
   const roles = Array.from(document.querySelectorAll('#employer-form input[type=checkbox]:checked')).map(c => c.value);
+  sending(e.target, true);
   try {
     const res = await fetch('/api/employer', {
       method: 'POST', headers: { 'content-type':'application/json' },
@@ -1442,12 +1448,14 @@ document.getElementById('employer-form').addEventListener('submit', async (e) =>
   } catch (err) {
     msg.textContent = err.message;
     msg.className = 'form-msg show err';
-  }
+  } finally { sending(e.target, false); }
 });
 
 document.getElementById('pool-form').addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (e.target.dataset.sending) return;
   const msg = document.getElementById('pool-msg');
+  sending(e.target, true);
   try {
     const resumeUrl = await fileToDataUrl(document.getElementById('pool-resume'));
     const res = await fetch('/api/pool', {
@@ -1476,11 +1484,12 @@ document.getElementById('pool-form').addEventListener('submit', async (e) => {
   } catch (err) {
     msg.textContent = err.message;
     msg.className = 'form-msg show err';
-  }
+  } finally { sending(e.target, false); }
 });
 
 document.getElementById('feedback-form').addEventListener('submit', async (e) => {
   e.preventDefault();
+  if (e.target.dataset.sending) return;
   const msg = document.getElementById('feedback-msg');
   const rating = parseInt(document.getElementById('feedback-rating').value, 10);
   if (!rating) {
@@ -1488,6 +1497,7 @@ document.getElementById('feedback-form').addEventListener('submit', async (e) =>
     msg.className = 'form-msg show err';
     return;
   }
+  sending(e.target, true);
   try {
     const res = await fetch('/api/testimonial', {
       method: 'POST', headers: { 'content-type':'application/json' },
@@ -1512,7 +1522,7 @@ document.getElementById('feedback-form').addEventListener('submit', async (e) =>
   } catch (err) {
     msg.textContent = err.message;
     msg.className = 'form-msg show err';
-  }
+  } finally { sending(e.target, false); }
 });
 
 /* ---------- world clock ---------- */
