@@ -30,6 +30,10 @@
     }
   ],
 
+  // The LMS Portal, asked who a "Sign in with The Virtual Circle" ticket is for
+  // (sso.js). A plain fetch between two workers.dev sites is refused.
+  "services": [{ "binding": "PORTAL", "service": "thevirtualcirclelms" }],
+
   // Logs from console.error in worker.js.
   "observability": {
     "enabled": true

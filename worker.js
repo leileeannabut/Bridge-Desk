@@ -32,7 +32,8 @@
  * than crashing the page.
  */
 
-import { traineeRoutes } from './trainees.js';
+import { traineeRoutes, currentTrainee, newSession } from './trainees.js';
+import { ssoRoutes, portalAdmin } from './sso.js';
 import { setupRoutes } from './setup.js';
 import { releaseWaiting } from './submissions.js';
 
@@ -109,9 +110,9 @@ async function adminLogin(request, env) {
   });
 }
 
-function requireAdmin(request, env) {
+async function requireAdmin(request, env) {
   if (!env.DB) return json({ error: 'No database configured.' }, 503);
-  if (!adminAuthed(request, env)) return json({ error: 'unauthorised' }, 401);
+  if (!adminAuthed(request, env) && !await portalAdmin(request, env)) return json({ error: 'unauthorised' }, 401);
   return null;
 }
 
@@ -304,7 +305,7 @@ async function listPublicTestimonials(request, env) {
    ADMIN: moderate testimonials
    ========================================================================== */
 async function listAdminTestimonials(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   const url = new URL(request.url);
   const status = url.searchParams.get('status');
@@ -318,7 +319,7 @@ async function listAdminTestimonials(request, env) {
 }
 
 async function updateTestimonial(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
   try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
@@ -409,7 +410,7 @@ async function employerIntake(request, env) {
    ADMIN: list / update applications
    ========================================================================== */
 async function listApplications(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   const url = new URL(request.url);
   const status = url.searchParams.get('status');
@@ -424,7 +425,7 @@ async function listApplications(request, env) {
 }
 
 async function updateApplication(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
   try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
@@ -439,7 +440,7 @@ async function updateApplication(request, env) {
    ADMIN: list / update pool candidates
    ========================================================================== */
 async function listPool(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   const url = new URL(request.url);
   const category = url.searchParams.get('category');
@@ -453,7 +454,7 @@ async function listPool(request, env) {
 }
 
 async function updatePool(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
   try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
@@ -504,7 +505,7 @@ function buildResumeContentBlock({ mediaType, base64 }) {
 }
 
 async function reviewResume(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   if (!env.ANTHROPIC_API_KEY) {
     return json({ error: 'ANTHROPIC_API_KEY is not set. Run: wrangler secret put ANTHROPIC_API_KEY' }, 503);
@@ -635,7 +636,7 @@ function parseContactsCsv(text) {
 }
 
 async function importOutreachContacts(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
   try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
@@ -663,7 +664,7 @@ async function importOutreachContacts(request, env) {
 }
 
 async function listOutreachContacts(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   const url = new URL(request.url);
   const status = url.searchParams.get('status');
@@ -698,7 +699,7 @@ Unsubscribe: ${unsubscribeUrl}`;
 }
 
 async function sendOutreachCampaign(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   if (!env.RESEND_API_KEY) return json({ error: 'RESEND_API_KEY is not set. Run: wrangler secret put RESEND_API_KEY' }, 503);
   if (!env.RESEND_FROM) return json({ error: 'RESEND_FROM env var is not set (e.g. "BridgeDesk <hello@bridgedesk.co>").' }, 503);
@@ -786,14 +787,14 @@ async function unsubscribeOutreach(request, env) {
    ADMIN: list / update employer requests
    ========================================================================== */
 async function listEmployers(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   const rows = await env.DB.prepare('select * from employer_requests order by created_at desc limit 500').all();
   return json({ employers: rows.results || [] });
 }
 
 async function updateEmployer(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
   try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
@@ -892,7 +893,7 @@ function scoreCandidate(candidate, employer) {
 }
 
 async function runMatch(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
   try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
@@ -923,7 +924,7 @@ async function runMatch(request, env) {
 }
 
 async function listMatches(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   const url = new URL(request.url);
   const employerRef = url.searchParams.get('employer_ref');
@@ -944,7 +945,7 @@ async function listMatches(request, env) {
 }
 
 async function updateMatch(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   let body;
   try { body = await request.json(); } catch { return json({ error: 'Bad request body.' }, 400); }
@@ -1039,7 +1040,8 @@ export default {
     const { pathname } = new URL(request.url);
     const method = request.method;
 
-    const handled = await setupRoutes(request, env) || await traineeRoutes(request, env, ctx, requireAdmin);
+    const handled = await setupRoutes(request, env) || await ssoRoutes(request, env, { requireAdmin, currentTrainee, newSession })
+      || await traineeRoutes(request, env, ctx, requireAdmin);
     if (handled) return handled;
 
     if (pathname === '/api/click' && method === 'POST') return recordClick(request, env);
