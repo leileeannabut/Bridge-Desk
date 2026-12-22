@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T07:02:50.602Z",
-  "count": 18,
-  "total_open": 18,
-  "sources_ok": 72,
-  "sources_failed": 29,
+  "generated_at": "2026-12-22T15:09:25.992Z",
+  "count": 17,
+  "total_open": 17,
+  "sources_ok": 71,
+  "sources_failed": 30,
   "jobs": [
     {
       "id": "agg:jobicy:153612",
@@ -33,7 +33,7 @@
       "pay_text": null,
       "posted_at": "2026-12-21T01:07:16.000Z",
       "expires_at": "2027-01-21T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -64,7 +64,7 @@
       "pay_text": "GBP 350-450 / month",
       "posted_at": "2026-12-20T18:26:18.000Z",
       "expires_at": "2027-01-20T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -95,7 +95,7 @@
       "pay_text": null,
       "posted_at": "2026-12-20T02:48:48.000Z",
       "expires_at": "2027-01-20T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -126,7 +126,7 @@
       "pay_text": "PHP 80,000-100,000 / month",
       "posted_at": "2026-12-20T02:47:25.000Z",
       "expires_at": "2027-01-20T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -157,7 +157,7 @@
       "pay_text": "PHP 75,000-115,000 / year",
       "posted_at": "2026-12-19T12:21:58.000Z",
       "expires_at": "2027-01-18T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -188,7 +188,7 @@
       "pay_text": "PHP 90,000-100,000 / year",
       "posted_at": "2026-12-19T12:21:15.000Z",
       "expires_at": "2027-01-18T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -219,7 +219,7 @@
       "pay_text": "PHP 100,000-140,000 / year",
       "posted_at": "2026-12-19T12:17:33.000Z",
       "expires_at": "2027-01-18T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -250,7 +250,7 @@
       "pay_text": null,
       "posted_at": "2026-12-19T02:52:16.000Z",
       "expires_at": "2027-01-19T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -281,7 +281,7 @@
       "pay_text": null,
       "posted_at": "2026-12-18T02:27:48.000Z",
       "expires_at": "2027-01-18T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -312,7 +312,7 @@
       "pay_text": "PHP 100,000-115,000 / month",
       "posted_at": "2026-12-17T14:00:18.000Z",
       "expires_at": "2027-01-16T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -343,7 +343,7 @@
       "pay_text": null,
       "posted_at": "2026-12-17T13:59:40.000Z",
       "expires_at": "2027-01-16T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -374,7 +374,7 @@
       "pay_text": null,
       "posted_at": "2026-12-16T09:39:38.000Z",
       "expires_at": "2027-01-15T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -405,38 +405,7 @@
       "pay_text": null,
       "posted_at": "2026-12-16T02:55:57.000Z",
       "expires_at": "2027-01-16T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:jobicy:169208",
-      "hub": "business",
-      "title": "Accounting Specialist - Philippines",
-      "company": "Cloudbeds",
-      "company_id": "agg:jobicy",
-      "priority": false,
-      "category": "Other",
-      "role_group": "Other",
-      "segment": "Jobicy",
-      "level": "Mid",
-      "location": "Philippines",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "philippines",
-      "employment_type": "Full-Time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "What Makes Cloudbeds Unique At Cloudbeds, we're not just building software, we're transforming hospitality.",
-      "description": "What Makes Cloudbeds Unique\n\nAt Cloudbeds, we're not just building software, we're transforming hospitality. Our platform powers hotels across 150 countries, processing billions in bookings annually. From boutique properties to large hotel groups, we help hoteliers transform operations and uplevel their commercial strategy through a unified platform that integrates with hundreds of partners. And we do it with a completely remote team. Imagine working alongside global innovators to build AI-powered solutions that solve hoteliers' biggest challenges. Since our founding in 2012, we've continually been recognized for excellence, most recently earning top honors at the 2026 HotelTechAwards for Best Hotel Management Software and landing on Deloitte's Technology Fast 500 again, but we're just getting started.\n\nHow You'll Make an Impact\n\nAs a Customer Support & Onboarding Specialist - Accounting (APAC / North America), you will help our North American hotel customers unlock the full potential of Cloudbeds' financial and accounting capabilities. Based in the Philippines or APAC region, you will work directly with clients and their accounting teams to guide them through end-to-end accounting configuration — from chart of accounts mapping and tax setup to ERP integrations and US GAAP-aligned financial workflows — ensuring every property is set up correctly and running smoothly from day one. This role requires availability during North American business hours (US EST and/or PST). This is a customer-facing role requiring equal parts hospitality accounting expertise, technical curiosity, and a genuine passion for helping people succeed. If you thrive behind a spreadsheet but prefer not to engage with customers directly, this role is not the right fit.\n\nOur Onboarding & Accounting Integration Team\n\nWe sit at the intersection of hospitality expertise and technical execution — solving real financial challenges that hotel operators face every day. We move fast, collaborate closely with Engineering, Support, and Sales, and take genuine pride in helping customers connect their financial backbone to Cloudbeds. If you love solving problems that actually matter to the people you are helping, you will feel right at home here..\n\nWhat You Bring to the Team\n\n- Guide North American hotel clients through full accounting onboarding including chart of accounts mapping, tax configuration, revenue recognition setup, and reconciliation workflows aligned with US GAAP standards\n\n- Translate each customer's unique business processes — night audits, folio management, accounts receivable, month-end close — into a properly configured Cloudbeds environment\n\n- Support integrations between Cloudbeds and third-party accounting platforms and ERPs including QuickBooks, Xero, M3, NetSuite, and other North American accounting systems\n\n- Troubleshoot accounting discrepancies, integration sync issues, and configuration questions with a hands-on, solutions-oriented approach — engaging directly with clients' accounting professionals as a peer-level expert\n\n- Serve as the internal subject matter expert on North American hospitality accounting practices and US GAAP standards\n\n- Contribute to onboarding documentation and best-practice resources for hospitality accounting workflows across North American markets\n\n- Collaborate with Product and Engineering to relay customer feedback and help shape the roadmap\n\nWhat Sets You Up for Success\n\n- 5+ years of hands-on accounting or bookkeeping experience specifically within the hotel or hospitality industry — required\n\n- Proven experience configuring or supporting integrations between a hotel PMS and accounting or ERP software (QuickBooks, NetSuite, M3, or comparable) — not theoretical; you have done this\n\n- Strong working knowledge of North American accounting standards (US GAAP) and the platforms most commonly used by North American hotel clients\n\n- Strong customer-facing communication skills — you are comfortable engaging with North American hotel clients and their accounting teams as a peer-level expert on a daily basis\n\n- Availability to work North American business hours (US EST and/or PST) — this is a firm requirement\n\n- Comfort navigating SaaS platforms and adopting new tools quickly with minimal hand-holding\n\n- CPA qualification or equivalent accounting certification is a strong plus\n\nBonus Skills to Stand Out\n\n- Prior hands-on experience in hotel operations — front office, night audit, or revenue management\n\n- Experience with M3 specifically — as the leading hospitality-specific accounting platform, M3 implementation or support experience is highly valued\n\n- Active personal use of AI tools or workflow automation — we are building a team that embraces technology and learns continuously\n\nWork Authorization: Please note that applicants must be currently authorized to work in the location where the position is located without requiring visa sponsorship. At this time, Cloudbeds is unable to provide sponsorship for work visas.\n\nWhat to Expect - Your Journey with Us\n\nBehind Cloudbeds' revolutionary technology is a team redefining what's possible in hospitality. We're 650+ team members across 40+ countries, bringing together elite engineers, AI architects, world-class designers, hoteliers, and hospitality veterans to solve challenges others haven't dared to tackle. Our diverse team speaks 30+ languages, but we all share one language: a passion for innovation and travel. From pioneering breakthroughs in machine learning to revolutionizing how hotels operate, we're not just watching the future of hospitality unfold – we're coding it, designing it, writing it, and shipping it. If you're ready to work alongside some of the brightest minds in tech who are obsessed with using AI to transform a trillion-dollar industry, this is your chance to be part of something extraordinary.\n\nLearn more online at cloudbeds.com\n\nCloudbeds Awards:\n\n-\nWinner – Hotel Management Software | HotelTechAwards (2026)\n\n-\nOverall 10 Best Places to Work | HotelTechAwards (2026)\n\n-\nOverall Top 10 Hotelier's Choice | HotelTechAwards (2026)\n\n-\nFinalist – Property Management Systems (PMS) & Channel Managers | HotelTechAwards (2026)\n\n-\nMost Loved Workplace® Certified (2024)\n\n-\nDeloitte Technology Fast 500 (2024)\n\nDiscover our Benefits:\n\n-\nRemote First, Remote Always\n\n-\nPTO in accordance with local labor requirements\n\n-\nFully Paid Parental Leave\n\n-\nHome office stipend based on country of residency\n\n-\nProfessional development courses in Cloudbeds University\n\n-\nAccess to professional development, including manager training, upskilling, and knowledge transfer\n\nEveryone is Welcome - A Culture of Inclusion\n\nCloudbeds is proud to be an Equal Opportunity Employer that celebrates the diversity in our global team! We do not discriminate based upon race, religion, color, national origin, gender (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender identity, gender expression, age, status as a protected veteran, status as an individual with a disability, or other applicable legally protected characteristics.\n\nCloudbeds is committed to the full inclusion of all qualified individuals. As part of this commitment, Cloudbeds will ensure that persons with disabilities are provided reasonable accommodations in the hiring process. We encourage deaf, hard-of-hearing, deaf-blind, and deaf-disabled individuals to apply. If reasonable accommodation is needed to participate in the job application or interview process or to perform essential job functions, please contact our HR team by phone at (858) 201-7832 or via email at accommodations@cloudbeds.com. Cloudbeds will provide an American Sign Language (ASL) interpreter where needed as a reasonable accommodation for the hiring process.\n\nTo all Staffing and Recruiting Agencies: Our Careers Site is only for individuals seeking a job at Cloudbeds. Staffing, recruiting agencies, and individuals being represented by an agency are not authorized to use this site or to submit applications, and any such submissions will be considered unsolicited. Cloudbeds does not accept unsolicited resumes or applications from agencies. Please do not forward resumes to our jobs alias, Cloudbeds employees, or any other company location. Cloudbeds is not responsible for any fees related to unsolicited resumes/applications.",
-      "apply_url": "https://jobicy.com/jobs/169208-accounting-specialist-philippines",
-      "apply_mode": "external",
-      "source": "Jobicy",
-      "source_key": "jobicy",
-      "source_label": "Jobicy",
-      "pay_text": null,
-      "posted_at": "2026-12-15T13:41:19.000Z",
-      "expires_at": "2027-01-14T23:59:59.000Z",
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -467,7 +436,7 @@
       "pay_text": null,
       "posted_at": "2026-12-01T19:47:17.000Z",
       "expires_at": null,
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -498,7 +467,7 @@
       "pay_text": null,
       "posted_at": "2026-12-01T19:01:00.000Z",
       "expires_at": null,
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -529,7 +498,7 @@
       "pay_text": null,
       "posted_at": "2026-11-29T21:08:27.000Z",
       "expires_at": null,
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     },
     {
@@ -560,7 +529,7 @@
       "pay_text": null,
       "posted_at": "2026-11-27T19:20:41.000Z",
       "expires_at": null,
-      "scraped_at": "2026-12-22T07:00:17.257Z",
+      "scraped_at": "2026-12-22T15:06:55.160Z",
       "status": "open"
     }
   ]
