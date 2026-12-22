@@ -113,7 +113,8 @@ function upsert(env, table, columns, keep, rows, extra = '') {
 
 async function storeJobs(body, env) {
   const jobs = (Array.isArray(body.jobs) ? body.jobs : []).filter((j) => j.job_id && j.title && /^https?:\/\//i.test(j.apply_url || ''));
-  const leads = Array.isArray(body.leads) ? body.leads : [];
+  // The live job_leads table was made for VA roles and refuses any other category.
+  const leads = (Array.isArray(body.leads) ? body.leads : []).filter((l) => l.category === 'Virtual Assistant');
   const steps = [];
   if (jobs.length) steps.push(upsert(env, 'bd_jobs', JOB_COLUMNS, ['job_id', 'first_seen_at'], jobs, ", status='open', closed_at=null"));
   if (leads.length) steps.push(upsert(env, 'job_leads', LEAD_COLUMNS, ['job_id'], leads));

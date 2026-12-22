@@ -57,7 +57,7 @@ export const COMPANIES = [
     id: "automattic", name: "Automattic", hub: "business",
     careersUrl: "https://automattic.com/work-with-us/", website: "https://automattic.com",
     state: "Remote (US)", segment: "Web Publishing / WordPress.com",
-    verified: true, method: "greenhouse", atsSlug: "automatticcareers", active: true,
+    verified: false, method: null, atsSlug: null, active: true,
   },
   {
     id: "doist", name: "Doist", hub: "business",

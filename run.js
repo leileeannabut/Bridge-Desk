@@ -173,7 +173,7 @@ function categorise(title = '') {
   if (/\b(executive (virtual )?assistant|\bea\b|chief of staff|assistant to the (ceo|founder|president|cfo|coo|cto))\b/.test(t)) return 'Executive Assistant';
   if (/\b(personal (virtual )?assistant|\bpa\b|household|family assistant|lifestyle (assistant|manager))\b/.test(t)) return 'Personal Assistant';
   if (/\b(administrative assistant|admin assistant|admin(istrative)? (associate|coordinator|support)|office (assistant|coordinator|manager))\b/.test(t)) return 'Administrative Assistant';
-  if (/\b(recruiter|recruit(ing|ment)|talent acquisition|talent sourc\w*|sourcer)\b/.test(t)) return 'Recruitment';
+  if (/\b(recruiter|recruit(ing|ment)|talent acquisition|talent sourc\w*|sourcer|hiring (assistant|coordinator)|(hr|human resources?) (virtual )?(assistant|coordinator|associate|administrator))\b/.test(t)) return 'Recruitment';
   // "AI trainer" work is data labelling, not a training role.
   if (/\b(trainer|training (assistant|coordinator|specialist|associate|facilitator|manager)|learning (and|&) development|instructional designer|onboarding (specialist|coordinator))\b/.test(t)
     && !/\b(ai|llm|model|data)\b/.test(t)) return 'Training';

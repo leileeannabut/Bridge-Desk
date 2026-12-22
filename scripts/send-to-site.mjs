@@ -49,6 +49,12 @@ const { jobs, leads, finish } = JSON.parse(readFileSync('jobs-payload.json', 'ut
 const SIZE = 40;
 let stored = 0;
 for (let i = 0; i < jobs.length; i += SIZE) stored += (await post('/api/setup/jobs', { jobs: jobs.slice(i, i + SIZE) })).stored;
-for (let i = 0; i < leads.length; i += SIZE) await post('/api/setup/jobs', { leads: leads.slice(i, i + SIZE) });
 await post('/api/setup/jobs', { finish });
 console.log(`Sent ${stored} jobs to ${SITE}`);
+
+// The private leads list is a side copy. A problem there is reported, but the
+// job board is already up to date by now.
+try {
+  for (let i = 0; i < leads.length; i += SIZE) await post('/api/setup/jobs', { leads: leads.slice(i, i + SIZE) });
+  console.log('Leads list updated');
+} catch (err) { console.log('::warning::The leads list was not updated. ' + err.message); }
