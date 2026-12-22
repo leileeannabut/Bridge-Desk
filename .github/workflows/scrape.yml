@@ -21,7 +21,7 @@ on:
   # Also after an update to the scraper or the database goes live.
   push:
     branches: [main]
-    paths: [run.js, schema.sql, setup.js, scripts/send-to-site.mjs, .github/workflows/scrape.yml]
+    paths: [run.js, filter.js, schema.sql, setup.js, scripts/send-to-site.mjs, .github/workflows/scrape.yml]
   workflow_dispatch:
     inputs:
       hub:

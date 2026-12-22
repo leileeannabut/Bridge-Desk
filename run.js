@@ -23,6 +23,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { COMPANIES } from './config.js';
 import { groupOf } from './roles.js';
+import { RULES_SINCE, boardScope, categorise, isAssistantRole } from './filter.js';
 
 /* ---- options -------------------------------------------------------------- */
 const args = Object.fromEntries(process.argv.slice(2).map((a) => {
@@ -157,47 +158,6 @@ function parseComp(text) {
   return { min, max };
 }
 
-/**
- * Which assistant/VA-niche category a posting belongs to. These are the
- * buckets the board filters by (dynamically, from whatever shows up in
- * jobs.json) and the buckets the matching engine's free-text category fit
- * scores against, so a title should land in exactly one specific bucket
- * rather than a vague catch-all. Order matters: more specific niches are
- * checked before the general "Virtual Assistant" fallback so e.g. a
- * "Social Media Virtual Assistant" title lands in Social Media Manager,
- * not the generic bucket.
- */
-function categorise(title = '') {
-  const t = title.toLowerCase();
-  if (/\b(legal assistant|paralegal|legal secretary|legal (virtual |intake |admin(istrative)? )?(assistant|specialist|coordinator)|intake (specialist|coordinator)|contracts? (assistant|coordinator|admin))\b/.test(t)) return 'Legal Assistant';
-  if (/\b(executive (virtual )?assistant|\bea\b|chief of staff|assistant to the (ceo|founder|president|cfo|coo|cto))\b/.test(t)) return 'Executive Assistant';
-  if (/\b(personal (virtual )?assistant|\bpa\b|household|family assistant|lifestyle (assistant|manager))\b/.test(t)) return 'Personal Assistant';
-  if (/\b(administrative assistant|admin assistant|admin(istrative)? (associate|coordinator|support)|office (assistant|coordinator|manager))\b/.test(t)) return 'Administrative Assistant';
-  if (/\b(recruiter|recruit(ing|ment)|talent acquisition|talent sourc\w*|sourcer|hiring (assistant|coordinator)|(hr|human resources?) (virtual )?(assistant|coordinator|associate|administrator))\b/.test(t)) return 'Recruitment';
-  // "AI trainer" work is data labelling, not a training role.
-  if (/\b(trainer|training (assistant|coordinator|specialist|associate|facilitator|manager)|learning (and|&) development|instructional designer|onboarding (specialist|coordinator))\b/.test(t)
-    && !/\b(ai|llm|model|data)\b/.test(t)) return 'Training';
-  if (/\b(sales (support|assistant|coordinator|admin\w*|operations (assistant|coordinator|specialist|associate))|crm (assistant|specialist|coordinator))\b/.test(t)) return 'Sales Support';
-  if (/\b(social media (manager|assistant|coordinator|specialist|strategist))\b/.test(t)) return 'Social Media Manager';
-  if (/\b(graphic designer|graphic artist|visual designer)\b/.test(t)) return 'Graphic Designer';
-  if (/\b(content writer|content creator|copywriter|blog writer)\b/.test(t)) return 'Content Writer';
-  if (/\b(customer (support|service) (assistant|associate|specialist|representative|agent|coordinator)|customer success (assistant|associate|specialist)|(client|member) (services?|support|success|care) (coordinator|specialist|associate|representative))\b/.test(t)) return 'Customer Support';
-  if (/\b(data entry (clerk|specialist|assistant|associate|operator))\b/.test(t)) return 'Data Entry Specialist';
-  if (/\b(bookkeeper|bookkeeping|accounting (assistant|clerk)|accounts (payable|receivable))\b/.test(t)) return 'Bookkeeping Assistant';
-  if (/\b(seo (specialist|assistant|associate))\b/.test(t)) return 'SEO Specialist';
-  if (/\b(email marketing (assistant|specialist|coordinator))\b/.test(t)) return 'Email Marketing Specialist';
-  if (/\b((e-?commerce|amazon) (assistant|specialist|coordinator|virtual assistant))\b/.test(t)) return 'E-commerce Assistant';
-  if (/\bcommunity manager\b/.test(t)) return 'Community Manager';
-  if (/\bvideo editor\b/.test(t)) return 'Video Editor';
-  if (/\btranscriptionist\b/.test(t)) return 'Transcriptionist';
-  if (/\b(appointment setter|scheduling assistant|scheduler)\b/.test(t)) return 'Appointment Setter';
-  if (/\bproject coordinator\b/.test(t)) return 'Project Coordinator';
-  if (/\bpodcast (manager|editor|producer)\b/.test(t)) return 'Podcast Manager';
-  if (/\blead generation (specialist|assistant)\b/.test(t)) return 'Lead Generation Specialist';
-  if (/\b(virtual ([a-z&\/-]+ ){0,3}(assistant|coordinator)|(?<!,\s)va|operations? (assistant|coordinator))\b/.test(t)) return 'Virtual Assistant';
-  return 'Other';
-}
-
 /** Best-effort seniority, used only as a chip in the drawer. */
 function levelOf(title = '') {
   const t = title.toLowerCase();
@@ -207,109 +167,6 @@ function levelOf(title = '') {
 }
 
 const segmentOf = (company) => company.segment || (company.hub === 'legal' ? 'Legal Tech' : 'Startup');
-
-/**
- * Is this posting actually an assistant-type role? Startups post far more
- * engineering and sales roles than admin-support ones, so every job pulled
- * from a company's full feed gets checked here before it reaches the board.
- * A posting that doesn't match is dropped, not miscategorised as "Other" —
- * "Other" is reserved for genuine near-misses a human should still see.
- */
-/**
- * Every remote VA niche this board accepts, not just the core four. Kept as
- * one list so isAssistantRole and categorise can't quietly drift apart —
- * if a niche belongs on the board, it needs a matching bucket in categorise()
- * too, or it scrapes in and immediately falls into "Other".
- */
-const NICHE_TITLES = /\b(virtual assistant|\bva\b|executive assistant|\bea\b|personal assistant|\bpa\b|legal assistant|paralegal|legal secretary|administrative assistant|admin assistant|admin(?:istrative)? (?:associate|coordinator|support)|office (?:manager|coordinator|assistant)|operations? (?:assistant|coordinator)|chief of staff|assistant to the|social media (?:manager|assistant|coordinator|specialist|strategist)|graphic designer|graphic artist|visual designer|content writer|content creator|copywriter|blog writer|customer (?:support|service) (?:assistant|associate|specialist|representative|agent|coordinator)|customer success (?:assistant|associate)|data entry (?:clerk|specialist|assistant|associate|operator)|bookkeeper|bookkeeping (?:assistant|associate|clerk)|seo (?:specialist|assistant|associate)|email marketing (?:assistant|specialist|coordinator)|(?:e-?commerce|amazon) (?:assistant|specialist|coordinator|virtual assistant)|community manager|video editor|transcriptionist|appointment setter|scheduling assistant|scheduler|project coordinator|podcast (?:manager|editor|producer)|lead generation (?:specialist|assistant)|inbox manager|calendar manager|onboarding (?:specialist|coordinator)|member(?:ship)? (?:support|services|coordinator)|client (?:success|services|support) (?:coordinator|specialist|associate)|\bassistant\b|\bcoordinator\b|\bspecialist\b|support (?:associate|agent|representative))\b/;
-
-/**
- * A short, deliberately conservative exclude list — only titles that are
- * almost never a VA-type role even though they might brush against a niche
- * term above (e.g. "Product Manager, Support Tools" contains no niche term
- * on its own, but a compound title could still smuggle one of these roles
- * through). Widening NICHE_TITLES with a broad "assistant/coordinator/
- * specialist/support" fallback means this list is now the main thing
- * keeping clearly unrelated engineering/sales/analytics roles off the board,
- * so keep it short but don't remove it.
- */
-function isAssistantRole(title = '') {
-  const t = title.toLowerCase();
-  // Anything categorise() recognises belongs here, so the two cannot drift.
-  if (!NICHE_TITLES.test(t) && categorise(title) === 'Other') return false;
-  const exclude = /\b(account executive|software engineer|(?:senior |staff |principal )?(?:backend|frontend|full[- ]?stack) developer|product designer|ux designer|ui designer|data scientist|business analyst|financial analyst|product manager)\b/;
-  if (exclude.test(t)) return false;
-  return true;
-}
-
-/* ==========================================================================
-   REMOTE + OFFSHORE FILTER
-   --------------------------------------------------------------------------
-   Only work-from-home roles that are open to offshore hires reach the board.
-   This is strict: a posting has to SHOW it is open (worldwide, APAC/Asia, the
-   Philippines, or explicit wording in the description). Anything ambiguous or
-   locked to another country/region is dropped.
-   ========================================================================== */
-
-// Phrases that mean "this seat is in a building," not "remote."
-const ONSITE_ONLY = /\b(on[- ]?site|in[- ]?office|in[- ]?person only|must (be|reside) (in|within) (the )?(office|hq|headquarters))\b/i;
-
-// "Hybrid" means some number of in-office days are required — impossible for
-// someone based in another country entirely, so this is checked separately
-// and unconditionally, unlike ONSITE_ONLY below. A posting that also says
-// "remote" (very common phrasing: "hybrid-remote", "flexible hybrid") is
-// still hybrid — the in-office requirement doesn't go away just because the
-// posting also uses the word "remote" elsewhere.
-const HYBRID = /\b(hybrid|partially remote|flex(?:ible)?[- ]hybrid|\d+\s*days?\s*(?:a|per)\s*week\s*(?:in|at)\s*(?:the\s*)?office|in[- ]office\s*\d+\s*days?)\b/i;
-
-// Phrases that restrict hiring to one specific country or region, which rules
-// out an international hire even when the posting also says "remote." Covers
-// the residency-lock phrasing most common in English-language postings —
-// not exhaustive for every country, so this only removes what it is
-// confident about (see the function doc below).
-const RESIDENCY_LOCKED = /\b(u\.?s\.? citizens? only|must be (a )?u\.?s\.? citizen|must reside in the (united states|u\.?s\.?)|u\.?s\.?[- ]based candidates only|no (visa sponsorship|international candidates)|not open to candidates outside the (u\.?s\.?|united states)|EU residents? only|UK residents? only|singapore(an)? citizens? only|malaysian citizens? only|australian citizens? only|must (be|reside) in singapore|must (be|reside) in malaysia|must (be|reside) in australia|must (have|possess) (u\.?s\.?|united states) work authorization|requires? (u\.?s\.?|united states) work authorization|authoriz(?:ed|ation) to work in the (u\.?s\.?|united states) (?:is required|without (?:sponsorship|visa))|must have a green card|w-?2 only|no c2c|no corp-to-corp|physically located (?:in|within) [a-z]+ time ?zone|must be physically (?:located|present|based) in)\b/i;
-
-// Location values that are open to offshore hires.
-const WORLDWIDE_LOC = /\b(anywhere|worldwide|global)\b/i;
-const PH_LOC = /\b(philippines|manila)\b/i;
-const ASIA_LOC = /\b(asia|apac)\b/i;
-
-// A location that names no place at all, so the description has to prove it.
-const UNSPECIFIED_LOC = /^\s*((fully|100%)\s+)?(remote|remoto|work from home|wfh|distributed|see posting)\s*$/i;
-
-// Explicit offshore wording. "Work from anywhere in the US" must not count.
-const OFFSHORE_TEXT = /\b(work(ing)? from anywhere|anywhere in the world|(hiring|candidates|applicants) (from )?(anywhere|worldwide|globally|around the world)|remote[- ,(]+(worldwide|anywhere|global)|offshore (candidates|applicants|hiring|talent)|(based in|talent (in|from)) (the )?philippines|filipino (candidates|applicants|talent))\b(?!\s+(in|within)\s+(?!the world))/i;
-
-const REMOTE_TEXT = /\b(fully remote|remote (role|position|job)|work[- ]from[- ]home)\b/i;
-
-/**
- * Why is this role open to an offshore work-from-home hire?
- * Returns 'worldwide' | 'philippines' | 'apac' | 'stated_in_description',
- * or null when it should not be on the board.
- *
- * remoteBoard: the source only lists remote jobs (the aggregators), so a
- * region such as "Asia Only" does not need separate proof that it is remote.
- */
-function offshoreScope(location, description, remoteBoard = false) {
-  const loc = String(location || '').trim();
-  const desc = String(description || '');
-  const text = loc + ' ' + desc;
-
-  if (HYBRID.test(text) || RESIDENCY_LOCKED.test(text)) return null;
-  if (WORLDWIDE_LOC.test(loc)) return 'worldwide';
-
-  const region = PH_LOC.test(loc) ? 'philippines' : ASIA_LOC.test(loc) ? 'apac' : null;
-  if (region) {
-    const remote = remoteBoard || /\b(remote|work from home|wfh)\b/i.test(loc) ||
-      (REMOTE_TEXT.test(desc) && !ONSITE_ONLY.test(text));
-    return remote ? region : null;
-  }
-
-  if (UNSPECIFIED_LOC.test(loc) && OFFSHORE_TEXT.test(desc)) return 'stated_in_description';
-
-  // Any other named city, country or region is treated as locked to it.
-  return null;
-}
 
 /* ==========================================================================
    ASSISTANT LEADS
@@ -372,7 +229,7 @@ function payloadFor(jobs, leads) {
       dedupe_key: dedupeKey(j), posted_at: j.posted_at, expires_at: j.expires_at, first_seen_at: RUN_AT, last_seen_at: RUN_AT,
     })),
     leads: leads.map(leadRow),
-    finish: { run_at: RUN_AT, read_ok: okResults.map((r) => r.company.id), runs },
+    finish: { run_at: RUN_AT, rules_since: RULES_SINCE, read_ok: okResults.map((r) => r.company.id), runs },
   };
 }
 
@@ -834,7 +691,7 @@ async function scrapeOne(company) {
     const detailed = [];
     for (const j of assistantRoles) detailed.push(await fillDescription(j));
     const offshore = detailed
-      .map((j) => ({ ...j, offshoreScope: offshoreScope(j.location, j.description) }))
+      .map((j) => ({ ...j, offshoreScope: boardScope(j) }))
       .filter((j) => j.offshoreScope);
     const dropped = usable.length - offshore.length;
     return { company, ok: true, jobs: offshore.map((j) => normalise(j, company)), dropped, found: usable.length };
@@ -1099,7 +956,7 @@ async function scrapeJobicy() {
 
 const AGGREGATORS = {
   himalayas: { label: 'Himalayas', fetch: scrapeHimalayas, d1Only: true },
-  weworkremotely: { label: 'We Work Remotely', fetch: scrapeWeWorkRemotely },
+  weworkremotely: { label: 'We Work Remotely', fetch: scrapeWeWorkRemotely, looseLabel: true },
   // Off: Remotive's terms forbid using its listings to collect sign-ups, and
   // the site now has trainee accounts. Remove `off` only with their agreement.
   remotive: { label: 'Remotive', fetch: scrapeRemotive, off: true },
@@ -1150,9 +1007,8 @@ async function scrapeAggregator(key) {
   try {
     const raw = await agg.fetch();
     const usable = raw.filter((j) => j && j.title && j.company && j.sourceId);
-    const assistantRoles = usable.filter((j) => isAssistantRole(j.title));
-    const offshore = assistantRoles
-      .map((j) => ({ ...j, offshoreScope: offshoreScope(j.location, j.description, true) }))
+    const offshore = usable
+      .map((j) => ({ ...j, offshoreScope: boardScope(j, { remoteBoard: true, looseLabel: agg.looseLabel }) }))
       .filter((j) => j.offshoreScope);
     const dropped = usable.length - offshore.length;
     return {
@@ -1182,7 +1038,7 @@ for (let i = 0; i < ready.length; i += CONCURRENCY) {
     const label = r.company.name.padEnd(30).slice(0, 30);
     console.log(r.ok
       ? `  ok    ${label} ${r.jobs.length} role${r.jobs.length === 1 ? '' : 's'}` +
-        (r.dropped ? `  (${r.dropped} not assistant-type/not remote offshore)` : '')
+        (r.dropped ? `  (${r.dropped} not assistant-type/not remote and outsourced)` : '')
       : `  FAIL  ${label} ${r.reason}`);
   }
   results.push(...batch);
@@ -1208,7 +1064,7 @@ if (!args.only) {
     const label = r.label.padEnd(30).slice(0, 30);
     console.log(r.ok
       ? `  ok    ${label} ${r.jobs.length} role${r.jobs.length === 1 ? '' : 's'}` +
-        (r.dropped ? `  (${r.dropped} not assistant-type/not remote offshore)` : '')
+        (r.dropped ? `  (${r.dropped} not assistant-type/not remote and outsourced)` : '')
       : `  FAIL  ${label} ${r.reason}`);
     if (r.warning) console.log(`        partial: ${r.warning}`);
     await sleep(DELAY_MS);
@@ -1263,7 +1119,8 @@ const carried = previous
     role_group: groupOf(categorise(j.title)),
     apply_mode: String(j.company_id).startsWith('agg:') ? 'external' : 'bridgedesk',
     source_label: j.source_label || (String(j.company_id).startsWith('agg:') ? j.source : j.company),
-    offshore_scope: offshoreScope(j.location, j.description, String(j.company_id).startsWith('agg:')),
+    offshore_scope: boardScope(j, String(j.company_id).startsWith('agg:')
+      ? { remoteBoard: true, looseLabel: AGGREGATORS[j.company_id.slice(4)]?.looseLabel } : undefined),
   }))
   .filter((j) => j.offshore_scope);
 
@@ -1275,7 +1132,7 @@ const all = [...fresh, ...carried];
 console.log('\n' + '-'.repeat(60));
 const droppedTotal = okResults.reduce((n, r) => n + (r.dropped || 0), 0);
 console.log(`scraped   ${fresh.length} roles from ${okResults.length} sources`);
-if (droppedTotal) console.log(`filtered  ${droppedTotal} roles (not assistant-type or not remote offshore)`);
+if (droppedTotal) console.log(`filtered  ${droppedTotal} roles (not assistant-type or not remote and outsourced)`);
 if (fromFailed) console.log(`carried   ${fromFailed} roles from ${failed.length} failed source(s)`);
 if (outOfScope) console.log(`kept      ${outOfScope} roles from companies not in this run`);
 if (pending.length) console.log(`skipped   ${pending.length} companies with no method — run scripts/detect-ats.js`);
