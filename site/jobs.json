@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T15:09:25.992Z",
-  "count": 17,
-  "total_open": 17,
-  "sources_ok": 71,
-  "sources_failed": 30,
+  "generated_at": "2026-12-23T15:01:24.034Z",
+  "count": 13,
+  "total_open": 13,
+  "sources_ok": 72,
+  "sources_failed": 29,
   "jobs": [
     {
       "id": "agg:jobicy:153612",
@@ -33,7 +33,7 @@
       "pay_text": null,
       "posted_at": "2026-12-21T01:07:16.000Z",
       "expires_at": "2027-01-21T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -64,7 +64,7 @@
       "pay_text": "GBP 350-450 / month",
       "posted_at": "2026-12-20T18:26:18.000Z",
       "expires_at": "2027-01-20T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -95,7 +95,7 @@
       "pay_text": null,
       "posted_at": "2026-12-20T02:48:48.000Z",
       "expires_at": "2027-01-20T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -126,7 +126,7 @@
       "pay_text": "PHP 80,000-100,000 / month",
       "posted_at": "2026-12-20T02:47:25.000Z",
       "expires_at": "2027-01-20T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -157,7 +157,7 @@
       "pay_text": "PHP 75,000-115,000 / year",
       "posted_at": "2026-12-19T12:21:58.000Z",
       "expires_at": "2027-01-18T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -188,7 +188,7 @@
       "pay_text": "PHP 90,000-100,000 / year",
       "posted_at": "2026-12-19T12:21:15.000Z",
       "expires_at": "2027-01-18T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -219,38 +219,7 @@
       "pay_text": "PHP 100,000-140,000 / year",
       "posted_at": "2026-12-19T12:17:33.000Z",
       "expires_at": "2027-01-18T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:jobicy:165418",
-      "hub": "business",
-      "title": "Payroll Coordinator (Freelance/Part-time)",
-      "company": "Who Gives A Crap",
-      "company_id": "agg:jobicy",
-      "priority": false,
-      "category": "Other",
-      "role_group": "Other",
-      "segment": "Jobicy",
-      "level": "Mid",
-      "location": "Philippines",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "philippines",
-      "employment_type": "Contract",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Not all heroes wear capes — but plenty of them use toilet paper Want to challenge yourself at a purpose-led scale up AND make a difference in the world? Come join the revolootion!",
-      "description": "Not all heroes wear capes — but plenty of them use toilet paper\n\nWant to challenge yourself at a purpose-led scale up AND make a difference in the world? Come join the revolootion!\n\nFunny name, serious business\n\nWe make eco-friendly products and donate 50% of our profits to provide clean water and help build toilets for the billions of people who lack proper access. So far, we’ve contributed over $18 million AUD (roughly $12.5 million USD) to fund sanitation projects around the globe. Basically, we’re really good at doing good.\n\nWith hubs in Australia, the Philippines, China, the US, UK and Europe, our amazing team of 200+ work to make the biggest possible impact for people and the planet. Over the next couple of years, we’re hoping to increase our annual donation tenfold to get us closer to our dream of everyone in the world having access to clean water and sanitation services.\n\nA bit about the role\n\nThis is a freelance/part time role supporting payroll for our Philippines hub for 6 months. You’ll work closely with business leaders and our Payroll Lead to check PH payroll invoices, resolve any discrepancies, and collate everything into one clean file ready for review each pay cycle. It’s a finance-side role — think careful admin and attention to detail in Excel or Google Sheets, not managing a payroll system.\n\nIf you worked here this past month here are some things you might have been involved in\n\n- Checked payroll invoices for the PH hub with business leaders to confirm hours and amounts were accurate.\n\n- Collated the month’s invoices into a single file ready for the Payroll Lead’s review.\n\n- Chased up a business leader for a missing invoice ahead of the payroll deadline.\n\n- Updated the PH payroll tracker to reflect the latest pay cycle.\n\nLet’s talk about you\n\nYou’ve got payroll in your bones\n\nYou have experience in payroll, ideally on the finance side rather than the HR side, and you know your way around invoices, pay cycles and the occasional discrepancy that needs chasing down.\n\nExcel (or Sheets) is basically your happy place\n\nYou don’t need to have used a fancy payroll system before — what you do need is to be genuinely comfortable building and maintaining accurate files in Excel or Google Sheets, because that’s how this role runs.\n\nYou’re organised, detail-obsessed and easy to work with\n\nYou like things tidy, you catch the small errors before they become big ones, and you’re comfortable chasing business leaders for the odd missing invoice without losing your cool.\n\nYou give a crap\n\nDo you want your work to make the world a better place? Do you want to work with other people who feel the same way? What a coincidence — us too!\n\nWhy should you work with us?\n\nFirst off, as a certified B Corp™, we work to make a difference every day while maintaining the highest standards of social and environmental impact. With our most recent score of 125.5 we’re in very good company with other exceptional B Corps around the world.\n\nWe also believe that helping to make the world a better place should be rewarded accordingly – that’s why we offer competitive, market informed salaries, meaningful support towards healthcare for our team around the world, generous paid leave, tailored learning and development opportunities, and free toilet paper (yes, you read that right).\n\nOur engagement surveys (thanks Culture Amp!) tell us that our team is really proud (95%) to work for Who Gives A Crap and, well, we couldn’t be more proud of that.\n\nHave you made it this far?\n\nIf you’re still reading, we think there’s a strong chance you might be our kind of person. Here’s the thing, though — research suggests that 60% of women and underrepresented folks might have already talked themselves out of applying. Even if you don’t check every box above, we want to encourage you to introduce yourself. We believe a diversity of perspectives and experiences makes a team stronger — and the stronger our team, the closer we are to delivering toilets and clean water for all.",
-      "apply_url": "https://jobicy.com/jobs/165418-payroll-coordinator-freelance-part-time",
-      "apply_mode": "external",
-      "source": "Jobicy",
-      "source_key": "jobicy",
-      "source_label": "Jobicy",
-      "pay_text": null,
-      "posted_at": "2026-12-19T02:52:16.000Z",
-      "expires_at": "2027-01-19T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -281,7 +250,7 @@
       "pay_text": null,
       "posted_at": "2026-12-18T02:27:48.000Z",
       "expires_at": "2027-01-18T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -312,7 +281,7 @@
       "pay_text": "PHP 100,000-115,000 / month",
       "posted_at": "2026-12-17T14:00:18.000Z",
       "expires_at": "2027-01-16T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -343,69 +312,7 @@
       "pay_text": null,
       "posted_at": "2026-12-17T13:59:40.000Z",
       "expires_at": "2027-01-16T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:jobicy:169313",
-      "hub": "business",
-      "title": "Payroll Specialist",
-      "company": "UpGuard",
-      "company_id": "agg:jobicy",
-      "priority": false,
-      "category": "Other",
-      "role_group": "Other",
-      "segment": "Jobicy",
-      "level": "Mid",
-      "location": "Philippines",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "philippines",
-      "employment_type": "Full-Time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Who are we? At UpGuard, we are replacing manual security bottlenecks with AI-driven precision.",
-      "description": "Who are we?\n\nAt UpGuard, we are replacing manual security bottlenecks with AI-driven precision. Fresh off a US$75M Series C, we are scaling our infrastructure to process around 10 billion risk signals daily. This isn’t just growth; it’s a total reimagining of how the world manages cyber risk.\n\nWe build the Risk Operations Center, the AI platform where lean security teams run cyber risk end to end. It combines security ratings, threat intelligence and AI agents to give teams one view of risk across their vendors, attack surface and workforce.\n\nWe aren’t just building another tool; we’re defining a category. We provide the autonomy to ship world-class technology and the resources to do it at a global scale.\n\nWhere does this role fit in?\n\nThe Payroll Specialist – US & UK Operations handles end-to-end payroll processing, statutory reporting, tax agency notice resolution, and workflow optimization for US and UK entities. This role ensures general ledger accuracy, partners with the Tax Director on sales tax filings, actively drives process automations, and tracks vendor service levels. Additionally, this position serves as the primary operational backup for APAC and Global EOR payroll coverage.\n\nWhat will you do?\n\nUS Multi-State Payroll Processing\n\n-\nExecute end-to-end semi-monthly payroll for US employees, ensuring compliance across multi-state tax jurisdictions.\n\n-\nInvestigate and resolve state and local tax agency notices directly with tax authorities or through ADP.\n\n-\nResolve any payroll-related queries from employees or internal stakeholders.\n\nUK Payroll & Compliance\n\n-\nManage the relationship with the external UK payroll provider, overseeing monthly payroll runs and related tasks.\n\n-\nEnsure monthly HMRC tax reporting (FPS and EPS) is completed accurately and on time by the provider.\n\n-\nOversee pension updates, contributions, and compliance reporting handled by the provider.\n\n-\nResolve any payroll-related queries from employees or internal stakeholders.\n\nAccounting & Reconciliations\n\n-\nPrepare, log, and reconcile monthly journal entries and accruals across all assigned entities.\n\n-\nEnsure accurate payroll-to-GL balancing and support month-end financial close activities.\n\nAuxiliary Support\n\n-\nAssist the Tax Director with monthly, quarterly, or annual sales tax US follow up and related compliance tasks.\n\nAutomation Execution & Vendor Tracking\n\n-\nOperationalize automated workflows and proactively identify manual touchpoints for process optimization.\n\n-\nMaintain operational logs tracking recurring vendor issues and vendor response times to inform management assessments.\n\nCross-Coverage Support\n\n-\nAct as the Primary Backup (#1) for the Payroll Specialist covering Australia, India, and Employer of Record (EOR) platforms as needed.\n\nWhat will you bring?\n\n-\nStrong experience in US multi-state payroll processing, ADP platforms, and UK payroll compliance (HMRC FPS/EPS and pensions).\n\n-\nBasic knowledge of accounting principles, payroll journals, and account reconciliations.\n\n-\nExperience resolving state/local tax agency notices.\n\n-\nExposure to sales tax filings or willingness to assist the Tax Director.\n\n-\nHigh attention to detail with strong Excel/Google Sheet and process automation skills.\n\n-\nAbility to work night shifts in Philippine Time (PHT) to support US and UK business hours.\n\nWhat's in it for you?\n\n-\nMonthly Lifestyle subsidy: Use this for financial, physical, and mental well-being\n\n-\nWFH set-up allowance: To ensure you have the right environment to work in, we will help you get set up within your first 3 months at UpGuard\n\n-\n$1500 USD annual Learning & Development allowance: To support your career development, all team members will be able to expense development opportunities against this allowance\n\n-\nAnnual leave: PTO plus two additional UpGuardian leave days to give you time to recharge your batteries.\n\n-\n18 weeks paid Parental Leave: Irrespective of parenting role\n\n-\nPersonal Leave Allowance: This includes sick & carer’s leave\n\n-\nHealth Insurance\n\n-\nFully remote working environment: While we have physical offices in Sydney, Austin & Hobart, we do not mandate compulsory attendance\n\n-\nTop-spec hardware: All team members will be provided with top-spec laptops for their role\n\n-\nGenerative AI subsidy: UpGuard provides paid subscriptions for all team members to access generative AI tools to support their work.\n\nUpGuard is a Certified Great Place to Work® in the US, Australia, UK and India, establishing its position as a leading global technology employer. 99% of team members agree that UpGuard is a great place to work! Apply now to find out why!\n\nAs an Equal Employment Opportunity and Affirmative Action Employer, qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, or disability status.\n\nPlease Note: Not all roles can be performed from the United States. Please check your specific job listing to confirm its advertised location. If the role you are applying for is listed as based in the US, we are currently only able to support hiring in the following locations: CA, CO, FL, IL, MA, MD, MO, OR, PA, TX, WA, and DC.\n\nBefore starting work with us, you will need to undertake a national police history check and reference checks.",
-      "apply_url": "https://jobicy.com/jobs/169313-payroll-specialist-2",
-      "apply_mode": "external",
-      "source": "Jobicy",
-      "source_key": "jobicy",
-      "source_label": "Jobicy",
-      "pay_text": null,
-      "posted_at": "2026-12-16T09:39:38.000Z",
-      "expires_at": "2027-01-15T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:jobicy:155393",
-      "hub": "business",
-      "title": "Executive Assistant to the CEO",
-      "company": "Supabase",
-      "company_id": "agg:jobicy",
-      "priority": false,
-      "category": "Executive Assistant",
-      "role_group": "Executive & Personal Assistant",
-      "segment": "Jobicy",
-      "level": "Mid",
-      "location": "APAC",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "apac",
-      "employment_type": "Full-Time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "About Supabase Supabase is the Postgres development platform, built by developers for developers.",
-      "description": "About Supabase\n\nSupabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth.\n\nAbout the Role\n\nWe’re looking for an Executive Assistant to support our CEO as Supabase continues to scale globally. This person will be a trusted partner to the CEO, helping manage time, communication, priorities, travel, follow-through, and key operating rhythms across a fast-moving, remote-first company.\n\nThis role must be based in an APJ / APAC timezone to provide strong timezone coverage for our CEO and leadership team. You’ll work closely with founders, executives, internal stakeholders, investors, and external partners, ensuring the CEO is prepared, focused, and able to spend time on the highest-impact work.\n\nThis role is ideal for someone who thrives in async, fast-paced environments, has strong judgment, and is excited about supporting a developer-focused company building tools that scale to millions.\n\nWhat You’ll Be Responsible For\n\nIn this role, you’ll:\n\n-\nOwn the CEO’s calendar management, prioritization, and day-to-day operating rhythm.\n\n-\nManage inbox triage and communications by monitoring emails, drafting responses, and keeping communication flowing across internal and external stakeholders.\n\n-\nPrepare briefings, agendas, decks, notes, and follow-up materials so the CEO is ready for every meeting.\n\n-\nTrack follow-ups, decisions, and commitments to help projects move forward and keep stakeholders accountable.\n\n-\nCoordinate seamless domestic and international travel, logistics, scheduling changes, and last-minute adjustments.\n\n-\nSupport investor meetings, board-related preparation, executive meetings, offsites, and company-wide moments.\n\n-\nHandle sensitive and confidential information with absolute discretion, professionalism, and integrity.\n\n-\nAnticipate needs, identify blockers early, and solve problems proactively before they escalate.\n\n-\nPartner across the company to create clarity, improve coordination, and help leadership operate effectively in a global, remote-first environment.\n\nYou Might Be a Good Fit If You\n\n-\nHave experience supporting a CEO, founder, or senior executive in a startup or scale-up environment.\n\n-\nAre based in an APJ / APAC timezone and can provide strong coverage for a globally distributed leadership team.\n\n-\nCommunicate clearly across technical and non-technical audiences, with excellent written and verbal communication.\n\n-\nHave experience working in async, remote-first, or globally distributed teams.\n\n-\nAre tech savvy and comfortable using tools like Notion, Slack, Google Workspace, and AI-enabled workflows.\n\n-\nBring strong judgment around prioritization, confidentiality, stakeholder management, and executive communication.\n\n-\nAre energized by organized chaos, fast-moving priorities, and solving problems before they become blockers.\n\n-\nAre comfortable navigating ambiguity, moving quickly, and staying several steps ahead.\n\nWhat We Offer\n\n-\nFully Remote\n\nWe hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world.\n\n-\nESOP\n\nEvery team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together.\n\n-\nTech Allowance\n\nUse this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work.\n\n-\nHealth Benefits\n\nSupabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us.\n\n-\nAnnual Off-Sites\n\nOnce a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year.\n\n-\nFlexible Work\n\nWe operate asynchronously and trust you to manage your own time. You know what needs to be done and when.\n\n-\nProfessional Development\n\nEvery team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth.\n\nAbout the Team\n\nSupabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love.\n\n-\n~400 team members\n\n-\n60+ countries\n\n-\n20+ languages spoken\n\n-\nOver $1B raised (including our $500M Series F)\n\n-\n540,000+ community members\n\nWe move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities.",
-      "apply_url": "https://jobicy.com/jobs/155393-executive-assistant-to-the-ceo-3",
-      "apply_mode": "external",
-      "source": "Jobicy",
-      "source_key": "jobicy",
-      "source_label": "Jobicy",
-      "pay_text": null,
-      "posted_at": "2026-12-16T02:55:57.000Z",
-      "expires_at": "2027-01-16T23:59:59.000Z",
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -436,7 +343,7 @@
       "pay_text": null,
       "posted_at": "2026-12-01T19:47:17.000Z",
       "expires_at": null,
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -467,38 +374,7 @@
       "pay_text": null,
       "posted_at": "2026-12-01T19:01:00.000Z",
       "expires_at": null,
-      "scraped_at": "2026-12-22T15:06:55.160Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:weworkremotely:brighterhire-senior-accountant-accounting-cleanup-specialist",
-      "hub": "business",
-      "title": "Senior Accountant | Accounting Cleanup Specialist",
-      "company": "BrighterHire",
-      "company_id": "agg:weworkremotely",
-      "priority": false,
-      "category": "Other",
-      "role_group": "Other",
-      "segment": "We Work Remotely",
-      "level": "Senior",
-      "location": "Asia Only",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "apac",
-      "employment_type": "full-time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Headquarters: Philippines URL: https://jobs.workable.com/company/6gEp8f6CjjLB5RzZ69cZmY/jobs-at-brighterhire Full-time · 100% remote · 9:00 PM to 6:00 AM Philippine Time BrighterHi…",
-      "description": "Headquarters: Philippines\n\nURL: https://jobs.workable.com/company/6gEp8f6CjjLB5RzZ69cZmY/jobs-at-brighterhire\n\nFull-time · 100% remote · 9:00 PM to 6:00 AM Philippine Time\n\nBrighterHire is hiring a Senior Accountant on behalf of Rigits, a growing, fully remote accounting firm. In this role, you’ll own complex accounting cleanup projects from initial assessment through final handoff, turning incomplete or inaccurate books into reliable financial statements.\nYou’ll report to Rigits’ Cleanup Manager and work independently to determine what needs to be fixed, research historical transactions, and make sound accounting decisions. This role is a good fit if you enjoy tracing discrepancies to their source and can explain what you corrected and why.\nWhat you’ll do- Assess the condition of a client’s books, build a cleanup plan, and manage the project through final review.\n- Investigate historical bookkeeping errors, including missing, duplicate, or misclassified transactions and inaccurate balances.\n- Reconcile bank and credit card accounts, loans, payroll liabilities, and other balance sheet accounts. Review and correct accounts receivable, accounts payable, fixed assets, liabilities, and equity.\n- Prepare and post journal entries, accruals, adjustments, and reclassifications. Correct or convert cash-basis and accrual-basis books as needed.\n- Analyze the general ledger and financial statements to find underlying issues, determine the appropriate accounting treatment, and support corrections with documentation.\n- Keep the Cleanup Manager informed about progress, deadlines, missing client information, and issues outside the original scope.\n- Document findings, corrections, open questions, and time spent. Prepare review-ready financials and hand off clean books to the ongoing bookkeeping team.\n- Collaborate with the team, incorporate feedback, improve cleanup workflows, and support other accounting projects as needed.\n\nWhat you’ll bring- 5+ years of professional accounting experience, including substantial hands-on experience with accounting cleanups, reconciliations, and financial statement preparation.\n- A track record of independently completing complex accounting cleanup projects.\n- Advanced QuickBooks Online skills, including troubleshooting historical accounting issues, and strong Excel skills for working with large volumes of financial data.\n- Strong knowledge of U.S. GAAP and practical experience with both cash-basis and accrual-basis accounting.\n- A solid understanding of balance sheet accounts, adjusting entries, payroll accounting, loans, fixed assets, and equity transactions.\n- The judgment to spot incomplete or inaccurate information, investigate discrepancies, and determine appropriate corrections independently.\n- Excellent written and spoken English, strong attention to detail, and the ability to manage multiple projects and deadlines remotely.\n- Professional references who can speak to your accounting expertise, reliability, and quality of work.\nNice to have- Bachelor’s degree in accounting or a related field, or a CPA or equivalent professional certification.\n- Experience with U.S.-based businesses across multiple industries, an outsourced accounting firm, or multiple client accounts.\n- Experience cleaning up several years of incomplete or inaccurate books.\n- Familiarity with Financial Cents or similar workflow software and accounting automation tools.\nAbout RigitsRigits is a fully remote accounting firm that helps clients get accurate, timely financial information they can rely on. The team values clear communication, accountability, collaboration, and continuous improvement. Rigits is looking for someone who wants to grow with the team long term.\nCompensation is competitive and based on experience, technical expertise, and demonstrated accounting cleanup skills.\n\nSalary range is $1,700- $2,400 USD monthly\nWork from the comfort of your own home\n\nTo apply: https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
-      "apply_url": "https://weworkremotely.com/remote-jobs/brighterhire-senior-accountant-accounting-cleanup-specialist?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-management-and-finance-jobs",
-      "apply_mode": "external",
-      "source": "We Work Remotely",
-      "source_key": "weworkremotely",
-      "source_label": "We Work Remotely",
-      "pay_text": null,
-      "posted_at": "2026-11-29T21:08:27.000Z",
-      "expires_at": null,
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     },
     {
@@ -529,7 +405,7 @@
       "pay_text": null,
       "posted_at": "2026-11-27T19:20:41.000Z",
       "expires_at": null,
-      "scraped_at": "2026-12-22T15:06:55.160Z",
+      "scraped_at": "2026-12-23T14:59:26.121Z",
       "status": "open"
     }
   ]
