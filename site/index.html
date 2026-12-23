@@ -126,6 +126,7 @@ section{padding:56px 0;}
 
 /* ---------- card rows ---------- */
 .row{display:grid; grid-template-columns:1fr 1fr; gap:24px;}
+.row.row-3{grid-template-columns:repeat(auto-fit,minmax(290px,1fr));}
 @media (max-width:760px){.row{grid-template-columns:1fr;}}
 .card{
   background:var(--paper); border:1px solid var(--line); border-radius:var(--radius);
@@ -459,7 +460,7 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
       <h2>For Employers</h2>
       <p>Bring on one great assistant, or build a full support team — either way, we handle the sourcing and matching.</p>
     </div>
-    <div class="row">
+    <div class="row row-3">
       <div class="card tone-sky">
         <div class="icon icon-sky">👤</div>
         <h3>Hire One Assistant</h3>
@@ -481,6 +482,17 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
           <li>Volume pricing for 2+ hires — custom quotes for 24/7 coverage</li>
         </ul>
         <button class="btn btn-secondary" onclick="openEmployerModal('team')">Hire a Team</button>
+      </div>
+      <div class="card tone-gold">
+        <div class="icon icon-gold">🧩</div>
+        <h3>Set Up Your Systems</h3>
+        <p class="desc">Too much of the work still done by hand? Our sister company, Lattivo, builds and connects the systems a small business runs on, so your new assistant has less to chase.</p>
+        <ul>
+          <li>Quotes, bookings, invoices and follow-ups in one place</li>
+          <li>Try working demos for your industry first</li>
+          <li>Starts with a discovery call, from your browser</li>
+        </ul>
+        <a href="https://lattivo.thevirtualcircle.workers.dev/?from=bridgedesk" target="_blank" rel="noopener" class="btn btn-gold">See Lattivo</a>
       </div>
     </div>
   </div>
@@ -586,6 +598,7 @@ footer .footer-row{color:#c9d0f5;} footer .footer-row a{color:#ffd24d;} footer .
     <div>
       <a href="#employers">Employers</a>
       <a href="#assistants">Assistants</a>
+      <a href="https://lattivo.thevirtualcircle.workers.dev/?from=bridgedesk" target="_blank" rel="noopener">Business Systems</a>
       <a href="#partners">Partners</a>
       <a href="mailto:bridgedesk@gmail.com">Contact Us</a>
       <a href="admin.html">Admin</a>
