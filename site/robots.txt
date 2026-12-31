@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /trainee
+
+Sitemap: https://bridge-desk.thevirtualcircle.workers.dev/sitemap.xml
