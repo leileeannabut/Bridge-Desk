@@ -1,10 +1,41 @@
 {
-  "generated_at": "2026-12-30T15:20:54.561Z",
-  "count": 10,
-  "total_open": 10,
+  "generated_at": "2026-12-31T15:29:57.841Z",
+  "count": 11,
+  "total_open": 11,
   "sources_ok": 74,
   "sources_failed": 29,
   "jobs": [
+    {
+      "id": "agg:jobicy:173665",
+      "hub": "business",
+      "title": "Customer Success Specialist",
+      "company": "LevelUp",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Customer Support",
+      "role_group": "Customer Support",
+      "segment": "Jobicy",
+      "level": "Mid",
+      "location": "Philippines",
+      "work_arrangement": "remote",
+      "offshore_eligible": true,
+      "offshore_scope": "philippines",
+      "employment_type": "Full-Time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Company Overview LevelUp is a specialist agency that provides outsourcing solutions to agencies, software vendors, and website owners.",
+      "description": "Company Overview\n\nLevelUp is a specialist agency that provides outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of companies, providing valuable technical, operational, and back-office support. We have a large team of skilled and passionate professionals who are committed to delivering high-quality work for our clients.\n\nPosition Overview\n\nThe Customer Success Specialist is a key member of our team, responsible for managing the commercial execution and retention of high-volume accounts. This role focuses on the end-to-end renewal process, contract administration, and fostering strong customer relationships to ensure high revenue retention. Working in North America Central Time, the specialist will collaborate closely with Customer Success Managers (CSMs) to provide a unified and exceptional customer experience. This position requires a proactive, agile, and highly accountable individual who thrives in a collaborative, fast-paced environment and is committed to maintaining impeccable data integrity and driving performance against key metrics.\n\nWork Configuration & Benefits\n\n• Work Schedule: Monday to Friday, 10:00 PM to 7:00 AM PHT (8:00 AM to 5:00 PM CST). Absolute adherence to scheduled hours is required.\n\n• Setup: Fully remote position with a standard 40-hour fixed-schedule work week. Equipment is provided.\n\n• Benefits: HMO coverage and 13th-month pay.\n\n• Culture: A company culture focused on the well-being of its team members, promoting a good work-life balance and a respectful work environment.\n\nReference: 2644-128605\n\nKey Responsibilities\n\n- Renewal Management: Own the end-to-end renewal process for assigned high-volume accounts, ensuring timely contract execution and maintaining high Gross Revenue Retention (GRR).\n\n- Contract Administration: Manage the administrative side of the customer relationship, including processing amendments, handling billing inquiries, and ensuring CRM data integrity.\n\n- Downgrade Management: Assess, process, and accurately execute customer downgrade requests in alignment with policy, ensuring retention risks are identified, properly documented, and addressed through appropriate internal escalation or value-based conversations.\n\n- Special Projects & Initiatives: Contribute to special projects and customer-facing initiatives such as targeted customer campaigns, process pilots, or operational programs designed to support retention, efficiency, and evolving business priorities.\n\n- Live Customer Engagement: Facilitate customer calls and virtual meetings to support commercial execution and address customer needs as part of the renewal and retention lifecycle.\n\n- CSM Partnership: Work daily with a team of CSMs to provide a unified experience. The CSM team will focus on adoption and value programs.\n\n- Escalation Support: Act as the first line of defense for commercial escalations within the squad, coordinating with Finance and Legal to resolve obstacles to renewal.\n\n- Data Integrity: Maintain a high bar for CRM hygiene. Ensure all renewal dates, contact information, and commercial notes are updated in real-time to support accurate executive forecasting.\n\n- Process Improvement: Actively identify bottlenecks in the high-volume renewal process and propose automation or workflow changes to increase the squad's efficiency.\n\n- KPI Performance: Drive relentless execution against team-based KPIs, including Net Revenue Retention (NRR), On-Time Renewal Rate, and Task Completion Speed.\n\nQualifications\n\n- Experience: 1-2 years of experience in a customer-facing role such as Account Management, Sales, Support, or Customer Success.\n\n- Communication: Exceptional written and verbal communication skills; ability to manage high-volume email and chat correspondence with a professional executive presence.\n\n- Key Skills: Experience in retention and escalations; comfortable holding live customer calls.\n\n- Reliability: Absolute adherence to scheduled hours (North America Central Time).\n\n- Preferred Experience: Prior Customer Success experience is highly preferred.\n\n- Industry Knowledge: Background in a B2B SaaS or tech environment is a plus.\n\n- Tools: Experience using CRM tools like Salesforce and CS platforms such as Gainsight; proficient in Google Suite.\n\nMore Information\n\n- This is a fully remote position with a standard 40-hour fixed-schedule work week.\n\n- The exact work schedule depends on the client that you are assigned to but is often an afternoon or night schedule and so having flexibility when it comes to schedule is important.\n\n- We have a company culture that focuses on the well-being of its team members, with a good work life balance and respectful work environment.\n\n- Fully remote work arrangement\n\n- HMO\n\n- 13th- month pay\n\n- Equipment provided\n\n- Work Schedule: Mon-Fri, 10pm to 7am PHT or 8am to 5pm CST\n\nCompensation\n\nAdditional Information",
+      "apply_url": "https://jobicy.com/jobs/173665-customer-success-specialist-2",
+      "apply_mode": "external",
+      "source": "Jobicy",
+      "source_key": "jobicy",
+      "source_label": "Jobicy",
+      "pay_text": "PHP 30,000-35,000 / month",
+      "posted_at": "2026-12-31T01:12:04.000Z",
+      "expires_at": "2027-01-30T23:59:59.000Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
+      "status": "open"
+    },
     {
       "id": "agg:jobicy:173065",
       "hub": "business",
@@ -33,7 +64,7 @@
       "pay_text": "PHP 55,000-60,000 / month",
       "posted_at": "2026-12-29T09:37:17.000Z",
       "expires_at": "2027-01-28T23:59:59.000Z",
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     },
     {
@@ -64,7 +95,7 @@
       "pay_text": null,
       "posted_at": "2026-12-28T11:02:49.000Z",
       "expires_at": "2027-01-27T23:59:59.000Z",
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     },
     {
@@ -95,7 +126,7 @@
       "pay_text": "PHP 30,000-35,000 / month",
       "posted_at": "2026-12-26T02:21:25.000Z",
       "expires_at": "2027-01-25T23:59:59.000Z",
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     },
     {
@@ -126,7 +157,7 @@
       "pay_text": null,
       "posted_at": "2026-12-25T01:12:43.000Z",
       "expires_at": "2027-01-24T23:59:59.000Z",
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     },
     {
@@ -157,7 +188,7 @@
       "pay_text": null,
       "posted_at": "2026-12-25T00:13:05.000Z",
       "expires_at": "2027-01-24T23:59:59.000Z",
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     },
     {
@@ -188,7 +219,7 @@
       "pay_text": null,
       "posted_at": "2026-12-04T09:45:08.672+00:00",
       "expires_at": null,
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     },
     {
@@ -219,7 +250,7 @@
       "pay_text": null,
       "posted_at": "2026-12-01T19:47:17.000Z",
       "expires_at": null,
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     },
     {
@@ -250,7 +281,7 @@
       "pay_text": null,
       "posted_at": "2026-12-01T19:01:00.000Z",
       "expires_at": null,
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     },
     {
@@ -281,7 +312,7 @@
       "pay_text": null,
       "posted_at": "2026-11-10T00:03:27.216+00:00",
       "expires_at": null,
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     },
     {
@@ -312,7 +343,7 @@
       "pay_text": null,
       "posted_at": "2026-09-24T01:57:54.022+00:00",
       "expires_at": null,
-      "scraped_at": "2026-12-30T15:18:57.275Z",
+      "scraped_at": "2026-12-31T15:28:11.138Z",
       "status": "open"
     }
   ]
