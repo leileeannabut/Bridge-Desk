@@ -1,10 +1,41 @@
 {
-  "generated_at": "2027-01-01T15:56:31.952Z",
+  "generated_at": "2027-01-02T14:42:28.864Z",
   "count": 9,
   "total_open": 9,
   "sources_ok": 73,
   "sources_failed": 30,
   "jobs": [
+    {
+      "id": "agg:jobicy:174516",
+      "hub": "business",
+      "title": "Senior HubSpot Implementation Specialist",
+      "company": "LevelUp",
+      "company_id": "agg:jobicy",
+      "priority": false,
+      "category": "Other",
+      "role_group": "Other",
+      "segment": "Jobicy",
+      "level": "Senior",
+      "location": "Philippines",
+      "work_arrangement": "remote",
+      "offshore_eligible": true,
+      "offshore_scope": "philippines",
+      "employment_type": "Full-Time",
+      "comp_min": null,
+      "comp_max": null,
+      "summary": "Company Overview LevelUp is a specialist agency providing outsourcing solutions to agencies, software vendors, and website owners.",
+      "description": "Company Overview\n\nLevelUp is a specialist agency providing outsourcing solutions to agencies, software vendors, and website owners. For over seven years, we have successfully collaborated with a variety of companies, providing valuable technical, operational, and back-office support. We have a large team of skilled and passionate professionals who are committed to delivering high-quality work for our clients.\n\nPosition Overview\n\nJoin LevelUp and partner with a premier UK-based HubSpot Diamond Partner dedicated to accelerating the growth of technology companies. They are pioneering AI-first HubSpot architectures—intelligent CRMs that autonomously update from sales calls, propel deals forward, and prescribe the next best actions for sales teams. In this critical role, you will lead client discovery sessions, architect tailored HubSpot solutions, and independently build the most complex system components. You will champion each project from its initial workshop through testing, training, and final launch. This is neither a basic configuration job nor a people management role. We seek a technical expert with a comprehensive understanding of HubSpot's current capabilities, who excels at translating complex technical strategies to non-technical stakeholders and thrives on end-to-end project ownership. This is a permanent, fully remote position operating on a UK night shift schedule from the Philippines.\n\nSchedule & Work Setup\n\n• Shift: Permanent night shift aligned with UK business hours: 5:00 PM to 1:00 AM (Manila time) from late October to late March, and 4:00 PM to 12:00 AM from late March to late October.\n\n• Location: Fully remote.\n\n• Equipment: LevelUp provides the necessary hardware, including a laptop, monitor, and headset.\n\n• Requirements: You must have a dedicated, quiet workspace and a reliable backup internet connection.\n\nReference: 2644-327166\n\nResponsibilities\n\n- Lead comprehensive discovery workshops with clients, translating business requirements into actionable HubSpot solution designs for the build team.\n\n- Independently engineer technically complex components, including custom-coded actions, programmable automation, custom objects, sophisticated integrations, and HubSpot's AI features.\n\n- Spearhead data migrations from legacy platforms and conduct rigorous code and build reviews for junior colleagues.\n\n- Take full ownership of system testing, client sign-off, and successful go-live phases, followed by delivering effective training and driving high user adoption rates.\n\n- Serve as the primary technical liaison for clients, adeptly managing expectations and navigating challenging conversations regarding scope and timeline adjustments.\n\n- Collaborate on pre-sales activities by scoping and estimating work, and maintain strict change control protocols on active builds.\n\n- Leverage advanced AI tools to accelerate and optimize the creation of specifications, code, testing protocols, and documentation.\n\nRequirements\n\n- HubSpot Experience: 4 to 6 years of hands-on HubSpot implementation experience, preferably within a HubSpot Solutions Partner agency or technical consultancy.\n\n- Up-to-Date HubSpot Knowledge: Advanced expertise in the HubSpot ecosystem, specifically in deploying modern AI features (e.g., Breeze agents, AI workflow actions) within client builds.\n\n- Solution Design: Proven end-to-end solution design experience—leading discovery, architecting the solution, and managing testing and launch, rather than just executing predefined configurations.\n\n- Hub Coverage: Extensive mastery of at least three HubSpot Hubs, with deep technical proficiency in Marketing Hub, Sales Hub, and Data Hub (formerly Operations Hub).\n\n- Complex Builds: Demonstrated ability to execute complex builds involving custom-coded actions, programmable automation, custom objects, calculated properties, and multi-pipeline architectures.\n\n- Connecting Systems: Strong integration skills using APIs, webhooks, and middleware (e.g., Zapier, Make, Workato) to connect HubSpot with external platforms like email, Slack, and Clay.\n\n- Client-Facing Work: Exceptional client-facing communication skills, with a track record of leading technical workshops and articulating complex decisions to non-technical audiences.\n\n- Documentation: Excellence in technical documentation, consistently producing precise solution designs, specifications, and handover notes.\n\nNice-to-haves\n\n- Possession of (or currently working towards) the HubSpot Solutions Architecture Design accreditation.\n\n- Experience with CMS development, including HubDB, custom modules, and dynamic content integration.\n\n- Track record of successfully managing complex data migrations from enterprise CRM or marketing platforms.\n\n- Prior experience in scoping technical requirements and writing commercial proposals.\n\n- A background in mentoring and upskilling junior HubSpot practitioners.\n\nMore Information\n\n- This is a fully remote position with a standard 40-hour fixed-schedule work week.\n\n- We have a company culture that focuses on the well-being of its team members, with a good work life balance and respectful work environment.\n\n- Benefits: Basic Philippines government-mandated benefits (13th-month pay, SSS, PhilHealth, Pag-IBIG), remote setup support, and holiday observance of Philippine holidays.\n\n- Equipment provided\n\nCompensation\n\nAdditional Information",
+      "apply_url": "https://jobicy.com/jobs/174516-senior-hubspot-implementation-specialist-2",
+      "apply_mode": "external",
+      "source": "Jobicy",
+      "source_key": "jobicy",
+      "source_label": "Jobicy",
+      "pay_text": null,
+      "posted_at": "2027-01-02T05:45:26.000Z",
+      "expires_at": "2027-02-01T23:59:59.000Z",
+      "scraped_at": "2027-01-02T14:40:39.253Z",
+      "status": "open"
+    },
     {
       "id": "agg:weworkremotely:oura-accounts-receivable-manager",
       "hub": "business",
@@ -33,7 +64,7 @@
       "pay_text": null,
       "posted_at": "2026-12-31T18:45:02.000Z",
       "expires_at": null,
-      "scraped_at": "2027-01-01T15:54:46.520Z",
+      "scraped_at": "2027-01-02T14:40:39.253Z",
       "status": "open"
     },
     {
@@ -64,7 +95,7 @@
       "pay_text": "PHP 30,000-35,000 / month",
       "posted_at": "2026-12-31T01:12:04.000Z",
       "expires_at": "2027-01-30T23:59:59.000Z",
-      "scraped_at": "2027-01-01T15:54:46.520Z",
+      "scraped_at": "2027-01-02T14:40:39.253Z",
       "status": "open"
     },
     {
@@ -95,7 +126,7 @@
       "pay_text": "PHP 55,000-60,000 / month",
       "posted_at": "2026-12-29T09:37:17.000Z",
       "expires_at": "2027-01-28T23:59:59.000Z",
-      "scraped_at": "2027-01-01T15:54:46.520Z",
+      "scraped_at": "2027-01-02T14:40:39.253Z",
       "status": "open"
     },
     {
@@ -126,38 +157,7 @@
       "pay_text": null,
       "posted_at": "2026-12-28T11:02:49.000Z",
       "expires_at": "2027-01-27T23:59:59.000Z",
-      "scraped_at": "2027-01-01T15:54:46.520Z",
-      "status": "open"
-    },
-    {
-      "id": "agg:jobicy:171700",
-      "hub": "business",
-      "title": "Salesforce Order Processing Specialist",
-      "company": "LevelUp",
-      "company_id": "agg:jobicy",
-      "priority": false,
-      "category": "Other",
-      "role_group": "Other",
-      "segment": "Jobicy",
-      "level": "Mid",
-      "location": "Philippines",
-      "work_arrangement": "remote",
-      "offshore_eligible": true,
-      "offshore_scope": "philippines",
-      "employment_type": "Full-Time",
-      "comp_min": null,
-      "comp_max": null,
-      "summary": "Company Overview LevelUp is a specialized agency providing exceptional outsourcing solutions to agencies, software vendors, and website owners.",
-      "description": "Company Overview\n\nLevelUp is a specialized agency providing exceptional outsourcing solutions to agencies, software vendors, and website owners. For a decade, we have successfully collaborated with a wide variety of companies, providing valuable technical, operational, and back-office support. We boast a large team of skilled and passionate professionals who are strictly committed to delivering high-quality work for our clients.\n\nPosition Overview\n\nWe are actively seeking a Salesforce Order Processing Specialist to join our dedicated Order Processing team. In this pivotal role, you will seamlessly manage customer orders, purchases, and upgrades directly within Salesforce Sales Cloud. This position is perfectly suited for a highly detail-oriented and dependable professional possessing exceptional written communication skills.\n\nReference: 2652-243818\n\nKey Responsibilities\n\n- Process incoming order, purchase, and upgrade requests efficiently within Salesforce Sales Cloud.\n\n- Validate entered data to ensure absolute completeness and accuracy, resolving any discrepancies prior to final submission.\n\n- Safeguard customer and business data in strict compliance with data privacy policies, utilizing only approved tools, workflows, and standard procedures.\n\n- Maintain superior data quality while consistently adhering to agreed-upon turnaround times and service level agreements (SLAs).\n\n- Achieve daily and weekly productivity targets by proactively tracking progress and escalating potential issues early.\n\nRequirements\n\n- 2+ years of proven experience in order processing, data entry, or similar operational roles.\n\n- 1+ years of experience in customer support, preferably handling emails or tickets (this may overlap with the operations experience above).\n\n- Hands-on, practical experience utilizing Salesforce Sales Cloud.\n\n- Prior experience working with Zendesk or a comparable helpdesk platform.\n\n- Exceptional written English communication skills.\n\n- Accurate typing speed of at least 50 words per minute (WPM).\n\n- Demonstrated ability to consistently follow instructions, utilize templates, and adhere to documented processes.\n\n- Strong organizational skills with the ability to independently manage workloads and consistently meet strict deadlines.\n\nNice-to-Haves\n\n- Previous experience within the B2B SaaS sector.\n\n- Familiarity with subscription billing processes and contract renewals.\n\n- Working knowledge of Guru or similar knowledge base platforms, as well as Slack.\n\nMore Info\n\n- Work Setup: Fully remote position with a standard 40-hour work week.\n\n- Schedule: Rotating shifting schedule.\n\n- Benefits: HMO, 13th-month pay, and company-provided equipment.\n\nCompensation\n\nAdditional Information",
-      "apply_url": "https://jobicy.com/jobs/171700-salesforce-order-processing-specialist",
-      "apply_mode": "external",
-      "source": "Jobicy",
-      "source_key": "jobicy",
-      "source_label": "Jobicy",
-      "pay_text": "PHP 30,000-35,000 / month",
-      "posted_at": "2026-12-26T02:21:25.000Z",
-      "expires_at": "2027-01-25T23:59:59.000Z",
-      "scraped_at": "2027-01-01T15:54:46.520Z",
+      "scraped_at": "2027-01-02T14:40:39.253Z",
       "status": "open"
     },
     {
@@ -188,7 +188,7 @@
       "pay_text": null,
       "posted_at": "2026-12-04T09:45:08.672+00:00",
       "expires_at": null,
-      "scraped_at": "2027-01-01T15:54:46.520Z",
+      "scraped_at": "2027-01-02T14:40:39.253Z",
       "status": "open"
     },
     {
@@ -219,7 +219,7 @@
       "pay_text": null,
       "posted_at": "2026-12-01T19:47:17.000Z",
       "expires_at": null,
-      "scraped_at": "2027-01-01T15:54:46.520Z",
+      "scraped_at": "2027-01-02T14:40:39.253Z",
       "status": "open"
     },
     {
@@ -250,7 +250,7 @@
       "pay_text": null,
       "posted_at": "2026-11-10T00:03:27.216+00:00",
       "expires_at": null,
-      "scraped_at": "2027-01-01T15:54:46.520Z",
+      "scraped_at": "2027-01-02T14:40:39.253Z",
       "status": "open"
     },
     {
@@ -281,7 +281,7 @@
       "pay_text": null,
       "posted_at": "2026-09-24T01:57:54.022+00:00",
       "expires_at": null,
-      "scraped_at": "2027-01-01T15:54:46.520Z",
+      "scraped_at": "2027-01-02T14:40:39.253Z",
       "status": "open"
     }
   ]
